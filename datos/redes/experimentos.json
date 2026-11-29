@@ -98,6 +98,40 @@
     }
    ],
    "origen": "revisión 2026-11-20"
+  },
+  {
+   "variable": "escenas_por_minuto",
+   "pregunta": "¿Cambiar de plano más a menudo mantiene a más gente después del gancho y sube el alcance, con el mismo guion y la misma duración?",
+   "variantes": [
+    {
+     "id": "lento",
+     "instruccion": "Monta el vídeo con 10-11 cambios de escena por minuto (una escena por frase larga)."
+    },
+    {
+     "id": "medio",
+     "instruccion": "Monta el vídeo con 13-14 cambios de escena por minuto (una escena por frase y media frase partida en las más largas)."
+    },
+    {
+     "id": "rapido",
+     "instruccion": "Monta el vídeo con 17-18 cambios de escena por minuto (corta cada frase en dos planos)."
+    }
+   ],
+   "origen": "revisión 2026-11-29"
+  },
+  {
+   "variable": "cifras_en_guion",
+   "pregunta": "¿Reducir el número de cifras que se dicen en voz alta mejora el alcance sin perder credibilidad?",
+   "variantes": [
+    {
+     "id": "una",
+     "instruccion": "El guion dice como máximo 1 cifra en todo el vídeo; el resto se expresa con comparaciones («más grande que España», «casi cuatro veces»)."
+    },
+    {
+     "id": "tres_mas",
+     "instruccion": "El guion dice al menos 3 cifras distintas, cada una en su propia escena y escrita en grande en pantalla."
+    }
+   ],
+   "origen": "revisión 2026-11-29"
   }
  ],
  "cerrados": []
