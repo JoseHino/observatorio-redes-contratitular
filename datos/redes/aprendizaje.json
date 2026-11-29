@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T00:22:02.825Z",
- "publicaciones": 152,
- "videos": 44,
+ "actualizado": "2026-11-29T01:19:40.186Z",
+ "publicaciones": 156,
+ "videos": 46,
  "factores": {
   "día": {
    "domingo": {
@@ -41,10 +41,10 @@
     "interaccion": 1.03
    },
    "sábado": {
-    "n": 16,
-    "videos": 6,
-    "vistas": 1.29,
-    "interaccion": 0.94
+    "n": 20,
+    "videos": 8,
+    "vistas": 1.2,
+    "interaccion": 0.96
    }
   },
   "franja": {
@@ -55,9 +55,9 @@
     "interaccion": 0.93
    },
    "mediodía": {
-    "n": 72,
-    "videos": 21,
-    "vistas": 1.02,
+    "n": 76,
+    "videos": 23,
+    "vistas": 1.01,
     "interaccion": 1
    },
    "tarde": {
@@ -78,13 +78,13 @@
     "n": 52,
     "videos": 16,
     "vistas": 1.04,
-    "interaccion": 1.12
+    "interaccion": 1.13
    },
    "14-16 h": {
-    "n": 20,
-    "videos": 5,
-    "vistas": 0.96,
-    "interaccion": 0.74
+    "n": 24,
+    "videos": 7,
+    "vistas": 0.95,
+    "interaccion": 0.78
    },
    "22-24 h": {
     "n": 12,
@@ -101,28 +101,28 @@
   },
   "red": {
    "instagram": {
-    "n": 38,
-    "videos": 38,
-    "vistas": 1.16,
-    "interaccion": 0.8
+    "n": 39,
+    "videos": 39,
+    "vistas": 1.15,
+    "interaccion": 0.81
    },
    "tiktok": {
-    "n": 38,
-    "videos": 38,
+    "n": 39,
+    "videos": 39,
     "vistas": 0.91,
-    "interaccion": 1.02
+    "interaccion": 1.03
    },
    "youtube": {
-    "n": 38,
-    "videos": 38,
-    "vistas": 0.82,
-    "interaccion": 1.13
+    "n": 39,
+    "videos": 39,
+    "vistas": 0.83,
+    "interaccion": 1.12
    },
    "facebook": {
-    "n": 38,
-    "videos": 38,
-    "vistas": 1.27,
-    "interaccion": 0.89
+    "n": 39,
+    "videos": 39,
+    "vistas": 1.25,
+    "interaccion": 0.88
    }
   },
   "estilo": {
@@ -210,7 +210,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.51,
-    "interaccion": 1.16
+    "interaccion": 1.17
    },
    "Espacio": {
     "n": 16,
@@ -240,7 +240,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.87,
-    "interaccion": 2.16
+    "interaccion": 2.17
    },
    "Mito #9": {
     "n": 4,
@@ -558,7 +558,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.51,
-    "interaccion": 1.16
+    "interaccion": 1.17
    }
   },
   "movimiento 1s": {
@@ -664,7 +664,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.87,
-    "interaccion": 2.16
+    "interaccion": 2.17
    },
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 4,
@@ -682,7 +682,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.17,
-    "interaccion": 1.31
+    "interaccion": 1.32
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 4,
@@ -715,9 +715,36 @@
  "conclusiones": [
   {
    "tipo": "hipotesis",
+   "factor": "día",
+   "mejor": "domingo",
+   "n": 46,
+   "detalle": {
+    "mejor": {
+     "v": "domingo",
+     "vistas": 1.44,
+     "interaccion": 0.73,
+     "n": 20
+    },
+    "resto": [
+     {
+      "v": "sábado",
+      "vistas": 1.2,
+      "n": 20
+     },
+     {
+      "v": "jueves",
+      "vistas": 1.19,
+      "n": 24
+     }
+    ]
+   },
+   "texto": "día: «domingo» consigue 1.44× el alcance medio (7 vídeos) e interacción 0.73×; frente a sábado 1.20× (8 vídeos), jueves 1.19× (6 vídeos)."
+  },
+  {
+   "tipo": "hipotesis",
    "factor": "franja",
    "mejor": "tarde",
-   "n": 44,
+   "n": 46,
    "detalle": {
     "mejor": {
      "v": "tarde",
@@ -728,8 +755,8 @@
     "resto": [
      {
       "v": "mediodía",
-      "vistas": 1.02,
-      "n": 72
+      "vistas": 1.01,
+      "n": 76
      },
      {
       "v": "noche",
@@ -738,13 +765,13 @@
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.84×; frente a mediodía 1.02× (21 vídeos), noche 0.95× (19 vídeos)."
+   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.84×; frente a mediodía 1.01× (23 vídeos), noche 0.95× (19 vídeos)."
   },
   {
    "tipo": "hipotesis",
    "factor": "hora",
    "mejor": "18-20 h",
-   "n": 44,
+   "n": 46,
    "detalle": {
     "mejor": {
      "v": "18-20 h",
