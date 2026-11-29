@@ -6,10 +6,6 @@
   "pregunta": "¿Qué primera frase retiene más: cifra chocante, pregunta o contradicción?",
   "variantes": [
    {
-    "id": "cifra chocante",
-    "instruccion": "La PRIMERA frase abre con la cifra o el hecho chocante en sus 3 primeras palabras (p. ej. «25 millones de personas…»). Nada de preguntas al principio."
-   },
-   {
     "id": "pregunta",
     "instruccion": "La PRIMERA frase es una pregunta directa al espectador, corta (≤ 10 palabras), que no sepa responder y cuya respuesta sea el vídeo."
    },
@@ -20,23 +16,23 @@
   ],
   "inicio": "2026-11-11",
   "asignados": {
-   "cifra chocante": 13,
    "contradicción": 12,
    "pregunta": 12
-  }
+  },
+  "nota": "26-11-2026: quitada «cifra chocante» (0,80× frente a pregunta 1,35× con 6-8 vídeos); sigue pregunta vs contradicción."
  },
  "cola": [
   {
-   "variable": "texto_0s",
-   "pregunta": "¿Un titular grande en pantalla desde el primer fotograma ayuda o estorba?",
+   "variable": "cierre",
+   "pregunta": "¿Qué final consigue más alcance y que se vea otra vez: pedir que lo reenvíen o cerrar en bucle?",
    "variantes": [
     {
-     "id": "con titular",
-     "instruccion": "La primera escena lleva desde el fotograma 0 un titular grande (≤ 6 palabras) que resume el gancho, además del dibujo."
+     "id": "reenviar",
+     "instruccion": "La ÚLTIMA frase pide REENVIAR el vídeo a alguien concreto («Mándaselo a quien todavía cree que…»)."
     },
     {
-     "id": "sin titular",
-     "instruccion": "La primera escena NO lleva texto en pantalla (solo los subtítulos): todo lo cuenta el dibujo en movimiento."
+     "id": "bucle",
+     "instruccion": "La ÚLTIMA frase enlaza con la primera, de modo que al repetirse el vídeo la frase inicial la continúa (bucle). No pidas reenviar ni comentar."
     }
    ]
   },
@@ -53,35 +49,6 @@
      "instruccion": "Duración objetivo 48-58 s: con desarrollo, giro y al menos dos reenganches."
     }
    ]
-  },
-  {
-   "variable": "cierre",
-   "pregunta": "¿Qué final hace que se vuelva a ver o se comente más?",
-   "variantes": [
-    {
-     "id": "bucle",
-     "instruccion": "La ÚLTIMA frase enlaza con la primera, de forma que al repetirse el vídeo la frase inicial la continúa (bucle)."
-    },
-    {
-     "id": "pregunta",
-     "instruccion": "La ÚLTIMA frase es una pregunta al espectador para que conteste en los comentarios, relacionada con el dato."
-    }
-   ]
-  },
-  {
-   "variable": "objeto_primera_palabra",
-   "pregunta": "¿Retiene más en el primer segundo y medio nombrar el objeto conocido en las primeras palabras que llegar a él tras un contexto?",
-   "variantes": [
-    {
-     "id": "objeto_delante",
-     "instruccion": "La primera o segunda palabra de la locución es el objeto o protagonista concreto (p. ej. «Los wombats…», «El plástico de burbujas…») y aparece dibujado en el fotograma 0."
-    },
-    {
-     "id": "contexto_delante",
-     "instruccion": "La locución empieza con 4-6 palabras de contexto (fecha, lugar o categoría, p. ej. «Un animal australiano…») y el objeto concreto se nombra después de la palabra 6."
-    }
-   ],
-   "origen": "revisión 2026-11-13"
   },
   {
    "variable": "palabras_por_segundo",

@@ -3193,8 +3193,8 @@
  {
   "carpeta": "2026-11-27-1200",
   "titulo": "Te enseñaron que Napoleón era bajito. Es falso",
-  "fecha": "2026-11-24",
-  "duracion": 43.3,
+  "fecha": "2026-11-27",
+  "duracion": 40.5,
   "estilo": "pizarra",
   "serie": "Mito #10",
   "gancho": "Te enseñaron que Napoleón era bajito. Es falso.",
@@ -3210,49 +3210,49 @@
    {
     "n": 2,
     "inicio": 3.14,
-    "fin": 10.2,
+    "fin": 9.48,
     "frase": "Medía cerca de 1,68 metros, más que la media de su época. La culpa: una confusión de pulgadas.",
     "tipo": "dibujo"
    },
    {
     "n": 3,
-    "inicio": 10.2,
-    "fin": 15.72,
+    "inicio": 9.48,
+    "fin": 14.34,
     "frase": "Al morir, en 1821, anotaron su altura: 5 pies y 2 pulgadas,",
     "tipo": "dibujo"
    },
    {
     "n": 4,
-    "inicio": 15.72,
-    "fin": 18.94,
+    "inicio": 14.34,
+    "fin": 17.32,
     "frase": "pero eran pies franceses, más largos que los ingleses,",
     "tipo": "dibujo"
    },
    {
     "n": 5,
-    "inicio": 18.94,
-    "fin": 23.72,
+    "inicio": 17.32,
+    "fin": 22.3,
     "frase": "así que, leído a la inglesa, salía un emperador de apenas 1,57.",
     "tipo": "dibujo"
    },
    {
     "n": 6,
-    "inicio": 23.72,
-    "fin": 30.62,
+    "inicio": 22.3,
+    "fin": 28.46,
     "frase": "Y los británicos remataron la faena: el caricaturista Gillray lo dibujaba como un enano furioso.",
     "tipo": "dibujo"
    },
    {
     "n": 7,
-    "inicio": 30.62,
-    "fin": 35.72,
+    "inicio": 28.46,
+    "fin": 33.38,
     "frase": "Hasta su apodo, el pequeño cabo, era un cariño de sus soldados, no una medida.",
     "tipo": "dibujo"
    },
    {
     "n": 8,
-    "inicio": 35.72,
-    "fin": 43.32,
+    "inicio": 33.38,
+    "fin": 40.54,
     "frase": "Un error de unidades lo hizo diminuto dos siglos. Mándaselo a quien aún crea que Napoleón era un enano.",
     "tipo": "dibujo"
    }
@@ -3261,7 +3261,7 @@
   "metricas": [],
   "id": "2026-11-27-1200",
   "texto": "Te enseñaron que Napoleón era bajito. Es falso Mito #10 · Napoleón no era bajito. Medía cerca de 1,68 m, algo más que la media de su época: su altura, anotada como 5 pies 2 pulgadas, se leyó fuera de Francia con pies ingleses, más cortos, y salió un emperador diminuto. Las caricaturas británicas hicieron el resto. 📏 Reenvíaselo a quien todavía crea que era un enano. Te enseñaron que Napoleón era bajito. Es falso. Medía cerca de 1,68 metros, más que la media de su época. La culpa: una confusión de pulgadas. Al morir, en 1821, anotaron su altura: 5 pies y 2 pulgadas, pero eran pies franceses, más largos que los ingleses, así que, leído a la inglesa, salía un emperador de apenas 1,57. Y los británicos remataron la faena: el caricaturista Gillray lo dibujaba como un enano furioso. Hasta su apodo, el pequeño cabo, era un cariño de sus soldados, no una medida. Un error de unidades lo hizo diminuto dos siglos. Mándaselo a quien aún crea que Napoleón era un enano.",
-  "familia": "marimba",
+  "familia": "burbuja",
   "voz": "Nh2zY9kknu6z4pZy6FhD",
   "huella": {
    "version": 1,
@@ -3293,8 +3293,8 @@
  {
   "carpeta": "2026-11-27-2145",
   "titulo": "El cielo debería ser violeta. Esta es la razón por la que no lo es",
-  "fecha": "2026-11-24",
-  "duracion": 34.8,
+  "fecha": "2026-11-27",
+  "duracion": 31.1,
   "estilo": "limpio",
   "serie": "Ciencia",
   "gancho": "¿Por qué el cielo es azul y no violeta?",
@@ -3303,49 +3303,49 @@
    {
     "n": 1,
     "inicio": 0,
-    "fin": 2.52,
+    "fin": 2.44,
     "frase": "¿Por qué el cielo es azul y no violeta?",
     "tipo": "dibujo"
    },
    {
     "n": 2,
-    "inicio": 2.52,
-    "fin": 8.42,
+    "inicio": 2.44,
+    "fin": 7.46,
     "frase": "Sobre el papel debería ser violeta, porque el aire dispersa ese color más que el azul.",
     "tipo": "dibujo"
    },
    {
     "n": 3,
-    "inicio": 8.42,
-    "fin": 14.12,
+    "inicio": 7.46,
+    "fin": 12.58,
     "frase": "Pero el Sol envía menos violeta que azul, y la atmósfera se queda con parte del que hay,",
     "tipo": "dibujo"
    },
    {
     "n": 4,
-    "inicio": 14.12,
-    "fin": 18.74,
+    "inicio": 12.58,
+    "fin": 16.7,
     "frase": "y el poco que baja se topa con tu ojo, que lo capta peor que el azul.",
     "tipo": "dibujo"
    },
    {
     "n": 5,
-    "inicio": 18.74,
-    "fin": 22.62,
+    "inicio": 16.7,
+    "fin": 20.24,
     "frase": "Total, que el cielo no es azul porque el violeta no exista,",
     "tipo": "dibujo"
    },
    {
     "n": 6,
-    "inicio": 22.62,
-    "fin": 28.52,
+    "inicio": 20.24,
+    "fin": 25.04,
     "frase": "sino porque tres cosas lo dejan en segundo plano: el Sol, la atmósfera y tu ojo.",
     "tipo": "dibujo"
    },
    {
     "n": 7,
-    "inicio": 28.52,
-    "fin": 34.78,
+    "inicio": 25.04,
+    "fin": 31.12,
     "frase": "Y si conoces a alguien que cree que es azul porque refleja el mar, mándaselo.",
     "tipo": "dibujo"
    }
@@ -3354,7 +3354,7 @@
   "metricas": [],
   "id": "2026-11-27-2145",
   "texto": "El cielo debería ser violeta. Esta es la razón por la que no lo es La física dice que el cielo debería ser violeta, pero el Sol manda menos violeta, la atmósfera absorbe parte y tu ojo lo capta peor. Además, el poco violeta que llega también activa un poco los conos rojos del ojo, y por eso se ve más azulado. Y no, el cielo no es azul por reflejar el mar. Mándaselo a quien todavía lo crea 💙 ¿Por qué el cielo es azul y no violeta? Sobre el papel debería ser violeta, porque el aire dispersa ese color más que el azul. Pero el Sol envía menos violeta que azul, y la atmósfera se queda con parte del que hay, y el poco que baja se topa con tu ojo, que lo capta peor que el azul. Total, que el cielo no es azul porque el violeta no exista, sino porque tres cosas lo dejan en segundo plano: el Sol, la atmósfera y tu ojo. Y si conoces a alguien que cree que es azul porque refleja el mar, mándaselo.",
-  "familia": "gota",
+  "familia": "campanita",
   "voz": "RgXx32WYOGrd7gFNifSf",
   "experimento": {
    "variable": "gancho_tipo",
@@ -3390,8 +3390,8 @@
  {
   "carpeta": "2026-11-28-2215",
   "titulo": "Te enseñaron que los peces olvidan en 3 segundos. Es falso",
-  "fecha": "2026-11-24",
-  "duracion": 42,
+  "fecha": "2026-11-27",
+  "duracion": 38.7,
   "estilo": "neon",
   "serie": "Animales",
   "gancho": "Te enseñaron que los peces olvidan en tres segundos. Es falso.",
@@ -3400,56 +3400,56 @@
    {
     "n": 1,
     "inicio": 0,
-    "fin": 4.4,
+    "fin": 3.88,
     "frase": "Te enseñaron que los peces olvidan en tres segundos. Es falso.",
     "tipo": "dibujo"
    },
    {
     "n": 2,
-    "inicio": 4.4,
-    "fin": 8.3,
+    "inicio": 3.88,
+    "fin": 7.44,
     "frase": "Lo desmontó un experimento con una palanca y una hora al día:",
     "tipo": "dibujo"
    },
    {
     "n": 3,
-    "inicio": 8.3,
-    "fin": 14.62,
+    "inicio": 7.44,
+    "fin": 13.24,
     "frase": "unos científicos de la Universidad de Plymouth enseñaron a unos peces de colores a apretarla para conseguir comida,",
     "tipo": "dibujo"
    },
    {
     "n": 4,
-    "inicio": 14.62,
-    "fin": 19.48,
+    "inicio": 13.24,
+    "fin": 17.96,
     "frase": "Luego cambiaron las reglas: la palanca solo daba comida durante una hora al día,",
     "tipo": "dibujo"
    },
    {
     "n": 5,
-    "inicio": 19.48,
-    "fin": 23.5,
+    "inicio": 17.96,
+    "fin": 21.9,
     "frase": "y los peces acabaron apretándola sobre todo a esa hora.",
     "tipo": "dibujo"
    },
    {
     "n": 6,
-    "inicio": 23.5,
-    "fin": 27.86,
+    "inicio": 21.9,
+    "fin": 25.58,
     "frase": "O sea, no olvidaban: se acordaban de cuándo tocaba comer.",
     "tipo": "dibujo"
    },
    {
     "n": 7,
-    "inicio": 27.86,
-    "fin": 34.78,
+    "inicio": 25.58,
+    "fin": 32.2,
     "frase": "Y no fue el único: peces entrenados con un sonido volvieron a acudir a él meses después.",
     "tipo": "dibujo"
    },
    {
     "n": 8,
-    "inicio": 34.78,
-    "fin": 41.96,
+    "inicio": 32.2,
+    "fin": 38.68,
     "frase": "Así que «memoria de pez» casi es un halago. Mándaselo a quien todavía lo usa como burla.",
     "tipo": "dibujo"
    }
@@ -3494,8 +3494,8 @@
  {
   "carpeta": "2026-11-29-2045",
   "titulo": "«Ojalá» es una oración disfrazada de palabra",
-  "fecha": "2026-11-24",
-  "duracion": 42,
+  "fecha": "2026-11-27",
+  "duracion": 37.7,
   "estilo": "pizarra",
   "serie": "Idiomas",
   "gancho": "«Ojalá» es una oración disfrazada de palabra: cada vez que la dices, rezas sin darte cuenta,",
@@ -3504,49 +3504,49 @@
    {
     "n": 1,
     "inicio": 0,
-    "fin": 6.36,
+    "fin": 5.14,
     "frase": "«Ojalá» es una oración disfrazada de palabra: cada vez que la dices, rezas sin darte cuenta,",
     "tipo": "dibujo"
    },
    {
     "n": 2,
-    "inicio": 6.36,
-    "fin": 14.16,
+    "inicio": 5.14,
+    "fin": 12.32,
     "frase": "y viene de una frase árabe que significaba algo como «quiera Dios», y se quedó en el castellano tras siglos de convivencia,",
     "tipo": "dibujo"
    },
    {
     "n": 3,
-    "inicio": 14.16,
-    "fin": 20.98,
+    "inicio": 12.32,
+    "fin": 18.2,
     "frase": "pero no vino sola: según quién las cuente, entre 2.000 y 4.000 palabras del español son árabes.",
     "tipo": "dibujo"
    },
    {
     "n": 4,
-    "inicio": 20.98,
-    "fin": 25.8,
+    "inicio": 18.2,
+    "fin": 22.38,
     "frase": "Hasta «hasta» lo es. Y «barrio». Y «tarea».",
     "tipo": "dibujo"
    },
    {
     "n": 5,
-    "inicio": 25.8,
-    "fin": 32.12,
+    "inicio": 22.38,
+    "fin": 28.8,
     "frase": "Pero la más rara es «cifra»: en árabe significaba «vacío», el nombre que daban al cero.",
     "tipo": "dibujo"
    },
    {
     "n": 6,
-    "inicio": 32.12,
-    "fin": 37.4,
+    "inicio": 28.8,
+    "fin": 33.52,
     "frase": "Así que cada vez que dices un número, usas una palabra que nació para nombrar la nada.",
     "tipo": "dibujo"
    },
    {
     "n": 7,
-    "inicio": 37.4,
-    "fin": 41.98,
+    "inicio": 33.52,
+    "fin": 37.72,
     "frase": "Mándaselo a quien crea que no sabe ni una palabra de árabe.",
     "tipo": "dibujo"
    }
@@ -3555,7 +3555,7 @@
   "metricas": [],
   "id": "2026-11-29-2045",
   "texto": "«Ojalá» es una oración disfrazada de palabra «Ojalá» viene de una expresión árabe que invocaba a Dios, y se quedó en el castellano durante los siglos de convivencia en la península. Los expertos calculan entre 2.000 y 4.000 arabismos, y «cifra» nació como el nombre del cero. ¿Cuál es tu palabra favorita de origen árabe? 📚 Mándaselo a quien crea que no sabe ni una palabra de árabe. «Ojalá» es una oración disfrazada de palabra: cada vez que la dices, rezas sin darte cuenta, y viene de una frase árabe que significaba algo como «quiera Dios», y se quedó en el castellano tras siglos de convivencia, pero no vino sola: según quién las cuente, entre 2.000 y 4.000 palabras del español son árabes. Hasta «hasta» lo es. Y «barrio». Y «tarea». Pero la más rara es «cifra»: en árabe significaba «vacío», el nombre que daban al cero. Así que cada vez que dices un número, usas una palabra que nació para nombrar la nada. Mándaselo a quien crea que no sabe ni una palabra de árabe.",
-  "familia": "tum",
+  "familia": "madera",
   "voz": "43h7ymOnaaYdWr3dRbsS",
   "experimento": {
    "variable": "gancho_tipo",
@@ -3585,6 +3585,198 @@
     "texto_0s": "sí",
     "personaje": "sí",
     "por_que": "Abre con una paradoja clara y texto grande desde el segundo 0, y los reenganches (cifra, 2.000-4.000 palabras) aguantan; pero no promete una recompensa concreta y el ritmo es didáctico."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-11-28-1415",
+  "titulo": "Te enseñaron que crujirte los nudillos da artrosis. Es falso.",
+  "fecha": "2026-11-27",
+  "duracion": 38.9,
+  "estilo": "papel",
+  "serie": "Mito #11",
+  "gancho": "Te enseñaron que crujirte los nudillos da artrosis. Es falso.",
+  "palabras": 108,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 4.56,
+    "frase": "Te enseñaron que crujirte los nudillos da artrosis. Es falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 4.56,
+    "fin": 9.26,
+    "frase": "Y un médico de California lo comprobó con un experimento muy sencillo:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 9.26,
+    "fin": 13.32,
+    "frase": "durante más de 60 años solo crujió la mano izquierda y dejó la derecha en paz.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 13.32,
+    "fin": 18.22,
+    "frase": "Y al final ninguna tenía artrosis, y ganó un premio Ig Nobel.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 18.22,
+    "fin": 23.54,
+    "frase": "¿Y ese chasquido? Una cavidad de gas que se forma de golpe en el líquido de la articulación,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 23.54,
+    "fin": 27.76,
+    "frase": "y luego tarda unos 20 minutos en poder sonar otra vez.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 27.76,
+    "fin": 33.3,
+    "frase": "Pero un solo médico no es toda la ciencia, y otros estudios tampoco hallaron más artrosis.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 33.3,
+    "fin": 38.92,
+    "frase": "Así que mándaselo a quien te lleva años regañando por crujirte los dedos.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-11-28-1415",
+  "texto": "Te enseñaron que crujirte los nudillos da artrosis. Es falso. Mito #11 · Crujirte los nudillos no te da artrosis. El médico Donald Unger crujió solo la mano izquierda durante más de 60 años y no encontró ninguna diferencia con la derecha; ganó un Ig Nobel por ello. Eso sí, no fue un estudio ciego y algunos trabajos han visto algo más de hinchazón en quien lo hace mucho. Mándaselo a quien te regaña por crujirte los dedos. 🤞 Te enseñaron que crujirte los nudillos da artrosis. Es falso. Y un médico de California lo comprobó con un experimento muy sencillo: durante más de 60 años solo crujió la mano izquierda y dejó la derecha en paz. Y al final ninguna tenía artrosis, y ganó un premio Ig Nobel. ¿Y ese chasquido? Una cavidad de gas que se forma de golpe en el líquido de la articulación, y luego tarda unos 20 minutos en poder sonar otra vez. Pero un solo médico no es toda la ciencia, y otros estudios tampoco hallaron más artrosis. Así que mándaselo a quien te lleva años regañando por crujirte los dedos.",
+  "familia": "marimba",
+  "voz": "W5JElH3dK1UYYAiHH7uh",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-29",
+   "medido": {
+    "palabras_s": 2.78,
+    "escenas_min": 12.3,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 10,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "cuerpo humano",
+    "emocion": "asombro",
+    "gancho_tipo": "contradicción",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Abre con un mito conocido y un «Es falso» visible desde el segundo 0, con una mano ilustrada expresiva. El ritmo de datos es bueno, pero el gancho no promete nada concreto que obligue a esperar."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-11-29-1315",
+  "titulo": "Te enseñaron que los billetes son de papel. Es falso",
+  "fecha": "2026-11-27",
+  "duracion": 40.3,
+  "estilo": "pop",
+  "serie": "Mito #13",
+  "gancho": "Te enseñaron que los billetes son de papel. Es falso.",
+  "palabras": 107,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.62,
+    "frase": "Te enseñaron que los billetes son de papel. Es falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.62,
+    "fin": 11.64,
+    "frase": "Entonces, ¿de qué están hechos? Los de euro, de algodón puro, y los dólares, de algodón con un toque de lino,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 11.64,
+    "fin": 15,
+    "frase": "y por eso aguantan lo que el papel de árbol no aguanta:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 15,
+    "fin": 21.54,
+    "frase": "un billete de dólar necesita unos 4.000 dobleces, adelante y atrás, antes de rasgarse.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 21.54,
+    "fin": 29.34,
+    "frase": "Y ese tacto crujiente que notas al contarlos es la fibra, con la marca de agua y el hilo de seguridad metidos dentro.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 29.34,
+    "fin": 36.1,
+    "frase": "Así que, cuando pagas, no sostienes un trozo de árbol: sostienes unas fibras de algodón prensadas.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 36.1,
+    "fin": 40.26,
+    "frase": "Mándaselo a quien todavía cree que el dinero es de papel.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-11-29-1315",
+  "texto": "Te enseñaron que los billetes son de papel. Es falso Mito #13 · Los billetes no son de papel. Los de euro son de fibra de algodón y los de dólar, de algodón con un 25 % de lino. Por eso aguantan unos 4.000 dobleces antes de rasgarse (dato del dólar) y por eso notas ese tacto crujiente. ¿A quién se lo mandas? 💶 Te enseñaron que los billetes son de papel. Es falso. Entonces, ¿de qué están hechos? Los de euro, de algodón puro, y los dólares, de algodón con un toque de lino, y por eso aguantan lo que el papel de árbol no aguanta: un billete de dólar necesita unos 4.000 dobleces, adelante y atrás, antes de rasgarse. Y ese tacto crujiente que notas al contarlos es la fibra, con la marca de agua y el hilo de seguridad metidos dentro. Así que, cuando pagas, no sostienes un trozo de árbol: sostienes unas fibras de algodón prensadas. Mándaselo a quien todavía cree que el dinero es de papel.",
+  "familia": "kalimba",
+  "voz": "5egO01tkUjEzu7xSSE8M",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-29",
+   "medido": {
+    "palabras_s": 2.66,
+    "escenas_min": 10.4,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 10,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "economía",
+    "emocion": "asombro",
+    "gancho_tipo": "contradicción",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí"
    }
   }
  }
