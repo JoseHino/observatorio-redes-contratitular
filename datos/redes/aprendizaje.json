@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T19:20:54.028Z",
+ "actualizado": "2026-11-29T20:20:05.018Z",
  "publicaciones": 160,
  "videos": 46,
  "factores": {
@@ -121,7 +121,7 @@
    "facebook": {
     "n": 40,
     "videos": 40,
-    "vistas": 1.21,
+    "vistas": 1.2,
     "interaccion": 0.92
    }
   },
@@ -179,7 +179,7 @@
    "Animales": {
     "n": 12,
     "videos": 3,
-    "vistas": 0.88,
+    "vistas": 0.87,
     "interaccion": 1.21
    },
    "Dinero": {
@@ -311,7 +311,7 @@
    "corto (≤12)": {
     "n": 100,
     "videos": 25,
-    "vistas": 1.14,
+    "vistas": 1.13,
     "interaccion": 1.16
    }
   },
@@ -399,7 +399,7 @@
    "naturaleza": {
     "n": 12,
     "videos": 3,
-    "vistas": 0.88,
+    "vistas": 0.87,
     "interaccion": 1.21
    },
    "economía": {
@@ -426,7 +426,7 @@
     "n": 124,
     "videos": 31,
     "vistas": 1.11,
-    "interaccion": 1.01
+    "interaccion": 1
    },
    "intriga": {
     "n": 12,
@@ -469,7 +469,7 @@
    "segunda persona": {
     "n": 28,
     "videos": 7,
-    "vistas": 1.13,
+    "vistas": 1.12,
     "interaccion": 1.33
    }
   },
@@ -549,7 +549,7 @@
    "llamada a la acción": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.16,
+    "vistas": 1.15,
     "interaccion": 1.32
    }
   },
@@ -571,7 +571,7 @@
    "sí": {
     "n": 136,
     "videos": 34,
-    "vistas": 1.08,
+    "vistas": 1.07,
     "interaccion": 1
    }
   },
@@ -579,7 +579,7 @@
    "sí": {
     "n": 136,
     "videos": 34,
-    "vistas": 1.08,
+    "vistas": 1.07,
     "interaccion": 1
    }
   },
@@ -631,7 +631,7 @@
    "pop": {
     "n": 12,
     "videos": 3,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 1.41
    },
    "marimba": {
@@ -675,7 +675,7 @@
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 8,
     "videos": 2,
-    "vistas": 1.57,
+    "vistas": 1.55,
     "interaccion": 1.14
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -707,7 +707,7 @@
    "contradicción": {
     "n": 28,
     "videos": 7,
-    "vistas": 1.25,
+    "vistas": 1.24,
     "interaccion": 1.18
    },
    "pregunta": {
@@ -835,7 +835,7 @@
    "detalle": {
     "mejor": {
      "v": "corto (≤12)",
-     "vistas": 1.14,
+     "vistas": 1.13,
      "interaccion": 1.16,
      "n": 100
     },
@@ -847,7 +847,7 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.14× el alcance medio (25 vídeos) e interacción 1.16×; frente a largo (>12) 0.93× (9 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.13× el alcance medio (25 vídeos) e interacción 1.16×; frente a largo (>12) 0.93× (9 vídeos)."
   },
   {
    "tipo": "regla",
@@ -902,7 +902,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.11,
-     "interaccion": 1.01,
+     "interaccion": 1,
      "n": 124
     },
     "resto": [
@@ -913,7 +913,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.11× el alcance medio (31 vídeos) e interacción 1.01×; frente a intriga 0.78× (3 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.11× el alcance medio (31 vídeos) e interacción 1.00×; frente a intriga 0.78× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -967,11 +967,11 @@
  ],
  "pesos": {
   "familia": {
-   "pop": 0.121,
+   "pop": 0.12,
    "gota": 0.081,
    "madera": 0.11,
    "marimba": 0.114,
-   "kalimba": 0.112,
+   "kalimba": 0.113,
    "campanita": 0.119,
    "cuerda": 0.1,
    "burbuja": 0.11,
@@ -1070,13 +1070,6 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-11-28-2215",
-   "titulo": "Te enseñaron que los peces olvidan en 3 segundos. Es falso",
-   "indice": 1.29,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
-  },
-  {
    "id": "2026-11-12-2200",
    "titulo": "El plástico de burbujas nació como papel pintado y fracasó dos veces",
    "indice": 1.27,
@@ -1089,6 +1082,13 @@
    "indice": 1.26,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
+  },
+  {
+   "id": "2026-11-28-2215",
+   "titulo": "Te enseñaron que los peces olvidan en 3 segundos. Es falso",
+   "indice": 1.24,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
   },
   {
    "id": "2026-11-11-2045",
