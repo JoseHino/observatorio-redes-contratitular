@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T03:19:01.876Z",
+ "actualizado": "2026-11-29T04:19:07.808Z",
  "publicaciones": 156,
  "videos": 46,
  "factores": {
@@ -43,7 +43,7 @@
    "sábado": {
     "n": 20,
     "videos": 8,
-    "vistas": 1.21,
+    "vistas": 1.2,
     "interaccion": 0.96
    }
   },
@@ -713,6 +713,33 @@
   }
  },
  "conclusiones": [
+  {
+   "tipo": "hipotesis",
+   "factor": "día",
+   "mejor": "domingo",
+   "n": 46,
+   "detalle": {
+    "mejor": {
+     "v": "domingo",
+     "vistas": 1.44,
+     "interaccion": 0.73,
+     "n": 20
+    },
+    "resto": [
+     {
+      "v": "sábado",
+      "vistas": 1.2,
+      "n": 20
+     },
+     {
+      "v": "jueves",
+      "vistas": 1.19,
+      "n": 24
+     }
+    ]
+   },
+   "texto": "día: «domingo» consigue 1.44× el alcance medio (7 vídeos) e interacción 0.73×; frente a sábado 1.20× (8 vídeos), jueves 1.19× (6 vídeos)."
+  },
   {
    "tipo": "hipotesis",
    "factor": "franja",
