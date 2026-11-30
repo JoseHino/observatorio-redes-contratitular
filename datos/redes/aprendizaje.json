@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:21:41.284Z",
+ "actualizado": "2026-11-30T01:20:03.827Z",
  "publicaciones": 164,
  "videos": 47,
  "factores": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 72,
     "videos": 20,
-    "vistas": 0.97,
+    "vistas": 0.96,
     "interaccion": 0.92
    },
    "mediodía": {
@@ -291,7 +291,7 @@
    "con cifra": {
     "n": 32,
     "videos": 8,
-    "vistas": 0.87,
+    "vistas": 0.86,
     "interaccion": 0.86
    },
    "afirmación": {
@@ -311,7 +311,7 @@
    "largo (>12)": {
     "n": 36,
     "videos": 9,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 0.65
    },
    "corto (≤12)": {
@@ -457,7 +457,7 @@
    "contradicción": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.03,
+    "vistas": 1.04,
     "interaccion": 0.79
    },
    "misterio": {
@@ -607,7 +607,7 @@
    "gota": {
     "n": 12,
     "videos": 3,
-    "vistas": 0.99,
+    "vistas": 0.98,
     "interaccion": 0.46
    },
    "burbuja": {
@@ -656,7 +656,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 0.94,
-    "interaccion": 1
+    "interaccion": 0.99
    }
   },
   "voz": {
@@ -688,12 +688,12 @@
     "n": 8,
     "videos": 2,
     "vistas": 0.94,
-    "interaccion": 1
+    "interaccion": 0.99
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.17,
+    "vistas": 1.16,
     "interaccion": 1.31
    },
    "Nh2zY9kknu6z4pZy6FhD": {
@@ -745,12 +745,12 @@
      },
      {
       "v": "noche",
-      "vistas": 0.97,
+      "vistas": 0.96,
       "n": 72
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.83×; frente a mediodía 1.00× (23 vídeos), noche 0.97× (20 vídeos)."
+   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.83×; frente a mediodía 1.00× (23 vídeos), noche 0.96× (20 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -821,12 +821,12 @@
     "resto": [
      {
       "v": "largo (>12)",
-      "vistas": 0.93,
+      "vistas": 0.92,
       "n": 36
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.12× el alcance medio (26 vídeos) e interacción 1.13×; frente a largo (>12) 0.93× (9 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.12× el alcance medio (26 vídeos) e interacción 1.13×; frente a largo (>12) 0.92× (9 vídeos)."
   },
   {
    "tipo": "regla",
@@ -950,7 +950,7 @@
    "gota": 0.081,
    "madera": 0.111,
    "marimba": 0.115,
-   "kalimba": 0.107,
+   "kalimba": 0.106,
    "campanita": 0.12,
    "cuerda": 0.101,
    "burbuja": 0.111,
@@ -1129,16 +1129,16 @@
    "indice": 0.95
   },
   {
-   "id": "2026-11-09-1330",
-   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.91
-  },
-  {
    "id": "2026-11-18-2030",
    "titulo": "Más de 140 horas distintas en un país: los trenes inventaron la tuya",
    "indice": 0.91,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
+  },
+  {
+   "id": "2026-11-09-1330",
+   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
+   "indice": 0.9
   },
   {
    "id": "2026-11-29-1315",
@@ -1179,7 +1179,7 @@
   {
    "id": "2026-11-09-2100-v2",
    "titulo": "Por qué huele tan bien la lluvia: el olor que fabrican las bacterias",
-   "indice": 0.72
+   "indice": 0.71
   },
   {
    "id": "2026-11-10-2200",
