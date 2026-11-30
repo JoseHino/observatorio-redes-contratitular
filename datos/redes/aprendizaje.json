@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T02:19:43.731Z",
+ "actualizado": "2026-11-30T03:18:53.804Z",
  "publicaciones": 164,
  "videos": 47,
  "factores": {
@@ -8,7 +8,7 @@
     "n": 24,
     "videos": 8,
     "vistas": 1.34,
-    "interaccion": 0.74
+    "interaccion": 0.73
    },
    "lunes": {
     "n": 20,
@@ -78,7 +78,7 @@
     "n": 56,
     "videos": 17,
     "vistas": 1.03,
-    "interaccion": 1.09
+    "interaccion": 1.08
    },
    "14-16 h": {
     "n": 24,
@@ -129,7 +129,7 @@
    "pop": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.18,
+    "vistas": 1.19,
     "interaccion": 1.05
    },
    "pizarra": {
@@ -264,7 +264,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.94,
-    "interaccion": 0.87
+    "interaccion": 0.86
    }
   },
   "duración": {
@@ -957,9 +957,9 @@
    "tum": 0.134
   },
   "estilo": {
-   "papel": 0.236,
+   "papel": 0.235,
    "neon": 0.177,
-   "pop": 0.212,
+   "pop": 0.213,
    "pizarra": 0.184,
    "limpio": 0.191
   }
@@ -1129,16 +1129,16 @@
    "indice": 0.95
   },
   {
+   "id": "2026-11-29-1315",
+   "titulo": "Te enseñaron que los billetes son de papel. Es falso",
+   "indice": 0.92
+  },
+  {
    "id": "2026-11-18-2030",
    "titulo": "Más de 140 horas distintas en un país: los trenes inventaron la tuya",
    "indice": 0.91,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
-  },
-  {
-   "id": "2026-11-29-1315",
-   "titulo": "Te enseñaron que los billetes son de papel. Es falso",
-   "indice": 0.91
   },
   {
    "id": "2026-11-09-1330",
