@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T16:19:46.884Z",
+ "actualizado": "2026-11-30T17:21:37.883Z",
  "publicaciones": 168,
  "videos": 48,
  "factores": {
@@ -8,7 +8,7 @@
     "n": 28,
     "videos": 9,
     "vistas": 1.26,
-    "interaccion": 0.74
+    "interaccion": 0.75
    },
    "lunes": {
     "n": 20,
@@ -58,7 +58,7 @@
     "n": 80,
     "videos": 23,
     "vistas": 1,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "tarde": {
     "n": 12,
@@ -78,7 +78,7 @@
     "n": 56,
     "videos": 17,
     "vistas": 1.03,
-    "interaccion": 1.09
+    "interaccion": 1.1
    },
    "14-16 h": {
     "n": 24,
@@ -310,7 +310,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.26,
-    "interaccion": 0.99
+    "interaccion": 1
    }
   },
   "gancho largo": {
@@ -324,7 +324,7 @@
     "n": 104,
     "videos": 26,
     "vistas": 1.12,
-    "interaccion": 1.14
+    "interaccion": 1.15
    }
   },
   "escenas de datos": {
@@ -379,7 +379,7 @@
    "sí": {
     "n": 44,
     "videos": 11,
-    "vistas": 0.96,
+    "vistas": 0.97,
     "interaccion": 1.09
    },
    "no": {
@@ -406,7 +406,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 1.12,
-    "interaccion": 0.86
+    "interaccion": 0.87
    },
    "naturaleza": {
     "n": 12,
@@ -424,7 +424,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.83,
-    "interaccion": 0.83
+    "interaccion": 0.82
    },
    "geografía": {
     "n": 8,
@@ -476,7 +476,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.26,
-    "interaccion": 0.99
+    "interaccion": 1
    },
    "segunda persona": {
     "n": 28,
@@ -522,7 +522,7 @@
     "n": 68,
     "videos": 17,
     "vistas": 1.16,
-    "interaccion": 1.05
+    "interaccion": 1.06
    }
   },
   "giro": {
@@ -575,7 +575,7 @@
    "sí": {
     "n": 140,
     "videos": 35,
-    "vistas": 1.04,
+    "vistas": 1.05,
     "interaccion": 0.98
    },
    "no": {
@@ -632,7 +632,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.58,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "madera": {
     "n": 20,
@@ -732,7 +732,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.26,
-    "interaccion": 0.99
+    "interaccion": 1
    }
   }
  },
@@ -827,7 +827,7 @@
     "mejor": {
      "v": "corto (≤12)",
      "vistas": 1.12,
-     "interaccion": 1.14,
+     "interaccion": 1.15,
      "n": 104
     },
     "resto": [
@@ -838,7 +838,7 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.12× el alcance medio (26 vídeos) e interacción 1.14×; frente a largo (>12) 0.92× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.12× el alcance medio (26 vídeos) e interacción 1.15×; frente a largo (>12) 0.92× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -937,7 +937,7 @@
     "mejor": {
      "v": "tum",
      "vistas": 1.58,
-     "interaccion": 1.05,
+     "interaccion": 1.06,
      "n": 16
     },
     "resto": [
@@ -953,7 +953,7 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.05×; frente a campanita 1.23× (7 vídeos), marimba 1.11× (2 vídeos)."
+   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.06×; frente a campanita 1.23× (7 vídeos), marimba 1.11× (2 vídeos)."
   }
  ],
  "pesos": {
@@ -961,7 +961,7 @@
    "pop": 0.121,
    "gota": 0.081,
    "madera": 0.108,
-   "marimba": 0.116,
+   "marimba": 0.115,
    "kalimba": 0.106,
    "campanita": 0.121,
    "cuerda": 0.101,
