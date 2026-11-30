@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T03:18:53.804Z",
+ "actualizado": "2026-11-30T04:19:10.992Z",
  "publicaciones": 164,
  "videos": 47,
  "factores": {
@@ -58,7 +58,7 @@
     "n": 80,
     "videos": 23,
     "vistas": 1,
-    "interaccion": 0.98
+    "interaccion": 0.97
    },
    "tarde": {
     "n": 12,
@@ -129,7 +129,7 @@
    "pop": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.19,
+    "vistas": 1.18,
     "interaccion": 1.05
    },
    "pizarra": {
@@ -326,7 +326,7 @@
     "n": 128,
     "videos": 32,
     "vistas": 1.14,
-    "interaccion": 1.03
+    "interaccion": 1.02
    },
    "sí": {
     "n": 12,
@@ -360,7 +360,7 @@
     "n": 92,
     "videos": 23,
     "vistas": 0.96,
-    "interaccion": 0.93
+    "interaccion": 0.92
    },
    "medios": {
     "n": 48,
@@ -656,7 +656,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 0.94,
-    "interaccion": 0.99
+    "interaccion": 0.98
    }
   },
   "voz": {
@@ -688,7 +688,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 0.94,
-    "interaccion": 0.99
+    "interaccion": 0.98
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 4,
@@ -837,7 +837,7 @@
     "mejor": {
      "v": "no",
      "vistas": 1.14,
-     "interaccion": 1.03,
+     "interaccion": 1.02,
      "n": 128
     },
     "resto": [
@@ -848,7 +848,7 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.14× el alcance medio (32 vídeos) e interacción 1.03×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.14× el alcance medio (32 vídeos) e interacción 1.02×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -957,9 +957,9 @@
    "tum": 0.134
   },
   "estilo": {
-   "papel": 0.235,
+   "papel": 0.236,
    "neon": 0.177,
-   "pop": 0.213,
+   "pop": 0.212,
    "pizarra": 0.184,
    "limpio": 0.191
   }
@@ -1129,16 +1129,16 @@
    "indice": 0.95
   },
   {
-   "id": "2026-11-29-1315",
-   "titulo": "Te enseñaron que los billetes son de papel. Es falso",
-   "indice": 0.92
-  },
-  {
    "id": "2026-11-18-2030",
    "titulo": "Más de 140 horas distintas en un país: los trenes inventaron la tuya",
    "indice": 0.91,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
+  },
+  {
+   "id": "2026-11-29-1315",
+   "titulo": "Te enseñaron que los billetes son de papel. Es falso",
+   "indice": 0.91
   },
   {
    "id": "2026-11-09-1330",
