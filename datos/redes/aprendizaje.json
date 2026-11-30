@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T01:20:03.827Z",
+ "actualizado": "2026-11-30T02:19:43.731Z",
  "publicaciones": 164,
  "videos": 47,
  "factores": {
@@ -130,7 +130,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.18,
-    "interaccion": 1.06
+    "interaccion": 1.05
    },
    "pizarra": {
     "n": 28,
@@ -263,7 +263,7 @@
    "Mito #13": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.93,
+    "vistas": 0.94,
     "interaccion": 0.87
    }
   },
@@ -957,11 +957,11 @@
    "tum": 0.134
   },
   "estilo": {
-   "papel": 0.235,
+   "papel": 0.236,
    "neon": 0.177,
-   "pop": 0.213,
+   "pop": 0.212,
    "pizarra": 0.184,
-   "limpio": 0.19
+   "limpio": 0.191
   }
  },
  "horas_recomendadas": [
@@ -1136,13 +1136,13 @@
    "variante": "cifra chocante"
   },
   {
-   "id": "2026-11-09-1330",
-   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.9
-  },
-  {
    "id": "2026-11-29-1315",
    "titulo": "Te enseñaron que los billetes son de papel. Es falso",
+   "indice": 0.91
+  },
+  {
+   "id": "2026-11-09-1330",
+   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
    "indice": 0.9
   },
   {
