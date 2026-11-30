@@ -3779,5 +3779,1139 @@
     "personaje": "sí"
    }
   }
+ },
+ {
+  "carpeta": "2026-11-30-1215",
+  "titulo": "Te enseñaron que la Gran Muralla se ve desde el espacio. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 34.3,
+  "estilo": "limpio",
+  "serie": "Mito #14",
+  "gancho": "¿La Gran Muralla se ve desde el espacio? Falso.",
+  "palabras": 102,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.44,
+    "frase": "¿La Gran Muralla se ve desde el espacio? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.44,
+    "fin": 6.78,
+    "frase": "Y no es por corta: el problema es lo estrecha que es.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 6.78,
+    "fin": 11.77,
+    "frase": "Mide unos 6 metros de ancho, como una calle, y está hecha con la piedra del propio monte,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.77,
+    "fin": 16.65,
+    "frase": "así que verla desde la estación espacial es como distinguir un lápiz a medio kilómetro.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 16.65,
+    "fin": 20.45,
+    "frase": "El primer astronauta chino la buscó desde su nave: no la vio.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 20.45,
+    "fin": 24.67,
+    "frase": "Y lo más curioso: el mito ya se imprimía en 1932,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 24.67,
+    "fin": 29.72,
+    "frase": "cuando nadie había salido de la Tierra para comprobarlo. Sonaba bien, y se repitió.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 29.72,
+    "fin": 34.3,
+    "frase": "Mándaselo a quien todavía cree que se ve desde la Luna.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-11-30-1215",
+  "texto": "Te enseñaron que la Gran Muralla se ve desde el espacio. Es falso Mito #14 · La Gran Muralla no se ve a simple vista desde el espacio, y desde la Luna, menos todavía. Con un teleobjetivo sí se ha fotografiado desde la estación espacial, pero a ojo se pierde: es estrecha y del mismo color que los montes por los que pasa. Lo que sí se ve de noche son las luces de las ciudades. ¿A quién se lo mandas? 🌏 ¿La Gran Muralla se ve desde el espacio? Falso. Y no es por corta: el problema es lo estrecha que es. Mide unos 6 metros de ancho, como una calle, y está hecha con la piedra del propio monte, así que verla desde la estación espacial es como distinguir un lápiz a medio kilómetro. El primer astronauta chino la buscó desde su nave: no la vio. Y lo más curioso: el mito ya se imprimía en 1932, cuando nadie había salido de la Tierra para comprobarlo. Sonaba bien, y se repitió. Mándaselo a quien todavía cree que se ve desde la Luna.",
+  "familia": "pop",
+  "voz": "Nh2zY9kknu6z4pZy6FhD",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.97,
+    "escenas_min": 14,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 9,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "historia",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Gancho claro con texto grande y sello FALSO desde el segundo 0, pero la respuesta se da en la primera frase y no hay promesa; solo el giro de 1932 retiene hasta el final."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-11-30-1930",
+  "titulo": "Te enseñaron que el microondas calienta de dentro afuera. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 31.9,
+  "estilo": "papel",
+  "serie": "Mito #15",
+  "gancho": "Te enseñaron que el microondas calienta de dentro afuera. Es falso.",
+  "palabras": 108,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.61,
+    "frase": "Te enseñaron que el microondas calienta de dentro afuera. Es falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.61,
+    "fin": 7.6,
+    "frase": "Si lo fuera, la lasaña no saldría ardiendo por los bordes y helada en el centro.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 7.6,
+    "fin": 11.68,
+    "frase": "Y es que las ondas solo entran unos 3 centímetros, unos dos dedos de ancho,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.68,
+    "fin": 13.79,
+    "frase": "calientan el agua de esa capa de fuera,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 13.79,
+    "fin": 17.84,
+    "frase": "y el centro se entera después, poco a poco, igual que un filete en la sartén.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 17.84,
+    "fin": 23.06,
+    "frase": "Por eso el envase dice «dejar reposar»: es lo que tarda el calor en llegar al centro.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 23.06,
+    "fin": 26.9,
+    "frase": "Pruébalo esta noche: pincha el centro y el borde de lo que calientes.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 26.9,
+    "fin": 31.94,
+    "frase": "Y mándaselo a quien todavía cree que el microondas cocina por dentro.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-11-30-1930",
+  "texto": "Te enseñaron que el microondas calienta de dentro afuera. Es falso Mito #15 · Las microondas solo entran unos 2,5-4 cm en la comida: agitan el agua de esa capa y el resto se calienta por contacto, de fuera adentro, como en una sartén. Por eso en un plato grueso los bordes queman y el centro sigue frío, y por eso conviene removerlo a mitad y dejarlo reposar un par de minutos. Esta noche, pincha el centro y el borde y compara. ¿A quién se lo mandas? 🍲 Te enseñaron que el microondas calienta de dentro afuera. Es falso. Si lo fuera, la lasaña no saldría ardiendo por los bordes y helada en el centro. Y es que las ondas solo entran unos 3 centímetros, unos dos dedos de ancho, calientan el agua de esa capa de fuera, y el centro se entera después, poco a poco, igual que un filete en la sartén. Por eso el envase dice «dejar reposar»: es lo que tarda el calor en llegar al centro. Pruébalo esta noche: pincha el centro y el borde de lo que calientes. Y mándaselo a quien todavía cree que el microondas cocina por dentro.",
+  "familia": "cuerda",
+  "voz": "RgXx32WYOGrd7gFNifSf",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 3.39,
+    "escenas_min": 15,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 11,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "ciencia",
+    "emocion": "asombro",
+    "gancho_tipo": "segunda persona",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Gancho claro con texto grande y el sello FALSO, más un mito cotidiano muy cercano; pero el movimiento visual es mínimo y el ritmo del guion es explicativo, lo que puede hacer decaer la atención."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-01-1415",
+  "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 37.1,
+  "estilo": "neon",
+  "serie": "Mito #16",
+  "gancho": "¿El chicle tragado se queda 7 años dentro? Falso.",
+  "palabras": 99,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 4.68,
+    "frase": "¿El chicle tragado se queda 7 años dentro? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 4.68,
+    "fin": 7.9,
+    "frase": "Lo raro es que tu cuerpo, de verdad, no puede digerirlo,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 7.9,
+    "fin": 14.1,
+    "frase": "porque la goma del chicle está hecha para no deshacerse: tus jugos solo le quitan el azúcar y el sabor.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 14.1,
+    "fin": 20.49,
+    "frase": "Entonces, ¿por qué no se queda? Porque tu intestino no guarda nada: la va empujando con la comida,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 20.49,
+    "fin": 24.71,
+    "frase": "y en unos días sale por donde sale todo. Entera.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 24.71,
+    "fin": 31.98,
+    "frase": "Una médica de digestivo de Duke dice que, en todas sus endoscopias, nunca ha visto un chicle esperando.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 31.98,
+    "fin": 37.11,
+    "frase": "Mándaselo a quien todavía se asusta cada vez que se traga un chicle.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-01-1415",
+  "texto": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso Mito #16 · La goma base del chicle está hecha para aguantar horas de masticado y tu estómago tampoco puede con ella: los jugos solo le quitan el azúcar y el aroma. Pero el intestino no se queda con nada: lo va empujando junto con la comida y sale entero, normalmente en menos de una semana. Eso sí, no es para tragárselos a puñados: en casos muy raros, muchos chicles juntos han llegado a atascar el intestino de niños pequeños. ¿A quién le contaban de pequeño lo de los 7 años? 🍬 ¿El chicle tragado se queda 7 años dentro? Falso. Lo raro es que tu cuerpo, de verdad, no puede digerirlo, porque la goma del chicle está hecha para no deshacerse: tus jugos solo le quitan el azúcar y el sabor. Entonces, ¿por qué no se queda? Porque tu intestino no guarda nada: la va empujando con la comida, y en unos días sale por donde sale todo. Entera. Una médica de digestivo de Duke dice que, en todas sus endoscopias, nunca ha visto un chicle esperando. Mándaselo a quien todavía se asusta cada vez que se traga un chicle.",
+  "familia": "kalimba",
+  "voz": "W5JElH3dK1UYYAiHH7uh",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.67,
+    "escenas_min": 11.3,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 9,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "cuerpo humano",
+    "emocion": "intriga",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Abre con un mito conocido y un chicle rosa con cara, con texto grande, pero la primera frase ya da el veredicto «Falso» y quita la tensión; lo que retiene es el porqué."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-01-2145",
+  "titulo": "¿Por qué la Luna parece gigante al salir? No es la atmósfera",
+  "fecha": "2026-11-29",
+  "duracion": 35.9,
+  "estilo": "pop",
+  "serie": "Espacio",
+  "gancho": "¿Por qué la Luna parece gigante al salir?",
+  "palabras": 100,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 2.86,
+    "frase": "¿Por qué la Luna parece gigante al salir?",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 2.86,
+    "fin": 6.8,
+    "frase": "No está más cerca, ni el aire la aumenta como una lupa:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 6.8,
+    "fin": 11.87,
+    "frase": "en el horizonte está algo más lejos, y en una foto mide igual.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.87,
+    "fin": 16.09,
+    "frase": "Así que el truco no está en el cielo, sino en tu cabeza:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 16.09,
+    "fin": 21.16,
+    "frase": "se cree que tu cerebro ve el horizonte más lejos, y agranda lo que hay allí.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 21.16,
+    "fin": 26.47,
+    "frase": "Aunque ni eso lo explica todo: hasta los astronautas en órbita la ven enorme.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 26.47,
+    "fin": 31.05,
+    "frase": "Pruébalo esta noche: mírala por un tubo de papel y verás cómo encoge.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 31.05,
+    "fin": 35.88,
+    "frase": "Mándaselo a quien siempre dice que hoy la Luna está enorme.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-01-2145",
+  "texto": "¿Por qué la Luna parece gigante al salir? No es la atmósfera La ilusión lunar se conoce desde la Antigüedad y todavía no tiene una explicación cerrada. Lo que sí está medido: con el mismo zoom, la Luna sale igual de grande en la foto al salir que a medianoche, y en el horizonte está incluso un 1,5 % más lejos. Si no tienes un tubo a mano, prueba a taparla con la uña del dedo con el brazo estirado: verás que siempre mide lo mismo. ¿A quién se lo vas a mandar? ¿Por qué la Luna parece gigante al salir? No está más cerca, ni el aire la aumenta como una lupa: en el horizonte está algo más lejos, y en una foto mide igual. Así que el truco no está en el cielo, sino en tu cabeza: se cree que tu cerebro ve el horizonte más lejos, y agranda lo que hay allí. Aunque ni eso lo explica todo: hasta los astronautas en órbita la ven enorme. Pruébalo esta noche: mírala por un tubo de papel y verás cómo encoge. Mándaselo a quien siempre dice que hoy la Luna está enorme.",
+  "familia": "campanita",
+  "voz": "Qvbf0AoA7UZSgJUp8Ba5",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.79,
+    "escenas_min": 13.4,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 8,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "ciencia",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Una pregunta cotidiana con titular grande y Luna con cara en el primer fotograma, más el giro «es tu cerebro», enganchan; el dibujo casi estático y los 36 s pueden hacer que se abandone."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-02-1300",
+  "titulo": "Te enseñaron que bostezamos por falta de oxígeno. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 37,
+  "estilo": "pizarra",
+  "serie": "Mito #17",
+  "gancho": "¿Bostezamos por falta de oxígeno? Falso.",
+  "palabras": 101,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.02,
+    "frase": "¿Bostezamos por falta de oxígeno? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.02,
+    "fin": 5.69,
+    "frase": "Y al final sabrás por qué ahora te entra un bostezo.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 5.69,
+    "fin": 10.04,
+    "frase": "En 1987, un psicólogo puso a estudiantes a respirar oxígeno puro",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 10.04,
+    "fin": 15.04,
+    "frase": "y aire cargado de dióxido de carbono: respiraban más rápido, pero no bostezaban más.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 15.04,
+    "fin": 19.16,
+    "frase": "Y ni con ejercicio: respiraban el doble y bostezaban igual.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 19.16,
+    "fin": 24.55,
+    "frase": "Por eso, una de las ideas más estudiadas es otra: el bostezo enfriaría el cerebro.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 24.55,
+    "fin": 29.66,
+    "frase": "Pero lo más raro es que se contagia: casi la mitad bosteza al ver bostezar a otro,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 29.66,
+    "fin": 32.92,
+    "frase": "y hasta leerlo funciona. ¿Has bostezado ya?",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 9,
+    "inicio": 32.92,
+    "fin": 37.01,
+    "frase": "Mándaselo a quien cree que bostezas por falta de aire.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-02-1300",
+  "texto": "Te enseñaron que bostezamos por falta de oxígeno. Es falso Mito #17 · El experimento lo hizo el psicólogo Robert Provine con estudiantes universitarios: ni el oxígeno puro ni el aire cargado de CO2 cambiaron cuántas veces bostezaban, y el ejercicio duplicaba la respiración sin sumar ni un bostezo. Una de las explicaciones con más estudios detrás es que el bostezo ayuda a refrescar el cerebro, aunque sigue siendo una hipótesis. Haz la prueba: bosteza delante de alguien sin avisar y cuenta cuánto tarda en caer 🥱 ¿Bostezamos por falta de oxígeno? Falso. Y al final sabrás por qué ahora te entra un bostezo. En 1987, un psicólogo puso a estudiantes a respirar oxígeno puro y aire cargado de dióxido de carbono: respiraban más rápido, pero no bostezaban más. Y ni con ejercicio: respiraban el doble y bostezaban igual. Por eso, una de las ideas más estudiadas es otra: el bostezo enfriaría el cerebro. Pero lo más raro es que se contagia: casi la mitad bosteza al ver bostezar a otro, y hasta leerlo funciona. ¿Has bostezado ya? Mándaselo a quien cree que bostezas por falta de aire.",
+  "familia": "pop",
+  "voz": "5egO01tkUjEzu7xSSE8M",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.73,
+    "escenas_min": 14.6,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 6,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "cuerpo humano",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Gancho claro con texto grande y personaje bostezando, y la promesa de saber por qué bostezas al final retiene; la parte del experimento de 1987 puede resultar algo técnica."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-02-2000",
+  "titulo": "¿Cuánto pesa una nube? Lo mismo que 100 elefantes (y no se cae)",
+  "fecha": "2026-11-29",
+  "duracion": 36,
+  "estilo": "limpio",
+  "serie": "Números",
+  "gancho": "¿Cuánto pesa una nube como esa?",
+  "palabras": 98,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 2.49,
+    "frase": "¿Cuánto pesa una nube como esa?",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 2.49,
+    "fin": 5.86,
+    "frase": "Parece que nada, y al final sabrás por qué no se cae.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 5.86,
+    "fin": 9.11,
+    "frase": "Una nube de buen tiempo mide como un kilómetro por cada lado,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 9.11,
+    "fin": 13.62,
+    "frase": "y, según los meteorólogos, guarda unas 500 toneladas de agua:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 13.62,
+    "fin": 17.31,
+    "frase": "lo que pesan 100 elefantes, flotando sobre tu cabeza.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 17.31,
+    "fin": 22.03,
+    "frase": "¿Y por qué no se cae? Porque esa agua va en gotitas diminutas,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 22.03,
+    "fin": 26.11,
+    "frase": "que caen tan despacio que el aire que sube las sostiene ahí arriba.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 26.11,
+    "fin": 31.44,
+    "frase": "Hasta que se juntan, engordan, y esos elefantes bajan convertidos en lluvia.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 9,
+    "inicio": 31.44,
+    "fin": 36.04,
+    "frase": "Mándaselo a quien dice que algo es ligero como una nube.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-02-2000",
+  "texto": "¿Cuánto pesa una nube? Lo mismo que 100 elefantes (y no se cae) La cuenta la hizo la meteoróloga Peggy LeMone: un cúmulo de 1 km de lado tiene más o menos medio gramo de agua por metro cúbico, y en un kilómetro cúbico caben mil millones de metros cúbicos. Una nube de tormenta puede pesar cientos de veces más. Y si cuentas también el aire que hay dentro, la nube pesa todavía más, aunque flota porque ese aire húmedo es un poco más ligero que el que la rodea. La próxima vez que mires al cielo, ya sabes lo que llevas encima ☁️ ¿Cuánto pesa una nube como esa? Parece que nada, y al final sabrás por qué no se cae. Una nube de buen tiempo mide como un kilómetro por cada lado, y, según los meteorólogos, guarda unas 500 toneladas de agua: lo que pesan 100 elefantes, flotando sobre tu cabeza. ¿Y por qué no se cae? Porque esa agua va en gotitas diminutas, que caen tan despacio que el aire que sube las sostiene ahí arriba. Hasta que se juntan, engordan, y esos elefantes bajan convertidos en lluvia. Mándaselo a quien dice que algo es ligero como una nube.",
+  "familia": "gota",
+  "voz": "43h7ymOnaaYdWr3dRbsS",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.72,
+    "escenas_min": 15,
+    "cifra_al_inicio": true,
+    "gancho_palabras": 6,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "ciencia",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "La pregunta con cifra oculta (? KG), la nube con cara y el texto grande abren con claridad, y la promesa de saber por qué no se cae retiene; el ritmo de 36 s puede alargarse."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-03-1200",
+  "titulo": "Te enseñaron que Colón demostró que la Tierra era redonda. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 36.9,
+  "estilo": "papel",
+  "serie": "Mito #18",
+  "gancho": "¿La Tierra plana en tiempos de Colón? Falso.",
+  "palabras": 103,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 2.97,
+    "frase": "¿La Tierra plana en tiempos de Colón? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 2.97,
+    "fin": 6.76,
+    "frase": "Y lo mejor: en esa discusión, quien se equivocaba era Colón.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 6.76,
+    "fin": 11.2,
+    "frase": "Porque cualquier sabio sabía que es una bola: su sombra en la Luna es redonda.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.2,
+    "fin": 17.17,
+    "frase": "Pero se discutía su tamaño: Colón creía que Japón estaba a 4.400 kilómetros de Canarias,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 17.17,
+    "fin": 22.91,
+    "frase": "y los expertos de la reina le dijeron que se quedaba corto. Tenían razón: más de cuatro veces más.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 22.91,
+    "fin": 25.97,
+    "frase": "Y sin América en medio, se habrían quedado sin comida.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 25.97,
+    "fin": 32.05,
+    "frase": "¿Y lo de la Tierra plana? Lo popularizó un escritor, Washington Irving, en 1828.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 32.05,
+    "fin": 36.89,
+    "frase": "Pásaselo a quien aún cree que Colón demostró que era redonda.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-03-1200",
+  "texto": "Te enseñaron que Colón demostró que la Tierra era redonda. Es falso Mito #18 · La reunión existió: en 1486 una comisión de expertos convocada por Isabel la Católica estudió el plan de Colón y lo desaconsejó porque la distancia hasta Asia era mucho mayor de lo que él calculaba. Colón estimaba unos 4.400 km desde Canarias hasta Japón; en realidad son unos 19.600. La escena de los sabios defendiendo una Tierra plana la popularizó Washington Irving en su biografía novelada de 1828. ¿A quién se lo vas a mandar? 🌍 ¿La Tierra plana en tiempos de Colón? Falso. Y lo mejor: en esa discusión, quien se equivocaba era Colón. Porque cualquier sabio sabía que es una bola: su sombra en la Luna es redonda. Pero se discutía su tamaño: Colón creía que Japón estaba a 4.400 kilómetros de Canarias, y los expertos de la reina le dijeron que se quedaba corto. Tenían razón: más de cuatro veces más. Y sin América en medio, se habrían quedado sin comida. ¿Y lo de la Tierra plana? Lo popularizó un escritor, Washington Irving, en 1828. Pásaselo a quien aún cree que Colón demostró que era redonda.",
+  "familia": "pop",
+  "voz": "Nh2zY9kknu6z4pZy6FhD",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.79,
+    "escenas_min": 13,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 8,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "historia",
+    "emocion": "asombro",
+    "gancho_tipo": "contradicción",
+    "cercania": "España",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Abre con un mito conocido desmentido al instante («Falso») y un giro, pues Colón era quien se equivocaba. El ilustrado claro y el texto grande ayudan, pero la mitad central con cifras puede cansar."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-03-2230",
+  "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 37.1,
+  "estilo": "neon",
+  "serie": "Mito #19",
+  "gancho": "Te enseñaron que el desagüe gira al revés en Australia. Es falso.",
+  "palabras": 102,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 4.08,
+    "frase": "Te enseñaron que el desagüe gira al revés en Australia. Es falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 4.08,
+    "fin": 7.41,
+    "frase": "Y al final sabrás quién decide hacia dónde gira el tuyo.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 7.41,
+    "fin": 12.17,
+    "frase": "La Tierra sí hace girar los huracanes, pero necesita cientos de kilómetros y días.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 12.17,
+    "fin": 17.35,
+    "frase": "Y tu lavabo se vacía en segundos: ahí mandan su forma y cómo entró el agua.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 17.35,
+    "fin": 23.64,
+    "frase": "Aunque en 1962, en el MIT, dejaron un gran tanque quieto 24 horas,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 23.64,
+    "fin": 28.51,
+    "frase": "y al quitar el tapón, giró al contrario que el reloj. En Sídney, al revés.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 28.51,
+    "fin": 33.22,
+    "frase": "Pruébalo: remueve el agua con la mano y girará hacia donde la empujes.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 33.22,
+    "fin": 37.08,
+    "frase": "Pásaselo a quien aún cree lo de Australia.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-03-2230",
+  "texto": "Te enseñaron que el desagüe gira al revés en Australia. Es falso Mito #19 · El efecto de la rotación de la Tierra existe, pero solo se nota en cosas enormes y lentas, como los huracanes. En 1962, Ascher Shapiro lo midió en el MIT tapando un tanque, controlando la temperatura y esperando 24 horas antes de quitar el tapón; el remolino tardó unos 15 minutos en arrancar. En tu lavabo, la forma y el chorro mandan mucho más. Pruébalo esta noche y cuéntaselo a alguien 🌀 Te enseñaron que el desagüe gira al revés en Australia. Es falso. Y al final sabrás quién decide hacia dónde gira el tuyo. La Tierra sí hace girar los huracanes, pero necesita cientos de kilómetros y días. Y tu lavabo se vacía en segundos: ahí mandan su forma y cómo entró el agua. Aunque en 1962, en el MIT, dejaron un gran tanque quieto 24 horas, y al quitar el tapón, giró al contrario que el reloj. En Sídney, al revés. Pruébalo: remueve el agua con la mano y girará hacia donde la empujes. Pásaselo a quien aún cree lo de Australia.",
+  "familia": "tum",
+  "voz": "RgXx32WYOGrd7gFNifSf",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.75,
+    "escenas_min": 12.9,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 12,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "ciencia",
+    "emocion": "asombro",
+    "gancho_tipo": "segunda persona",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Gancho de mito con texto grande y gotita simpática desde el 0,1 s, más la promesa de saber quién decide el giro; el ritmo pausado del medio (MIT, 1962) puede costar espectadores."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-04-1415",
+  "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 36.1,
+  "estilo": "pop",
+  "serie": "Mito #20",
+  "gancho": "¿Tus venas llevan sangre azul? Falso.",
+  "palabras": 98,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.3,
+    "frase": "¿Tus venas llevan sangre azul? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.3,
+    "fin": 6.93,
+    "frase": "Mírate la muñeca, y en un minuto sabrás por qué se ven azules.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 6.93,
+    "fin": 11.03,
+    "frase": "Cuando te sacan sangre de una vena, sale rojo oscuro, nunca azul.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.03,
+    "fin": 15.66,
+    "frase": "Sin oxígeno, la sangre se oscurece como el vino, pero sigue siendo roja.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 15.66,
+    "fin": 20.6,
+    "frase": "Entonces, ¿de dónde sale el azul? De la luz que ilumina tu piel:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 20.6,
+    "fin": 25.42,
+    "frase": "la roja entra hondo y la vena se la traga; la azul rebota antes.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 25.42,
+    "fin": 31.7,
+    "frase": "Así que sobre la vena vuelve menos rojo que alrededor, y tu cerebro, por contraste, la pinta azul.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 31.7,
+    "fin": 36.07,
+    "frase": "Mándaselo a quien todavía cree que tenemos sangre azul.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-04-1415",
+  "texto": "Te enseñaron que la sangre de tus venas es azul. Es falso Mito #20 · La sangre de las venas lleva menos oxígeno y es más oscura, como el vino tinto, pero nunca azul: lo ves cada vez que te hacen un análisis. El azul sale de la luz: la roja llega hondo y la vena la absorbe, la azul rebota en la piel antes, y tu cerebro compara con la piel de alrededor. Por eso en pieles más oscuras las venas pueden verse verdosas. Mírate la muñeca y cuéntaselo a alguien 🩸 ¿Tus venas llevan sangre azul? Falso. Mírate la muñeca, y en un minuto sabrás por qué se ven azules. Cuando te sacan sangre de una vena, sale rojo oscuro, nunca azul. Sin oxígeno, la sangre se oscurece como el vino, pero sigue siendo roja. Entonces, ¿de dónde sale el azul? De la luz que ilumina tu piel: la roja entra hondo y la vena se la traga; la azul rebota antes. Así que sobre la vena vuelve menos rojo que alrededor, y tu cerebro, por contraste, la pinta azul. Mándaselo a quien todavía cree que tenemos sangre azul.",
+  "familia": "marimba",
+  "voz": "W5JElH3dK1UYYAiHH7uh",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.71,
+    "escenas_min": 13.3,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 6,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "cuerpo humano",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Gancho inmediato con texto grande y gota con cara que desmonta un mito cotidiano comprobable en la muñeca; el movimiento es sutil y la explicación de la luz puede resultar densa."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-04-2130",
+  "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
+  "fecha": "2026-11-29",
+  "duracion": 35.9,
+  "estilo": "pizarra",
+  "serie": "Mito #21",
+  "gancho": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso.",
+  "palabras": 101,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 4.68,
+    "frase": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 4.68,
+    "fin": 8.97,
+    "frase": "Y verás de dónde sale el mito, porque algo de verdad tiene:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 8.97,
+    "fin": 13.14,
+    "frase": "el avestruz no vuela, así que pone los huevos en un hoyo en el suelo,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 13.14,
+    "fin": 17.36,
+    "frase": "y varias veces al día mete la cabeza dentro para darles la vuelta.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 17.36,
+    "fin": 19.84,
+    "frase": "Y de lejos, parece enterrada.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 19.84,
+    "fin": 24.63,
+    "frase": "Y ante un peligro no se esconde: corre a casi 70 por hora, como un coche,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 24.63,
+    "fin": 31,
+    "frase": "y si no puede, se tumba con el cuello pegado al suelo: de lejos, un bulto sin cabeza.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 31,
+    "fin": 35.9,
+    "frase": "Mándaselo a quien todavía esconde la cabeza como un avestruz.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-04-2130",
+  "texto": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso Mito #21 · El mito viene de lejos: Plinio el Viejo ya escribió hace casi 2.000 años que el avestruz se creía escondido con solo meter la cabeza en un arbusto. Lo que hace de verdad es cavar el nido en el suelo y girar los huevos con el pico varias veces al día. Y si enterrara la cabeza, se ahogaría. ¿A quién le vas a mandar esto? 🪶 Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso. Y verás de dónde sale el mito, porque algo de verdad tiene: el avestruz no vuela, así que pone los huevos en un hoyo en el suelo, y varias veces al día mete la cabeza dentro para darles la vuelta. Y de lejos, parece enterrada. Y ante un peligro no se esconde: corre a casi 70 por hora, como un coche, y si no puede, se tumba con el cuello pegado al suelo: de lejos, un bulto sin cabeza. Mándaselo a quien todavía esconde la cabeza como un avestruz.",
+  "familia": "campanita",
+  "voz": "Qvbf0AoA7UZSgJUp8Ba5",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.81,
+    "escenas_min": 13.4,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 12,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "naturaleza",
+    "emocion": "asombro",
+    "gancho_tipo": "segunda persona",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Gancho claro con el texto grande y el sello FALSO sobre un avestruz con la cabeza en el hoyo, y el mito se desmonta con un giro; pero la animación apenas se mueve y el guion es largo."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-05-1300",
+  "titulo": "Te enseñaron que un billete roto ya no vale. Es falso",
+  "fecha": "2026-11-30",
+  "duracion": 35.9,
+  "estilo": "limpio",
+  "serie": "Mito #22",
+  "gancho": "¿Un billete roto ya no vale nada? Falso.",
+  "palabras": 102,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.56,
+    "frase": "¿Un billete roto ya no vale nada? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.56,
+    "fin": 6.71,
+    "frase": "Y una sola regla decide si recuperas tu dinero:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 6.71,
+    "fin": 11.1,
+    "frase": "si conservas más de la mitad, el Banco de España te da uno nuevo.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.1,
+    "fin": 13.49,
+    "frase": "Aunque esté manchado o mordido por el perro.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 13.49,
+    "fin": 18.92,
+    "frase": "¿Por qué la mitad? Porque si lo partes en dos, solo un trozo pasa del 50 %,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 18.92,
+    "fin": 22.33,
+    "frase": "así que nadie puede cobrar el mismo billete dos veces.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 22.33,
+    "fin": 27.38,
+    "frase": "¿Y si te queda menos? Te lo cambian solo si demuestras que el resto se destruyó.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 27.38,
+    "fin": 31.58,
+    "frase": "Eso sí: si lo rompes a propósito, se lo quedan.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 9,
+    "inicio": 31.58,
+    "fin": 35.94,
+    "frase": "Pásaselo a quien guarda un billete roto en un cajón.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-05-1300",
+  "texto": "Te enseñaron que un billete roto ya no vale. Es falso Mito #22 · El Banco de España cambia los billetes de euro deteriorados por otros nuevos del mismo valor si conservas más de la mitad del billete. Con menos de la mitad también es posible, si demuestras que el resto se destruyó. Lo que no aceptan es el daño hecho a propósito: esos billetes se retienen. Tu banco puede cambiártelo, pero no está obligado; en el Banco de España (sede y sucursales) sí te lo estudian. 💶 ¿A quién se lo vas a mandar? ¿Un billete roto ya no vale nada? Falso. Y una sola regla decide si recuperas tu dinero: si conservas más de la mitad, el Banco de España te da uno nuevo. Aunque esté manchado o mordido por el perro. ¿Por qué la mitad? Porque si lo partes en dos, solo un trozo pasa del 50 %, así que nadie puede cobrar el mismo billete dos veces. ¿Y si te queda menos? Te lo cambian solo si demuestras que el resto se destruyó. Eso sí: si lo rompes a propósito, se lo quedan. Pásaselo a quien guarda un billete roto en un cajón.",
+  "familia": "burbuja",
+  "voz": "5egO01tkUjEzu7xSSE8M",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-11-30",
+   "medido": {
+    "palabras_s": 2.84,
+    "escenas_min": 15,
+    "cifra_al_inicio": true,
+    "gancho_palabras": 8,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "economía",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "España",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Abre con un mito cotidiano y un «Falso» enorme en pantalla, con personaje y billete roto claros desde 0,1 s; la regla de la mitad mantiene la intriga, aunque el movimiento visual es mínimo."
+   }
+  }
  }
 ]
