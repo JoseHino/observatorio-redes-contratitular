@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T01:20:03.820Z",
+ "actualizado": "2026-12-01T02:19:55.334Z",
  "publicaciones": 172,
  "videos": 49,
  "factores": {
@@ -135,7 +135,7 @@
    "pizarra": {
     "n": 32,
     "videos": 8,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 0.93
    },
    "limpio": {
@@ -161,7 +161,7 @@
    "Tal día como hoy": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 0.86
    },
    "Ciencia": {
@@ -351,7 +351,7 @@
    "medio": {
     "n": 68,
     "videos": 17,
-    "vistas": 1.06,
+    "vistas": 1.05,
     "interaccion": 1.07
    },
    "rápido (>2,9 pal/s)": {
@@ -392,7 +392,7 @@
     "n": 104,
     "videos": 26,
     "vistas": 1.1,
-    "interaccion": 0.95
+    "interaccion": 0.94
    }
   },
   "tema": {
@@ -405,7 +405,7 @@
    "ciencia": {
     "n": 28,
     "videos": 7,
-    "vistas": 1.36,
+    "vistas": 1.35,
     "interaccion": 0.9
    },
    "cuerpo humano": {
@@ -463,7 +463,7 @@
    "otro": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.8,
+    "vistas": 0.79,
     "interaccion": 0.57
    },
    "contradicción": {
@@ -527,7 +527,7 @@
    "sí": {
     "n": 68,
     "videos": 17,
-    "vistas": 1.16,
+    "vistas": 1.15,
     "interaccion": 1.06
    }
   },
@@ -541,7 +541,7 @@
    "no": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.8,
+    "vistas": 0.79,
     "interaccion": 0.57
    }
   },
@@ -717,7 +717,7 @@
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 8,
     "videos": 2,
-    "vistas": 1.26,
+    "vistas": 1.27,
     "interaccion": 1.21
    }
   },
@@ -977,7 +977,7 @@
   "estilo": {
    "papel": 0.236,
    "neon": 0.177,
-   "pop": 0.212,
+   "pop": 0.213,
    "pizarra": 0.183,
    "limpio": 0.191
   }
@@ -1159,14 +1159,14 @@
    "indice": 0.91
   },
   {
-   "id": "2026-11-09-1330",
-   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.9
-  },
-  {
    "id": "2026-11-29-1315",
    "titulo": "Te enseñaron que los billetes son de papel. Es falso",
    "indice": 0.9
+  },
+  {
+   "id": "2026-11-09-1330",
+   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
+   "indice": 0.89
   },
   {
    "id": "2026-11-29-2045",
@@ -1209,7 +1209,7 @@
   {
    "id": "2026-11-09-2100-v2",
    "titulo": "Por qué huele tan bien la lluvia: el olor que fabrican las bacterias",
-   "indice": 0.71
+   "indice": 0.7
   },
   {
    "id": "2026-11-10-2200",
