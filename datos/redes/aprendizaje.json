@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T04:19:32.027Z",
+ "actualizado": "2026-12-01T05:19:51.143Z",
  "publicaciones": 172,
  "videos": 49,
  "factores": {
@@ -13,7 +13,7 @@
    "lunes": {
     "n": 24,
     "videos": 6,
-    "vistas": 0.85,
+    "vistas": 0.86,
     "interaccion": 0.89
    },
    "martes": {
@@ -57,7 +57,7 @@
    "mediodía": {
     "n": 84,
     "videos": 24,
-    "vistas": 0.99,
+    "vistas": 1,
     "interaccion": 0.99
    },
    "tarde": {
@@ -276,7 +276,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.95,
-    "interaccion": 1.05
+    "interaccion": 1.04
    }
   },
   "duración": {
@@ -378,7 +378,7 @@
     "n": 52,
     "videos": 13,
     "vistas": 1.26,
-    "interaccion": 1.11
+    "interaccion": 1.1
    }
   },
   "cifra en 5 primeras palabras": {
@@ -400,7 +400,7 @@
     "n": 48,
     "videos": 12,
     "vistas": 1.1,
-    "interaccion": 1.19
+    "interaccion": 1.18
    },
    "ciencia": {
     "n": 28,
@@ -444,7 +444,7 @@
     "n": 136,
     "videos": 34,
     "vistas": 1.09,
-    "interaccion": 1
+    "interaccion": 0.99
    },
    "intriga": {
     "n": 12,
@@ -717,8 +717,8 @@
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 8,
     "videos": 2,
-    "vistas": 1.27,
-    "interaccion": 1.2
+    "vistas": 1.28,
+    "interaccion": 1.19
    }
   },
   "exp: gancho_tipo": {
@@ -758,7 +758,7 @@
     "resto": [
      {
       "v": "mediodía",
-      "vistas": 0.99,
+      "vistas": 1,
       "n": 84
      },
      {
@@ -768,7 +768,7 @@
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.84×; frente a mediodía 0.99× (24 vídeos), noche 0.96× (21 vídeos)."
+   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.84×; frente a mediodía 1.00× (24 vídeos), noche 0.96× (21 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -877,7 +877,7 @@
     "mejor": {
      "v": "medios",
      "vistas": 1.26,
-     "interaccion": 1.11,
+     "interaccion": 1.1,
      "n": 52
     },
     "resto": [
@@ -888,7 +888,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.26× el alcance medio (13 vídeos) e interacción 1.11×; frente a pocos (<12/min) 0.96× (24 vídeos)."
+   "texto": "cortes: «medios» consigue 1.26× el alcance medio (13 vídeos) e interacción 1.10×; frente a pocos (<12/min) 0.96× (24 vídeos)."
   },
   {
    "tipo": "regla",
@@ -899,7 +899,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.09,
-     "interaccion": 1,
+     "interaccion": 0.99,
      "n": 136
     },
     "resto": [
@@ -910,7 +910,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.09× el alcance medio (34 vídeos) e interacción 1.00×; frente a intriga 0.78× (3 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.09× el alcance medio (34 vídeos) e interacción 0.99×; frente a intriga 0.78× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1149,7 +1149,7 @@
   {
    "id": "2026-11-30-1215",
    "titulo": "Te enseñaron que la Gran Muralla se ve desde el espacio. Es falso",
-   "indice": 0.92
+   "indice": 0.93
   },
   {
    "id": "2026-11-18-2030",
