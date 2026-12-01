@@ -4913,5 +4913,313 @@
     "por_que": "Abre con un mito cotidiano y un «Falso» enorme en pantalla, con personaje y billete roto claros desde 0,1 s; la regla de la mitad mantiene la intriga, aunque el movimiento visual es mínimo."
    }
   }
+ },
+ {
+  "carpeta": "2026-12-05-2215",
+  "titulo": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida",
+  "fecha": "2026-11-30",
+  "duracion": 36,
+  "estilo": "papel",
+  "serie": "Palabras",
+  "gancho": "¿Por qué la eñe lleva esa rayita encima?",
+  "palabras": 98,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 2.75,
+    "frase": "¿Por qué la eñe lleva esa rayita encima?",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 2.75,
+    "fin": 6.94,
+    "frase": "Porque no es un adorno: es otra letra, escondida.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 6.94,
+    "fin": 11.23,
+    "frase": "Hace siglos, los libros se copiaban a mano y cada letra gastaba tinta y tiempo,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 11.23,
+    "fin": 18.26,
+    "frase": "así que los copistas abreviaban lo que podían. Donde el latín tenía dos enes, como en annus, de donde viene «año»,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 18.26,
+    "fin": 22.36,
+    "frase": "escribían solo una, con una rayita encima que hacía de la otra.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 22.36,
+    "fin": 26.46,
+    "frase": "Y esa rayita se quedó para siempre: así nació la eñe.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 26.46,
+    "fin": 32.07,
+    "frase": "Y en 1993 España obligó a que todos los teclados vendidos aquí la llevaran.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 32.07,
+    "fin": 36.04,
+    "frase": "Pásaselo a quien te felicita el «ano» nuevo.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-05-2215",
+  "texto": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida La rayita de la ñ se llama virgulilla y nació como un atajo: los copistas medievales abreviaban la doble n latina (annus, de donde viene «año») escribiendo una sola n con una marca encima. Otros idiomas resolvieron el mismo sonido de otra forma: el francés y el italiano con «gn», el portugués con «nh» y el catalán con «ny». Y desde 1993, un real decreto obliga a que los teclados que se venden en España lleven la Ñ. ✍️ Mira tu teclado: esa tecla tiene siglos de historia. ¿Por qué la eñe lleva esa rayita encima? Porque no es un adorno: es otra letra, escondida. Hace siglos, los libros se copiaban a mano y cada letra gastaba tinta y tiempo, así que los copistas abreviaban lo que podían. Donde el latín tenía dos enes, como en annus, de donde viene «año», escribían solo una, con una rayita encima que hacía de la otra. Y esa rayita se quedó para siempre: así nació la eñe. Y en 1993 España obligó a que todos los teclados vendidos aquí la llevaran. Pásaselo a quien te felicita el «ano» nuevo.",
+  "familia": "pop",
+  "voz": "43h7ymOnaaYdWr3dRbsS",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-12-01",
+   "medido": {
+    "palabras_s": 2.72,
+    "escenas_min": 13.3,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 8,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "cultura",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Abre con una pregunta cotidiana y una ñ enorme con texto legible desde el primer fotograma. El giro de la «segunda n escondida» engancha, y el chiste final del «ano» invita a compartir."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-06-1200",
+  "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
+  "fecha": "2026-11-30",
+  "duracion": 36,
+  "estilo": "neon",
+  "serie": "Mito #23",
+  "gancho": "¿Groenlandia es tan grande como África? Falso.",
+  "palabras": 97,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.34,
+    "frase": "¿Groenlandia es tan grande como África? Falso.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.34,
+    "fin": 8.13,
+    "frase": "En muchos mapas parecen casi iguales, pero África es 14 veces más grande.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 8.13,
+    "fin": 12.67,
+    "frase": "¿Por qué miente el mapa? Pela una naranja e intenta aplanar la cáscara:",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 12.67,
+    "fin": 17.43,
+    "frase": "se rompe. Con la Tierra pasa igual: todo mapa plano tiene que estirar algo.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 17.43,
+    "fin": 23.22,
+    "frase": "Y el más famoso lo dibujó Mercator en 1569 para trazar rumbos de barco con una regla,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 23.22,
+    "fin": 28.15,
+    "frase": "pero estira los países cuanto más cerca del polo están. Groenlandia sale hinchadísima,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 28.15,
+    "fin": 31.35,
+    "frase": "y África, en pleno ecuador, casi no se estira.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 31.35,
+    "fin": 35.97,
+    "frase": "Mándaselo a quien todavía se fía del mapa de su clase.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-06-1200",
+  "texto": "Te enseñaron que Groenlandia es tan grande como África. Es falso Mito #23 · Groenlandia mide unos 2,2 millones de km² y África, unos 30 millones: cabría unas 14 veces. El mapa de Mercator (1569) se pensó para navegar, porque en él un rumbo fijo es una línea recta, pero a cambio agranda todo lo que está lejos del ecuador: por eso Groenlandia, Canadá o Rusia salen gigantes. Pruébalo en casa: pela una naranja e intenta dejar la cáscara plana sin romperla 🍊 ¿A quién le mandarías esto? ¿Groenlandia es tan grande como África? Falso. En muchos mapas parecen casi iguales, pero África es 14 veces más grande. ¿Por qué miente el mapa? Pela una naranja e intenta aplanar la cáscara: se rompe. Con la Tierra pasa igual: todo mapa plano tiene que estirar algo. Y el más famoso lo dibujó Mercator en 1569 para trazar rumbos de barco con una regla, pero estira los países cuanto más cerca del polo están. Groenlandia sale hinchadísima, y África, en pleno ecuador, casi no se estira. Mándaselo a quien todavía se fía del mapa de su clase.",
+  "familia": "burbuja",
+  "voz": "Nh2zY9kknu6z4pZy6FhD",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-12-01",
+   "medido": {
+    "palabras_s": 2.69,
+    "escenas_min": 13.3,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 7,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "geografía",
+    "emocion": "asombro",
+    "gancho_tipo": "contradicción",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Abre con un mito y un «FALSO» claro, con texto grande y personaje desde el segundo 0. La naranja mantiene el interés, pero el ritmo visual es lento y sin gran recompensa prometida."
+   }
+  }
+ },
+ {
+  "carpeta": "2026-12-06-1930",
+  "titulo": "¿Quién grabó la primera voz de la historia? No fue Edison",
+  "fecha": "2026-11-30",
+  "duracion": 36.1,
+  "estilo": "pop",
+  "serie": "Inventos",
+  "gancho": "¿Quién grabó la primera voz de la historia?",
+  "palabras": 100,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 2.02,
+    "frase": "¿Quién grabó la primera voz de la historia?",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 2.02,
+    "fin": 8.29,
+    "frase": "Casi todos dirían Edison, pero hay una voz 17 años anterior, y quien la grabó nunca pudo oírla.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 8.29,
+    "fin": 13.07,
+    "frase": "Porque en 1860, un tipógrafo de París cantó ante un embudo con una aguja",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 13.07,
+    "fin": 17.78,
+    "frase": "que rayaba papel ennegrecido con humo: no reproducía, solo dibujaba el sonido.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 17.78,
+    "fin": 24.13,
+    "frase": "Y en 2008, unos investigadores escanearon aquellos garabatos y un ordenador los convirtió en sonido.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 24.13,
+    "fin": 27.49,
+    "frase": "Primero creyeron oír a una mujer, pero iba al doble de velocidad,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 27.49,
+    "fin": 31.9,
+    "frase": "y a su velocidad real era un hombre: casi seguro, el propio inventor.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 31.9,
+    "fin": 36.09,
+    "frase": "Mándaselo a quien todavía cree que fue Edison.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-06-1930",
+  "texto": "¿Quién grabó la primera voz de la historia? No fue Edison El 6 de diciembre de 1877, Edison recitó «Mary had a little lamb» en su fonógrafo: fue la primera máquina capaz de grabar la voz y reproducirla. Pero el 9 de abril de 1860 el francés Édouard-Léon Scott de Martinville ya se había grabado cantando «Au clair de la lune» con su fonautógrafo, que solo dibujaba el sonido. Scott murió en 1879 sin oírla; en 2008 la escanearon y sonó por primera vez. 🎙️ ¿A quién se lo vas a mandar? ¿Quién grabó la primera voz de la historia? Casi todos dirían Edison, pero hay una voz 17 años anterior, y quien la grabó nunca pudo oírla. Porque en 1860, un tipógrafo de París cantó ante un embudo con una aguja que rayaba papel ennegrecido con humo: no reproducía, solo dibujaba el sonido. Y en 2008, unos investigadores escanearon aquellos garabatos y un ordenador los convirtió en sonido. Primero creyeron oír a una mujer, pero iba al doble de velocidad, y a su velocidad real era un hombre: casi seguro, el propio inventor. Mándaselo a quien todavía cree que fue Edison.",
+  "familia": "marimba",
+  "voz": "RgXx32WYOGrd7gFNifSf",
+  "experimento": {
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-12-01",
+   "medido": {
+    "palabras_s": 2.77,
+    "escenas_min": 13.3,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 8,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "historia",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "mundo",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "La pregunta inicial con el título grande y un giro contra Edison enganchan, pero la animación es sencilla y el personaje genérico, y el ritmo explicativo puede cansar hacia el final."
+   }
+  }
  }
 ]
