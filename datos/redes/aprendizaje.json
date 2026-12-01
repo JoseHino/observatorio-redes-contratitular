@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T22:19:29.295Z",
+ "actualizado": "2026-12-01T23:19:41.111Z",
  "publicaciones": 176,
  "videos": 50,
  "factores": {
@@ -20,7 +20,7 @@
     "n": 24,
     "videos": 6,
     "vistas": 0.8,
-    "interaccion": 0.85
+    "interaccion": 0.86
    },
    "miércoles": {
     "n": 24,
@@ -130,13 +130,13 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.18,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "pizarra": {
     "n": 32,
     "videos": 8,
     "vistas": 0.92,
-    "interaccion": 0.93
+    "interaccion": 0.94
    },
    "limpio": {
     "n": 28,
@@ -482,7 +482,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 0.77,
-    "interaccion": 1.34
+    "interaccion": 1.35
    },
    "pregunta": {
     "n": 40,
@@ -954,10 +954,10 @@
    "tum": 0.135
   },
   "estilo": {
-   "papel": 0.232,
-   "neon": 0.179,
+   "papel": 0.231,
+   "neon": 0.178,
    "pop": 0.214,
-   "pizarra": 0.184,
+   "pizarra": 0.185,
    "limpio": 0.192
   }
  },
