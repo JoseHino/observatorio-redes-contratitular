@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T05:19:51.143Z",
+ "actualizado": "2026-12-01T06:20:59.835Z",
  "publicaciones": 172,
  "videos": 49,
  "factores": {
@@ -13,7 +13,7 @@
    "lunes": {
     "n": 24,
     "videos": 6,
-    "vistas": 0.86,
+    "vistas": 0.85,
     "interaccion": 0.89
    },
    "martes": {
@@ -57,7 +57,7 @@
    "mediodía": {
     "n": 84,
     "videos": 24,
-    "vistas": 1,
+    "vistas": 0.99,
     "interaccion": 0.99
    },
    "tarde": {
@@ -758,7 +758,7 @@
     "resto": [
      {
       "v": "mediodía",
-      "vistas": 1,
+      "vistas": 0.99,
       "n": 84
      },
      {
@@ -768,7 +768,7 @@
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.84×; frente a mediodía 1.00× (24 vídeos), noche 0.96× (21 vídeos)."
+   "texto": "franja: «tarde» consigue 1.54× el alcance medio (4 vídeos) e interacción 0.84×; frente a mediodía 0.99× (24 vídeos), noche 0.96× (21 vídeos)."
   },
   {
    "tipo": "hipotesis",
