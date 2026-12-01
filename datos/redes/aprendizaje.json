@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T11:20:14.577Z",
+ "actualizado": "2026-12-01T12:22:15.300Z",
  "publicaciones": 176,
  "videos": 50,
  "factores": {
@@ -78,7 +78,7 @@
     "n": 60,
     "videos": 18,
     "vistas": 1.02,
-    "interaccion": 1.09
+    "interaccion": 1.1
    },
    "14-16 h": {
     "n": 24,
@@ -186,7 +186,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 0.46,
-    "interaccion": 0.51
+    "interaccion": 0.52
    },
    "Palabras": {
     "n": 12,
@@ -384,7 +384,7 @@
     "n": 56,
     "videos": 14,
     "vistas": 1.25,
-    "interaccion": 1.09
+    "interaccion": 1.08
    }
   },
   "cifra en 5 primeras palabras": {
@@ -476,7 +476,7 @@
     "n": 44,
     "videos": 11,
     "vistas": 1.02,
-    "interaccion": 0.79
+    "interaccion": 0.8
    },
    "misterio": {
     "n": 8,
@@ -638,7 +638,7 @@
     "n": 24,
     "videos": 6,
     "vistas": 0.94,
-    "interaccion": 1.12
+    "interaccion": 1.13
    },
    "tum": {
     "n": 16,
@@ -856,7 +856,7 @@
     "mejor": {
      "v": "medios",
      "vistas": 1.25,
-     "interaccion": 1.09,
+     "interaccion": 1.08,
      "n": 56
     },
     "resto": [
@@ -867,7 +867,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.25× el alcance medio (14 vídeos) e interacción 1.09×; frente a pocos (<12/min) 0.96× (24 vídeos)."
+   "texto": "cortes: «medios» consigue 1.25× el alcance medio (14 vídeos) e interacción 1.08×; frente a pocos (<12/min) 0.96× (24 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1074,18 +1074,18 @@
    "variante": "contradicción"
   },
   {
-   "id": "2026-11-30-1930",
-   "titulo": "Te enseñaron que el microondas calienta de dentro afuera. Es falso",
-   "indice": 1.19,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
-  },
-  {
    "id": "2026-11-21-2000",
    "titulo": "Tus dedos no se arrugan por hincharse: los arruga tu cerebro",
    "indice": 1.18,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
+  },
+  {
+   "id": "2026-11-30-1930",
+   "titulo": "Te enseñaron que el microondas calienta de dentro afuera. Es falso",
+   "indice": 1.18,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
   },
   {
    "id": "2026-11-10-1430",
