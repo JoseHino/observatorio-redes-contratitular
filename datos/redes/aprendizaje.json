@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T12:22:41.034Z",
+ "actualizado": "2026-12-02T13:20:45.282Z",
  "publicaciones": 184,
  "videos": 52,
  "factores": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 80,
     "videos": 22,
-    "vistas": 0.93,
+    "vistas": 0.94,
     "interaccion": 0.95
    },
    "mediodía": {
@@ -215,7 +215,7 @@
    "Espacio": {
     "n": 20,
     "videos": 5,
-    "vistas": 1.26,
+    "vistas": 1.27,
     "interaccion": 1.01
    },
    "Historia": {
@@ -328,7 +328,7 @@
     "n": 48,
     "videos": 12,
     "vistas": 1.13,
-    "interaccion": 1
+    "interaccion": 0.99
    }
   },
   "gancho largo": {
@@ -341,8 +341,8 @@
    "corto (≤12)": {
     "n": 120,
     "videos": 30,
-    "vistas": 1.08,
-    "interaccion": 1.15
+    "vistas": 1.09,
+    "interaccion": 1.14
    }
   },
   "escenas de datos": {
@@ -389,7 +389,7 @@
    "medios": {
     "n": 60,
     "videos": 15,
-    "vistas": 1.19,
+    "vistas": 1.2,
     "interaccion": 1.1
    }
   },
@@ -494,7 +494,7 @@
     "n": 48,
     "videos": 12,
     "vistas": 1.13,
-    "interaccion": 1
+    "interaccion": 0.99
    },
    "segunda persona": {
     "n": 32,
@@ -540,7 +540,7 @@
     "n": 72,
     "videos": 18,
     "vistas": 1.11,
-    "interaccion": 1.08
+    "interaccion": 1.07
    }
   },
   "giro": {
@@ -585,7 +585,7 @@
    "llamada a la acción": {
     "n": 56,
     "videos": 14,
-    "vistas": 1.02,
+    "vistas": 1.03,
     "interaccion": 1.13
    }
   },
@@ -662,7 +662,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.13,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "pop": {
     "n": 16,
@@ -711,7 +711,7 @@
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.16,
+    "vistas": 1.17,
     "interaccion": 1.04
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -749,8 +749,8 @@
    "pregunta": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.17,
-    "interaccion": 1.01
+    "vistas": 1.18,
+    "interaccion": 1
    }
   }
  },
@@ -775,12 +775,12 @@
      },
      {
       "v": "noche",
-      "vistas": 0.93,
+      "vistas": 0.94,
       "n": 80
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.88×; frente a mediodía 0.99× (25 vídeos), noche 0.93× (22 vídeos)."
+   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.88×; frente a mediodía 0.99× (25 vídeos), noche 0.94× (22 vídeos)."
   },
   {
    "tipo": "regla",
@@ -866,7 +866,7 @@
    "detalle": {
     "mejor": {
      "v": "medios",
-     "vistas": 1.19,
+     "vistas": 1.2,
      "interaccion": 1.1,
      "n": 60
     },
@@ -878,7 +878,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.19× el alcance medio (15 vídeos) e interacción 1.10×; frente a pocos (<12/min) 0.95× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.20× el alcance medio (15 vídeos) e interacción 1.10×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1228,7 +1228,7 @@
   {
    "id": "2026-12-01-2145",
    "titulo": "¿Por qué la Luna parece gigante al salir? No es la atmósfera",
-   "indice": 0.58,
+   "indice": 0.59,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
