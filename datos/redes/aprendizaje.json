@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T11:20:15.371Z",
+ "actualizado": "2026-12-02T12:22:41.034Z",
  "publicaciones": 184,
  "videos": 52,
  "factores": {
@@ -129,8 +129,8 @@
    "pop": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.09,
-    "interaccion": 1.07
+    "vistas": 1.1,
+    "interaccion": 1.06
    },
    "pizarra": {
     "n": 32,
@@ -216,7 +216,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.26,
-    "interaccion": 1.02
+    "interaccion": 1.01
    },
    "Historia": {
     "n": 8,
@@ -364,7 +364,7 @@
     "n": 76,
     "videos": 19,
     "vistas": 1.01,
-    "interaccion": 1.08
+    "interaccion": 1.07
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
@@ -383,7 +383,7 @@
    "pocos (<12/min)": {
     "n": 100,
     "videos": 25,
-    "vistas": 0.96,
+    "vistas": 0.95,
     "interaccion": 0.95
    },
    "medios": {
@@ -423,7 +423,7 @@
    "cuerpo humano": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.1,
+    "vistas": 1.09,
     "interaccion": 0.88
    },
    "naturaleza": {
@@ -586,7 +586,7 @@
     "n": 56,
     "videos": 14,
     "vistas": 1.02,
-    "interaccion": 1.14
+    "interaccion": 1.13
    }
   },
   "primer fotograma claro": {
@@ -630,7 +630,7 @@
     "n": 104,
     "videos": 26,
     "vistas": 1.14,
-    "interaccion": 1.11
+    "interaccion": 1.1
    }
   },
   "sonido": {
@@ -685,7 +685,7 @@
    "kalimba": {
     "n": 12,
     "videos": 3,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 0.95
    }
   },
@@ -712,7 +712,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.16,
-    "interaccion": 1.05
+    "interaccion": 1.04
    },
    "5egO01tkUjEzu7xSSE8M": {
     "n": 8,
@@ -824,7 +824,7 @@
     "resto": [
      {
       "v": "pop",
-      "vistas": 1.09,
+      "vistas": 1.1,
       "n": 36
      },
      {
@@ -834,7 +834,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.35× el alcance medio (7 vídeos) e interacción 1.17×; frente a pop 1.09× (9 vídeos), limpio 0.98× (7 vídeos)."
+   "texto": "estilo: «papel» consigue 1.35× el alcance medio (7 vídeos) e interacción 1.17×; frente a pop 1.10× (9 vídeos), limpio 0.98× (7 vídeos)."
   },
   {
    "tipo": "regla",
@@ -859,7 +859,7 @@
    "texto": "escenas de datos: «no» consigue 1.09× el alcance medio (37 vídeos) e interacción 1.05×; frente a sí 0.59× (3 vídeos)."
   },
   {
-   "tipo": "hipotesis",
+   "tipo": "regla",
    "factor": "cortes",
    "mejor": "medios",
    "n": 40,
@@ -873,12 +873,12 @@
     "resto": [
      {
       "v": "pocos (<12/min)",
-      "vistas": 0.96,
+      "vistas": 0.95,
       "n": 100
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.19× el alcance medio (15 vídeos) e interacción 1.10×; frente a pocos (<12/min) 0.96× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.19× el alcance medio (15 vídeos) e interacción 1.10×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -911,7 +911,7 @@
     "mejor": {
      "v": "sí",
      "vistas": 1.14,
-     "interaccion": 1.11,
+     "interaccion": 1.1,
      "n": 104
     },
     "resto": [
@@ -922,7 +922,7 @@
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.14× el alcance medio (26 vídeos) e interacción 1.11×; frente a no 0.88× (14 vídeos)."
+   "texto": "personaje: «sí» consigue 1.14× el alcance medio (26 vídeos) e interacción 1.10×; frente a no 0.88× (14 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -958,7 +958,7 @@
    "gota": 0.081,
    "madera": 0.11,
    "marimba": 0.117,
-   "kalimba": 0.104,
+   "kalimba": 0.103,
    "campanita": 0.116,
    "cuerda": 0.104,
    "burbuja": 0.113,
@@ -1161,13 +1161,13 @@
    "indice": 0.9
   },
   {
-   "id": "2026-12-01-1415",
-   "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
-   "indice": 0.9
-  },
-  {
    "id": "2026-11-09-1330",
    "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
+   "indice": 0.89
+  },
+  {
+   "id": "2026-12-01-1415",
+   "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
    "indice": 0.89
   },
   {
