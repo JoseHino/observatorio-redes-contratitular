@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:19:33.158Z",
+ "actualizado": "2026-12-02T23:20:24.329Z",
  "publicaciones": 184,
  "videos": 52,
  "factores": {
@@ -608,7 +608,7 @@
     "n": 160,
     "videos": 40,
     "vistas": 1.05,
-    "interaccion": 1.01
+    "interaccion": 1
    }
   },
   "texto 0s": {
@@ -616,7 +616,7 @@
     "n": 160,
     "videos": 40,
     "vistas": 1.05,
-    "interaccion": 1.01
+    "interaccion": 1
    }
   },
   "personaje": {
@@ -662,7 +662,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.21,
-    "interaccion": 1.03
+    "interaccion": 1.02
    },
    "pop": {
     "n": 16,
@@ -750,7 +750,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.24,
-    "interaccion": 1
+    "interaccion": 0.99
    }
   }
  },
@@ -954,7 +954,7 @@
    "madera": 0.11,
    "marimba": 0.117,
    "kalimba": 0.103,
-   "campanita": 0.119,
+   "campanita": 0.118,
    "cuerda": 0.104,
    "burbuja": 0.113,
    "tum": 0.136
