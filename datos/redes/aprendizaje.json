@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T05:19:41.375Z",
+ "actualizado": "2026-12-02T06:21:11.825Z",
  "publicaciones": 180,
  "videos": 51,
  "factores": {
@@ -14,7 +14,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 0.89,
-    "interaccion": 0.91
+    "interaccion": 0.9
    },
    "martes": {
     "n": 28,
@@ -342,7 +342,7 @@
     "n": 116,
     "videos": 29,
     "vistas": 1.11,
-    "interaccion": 1.14
+    "interaccion": 1.13
    }
   },
   "escenas de datos": {
@@ -390,7 +390,7 @@
     "n": 56,
     "videos": 14,
     "vistas": 1.25,
-    "interaccion": 1.11
+    "interaccion": 1.1
    }
   },
   "cifra en 5 primeras palabras": {
@@ -818,7 +818,7 @@
     "mejor": {
      "v": "corto (≤12)",
      "vistas": 1.11,
-     "interaccion": 1.14,
+     "interaccion": 1.13,
      "n": 116
     },
     "resto": [
@@ -829,7 +829,7 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.11× el alcance medio (29 vídeos) e interacción 1.14×; frente a largo (>12) 0.92× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.11× el alcance medio (29 vídeos) e interacción 1.13×; frente a largo (>12) 0.92× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -862,7 +862,7 @@
     "mejor": {
      "v": "medios",
      "vistas": 1.25,
-     "interaccion": 1.11,
+     "interaccion": 1.1,
      "n": 56
     },
     "resto": [
@@ -873,7 +873,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.25× el alcance medio (14 vídeos) e interacción 1.11×; frente a pocos (<12/min) 0.96× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.25× el alcance medio (14 vídeos) e interacción 1.10×; frente a pocos (<12/min) 0.96× (25 vídeos)."
   },
   {
    "tipo": "regla",
