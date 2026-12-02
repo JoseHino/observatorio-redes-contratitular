@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T14:20:12.683Z",
+ "actualizado": "2026-12-02T15:19:05.374Z",
  "publicaciones": 184,
  "videos": 52,
  "factores": {
@@ -19,7 +19,7 @@
    "martes": {
     "n": 32,
     "videos": 8,
-    "vistas": 0.78,
+    "vistas": 0.79,
     "interaccion": 0.87
    },
    "miércoles": {
@@ -71,7 +71,7 @@
    "20-22 h": {
     "n": 64,
     "videos": 18,
-    "vistas": 0.94,
+    "vistas": 0.95,
     "interaccion": 0.87
    },
    "12-14 h": {
@@ -115,13 +115,13 @@
    "youtube": {
     "n": 46,
     "videos": 46,
-    "vistas": 0.8,
-    "interaccion": 1.12
+    "vistas": 0.81,
+    "interaccion": 1.13
    },
    "facebook": {
     "n": 46,
     "videos": 46,
-    "vistas": 1.14,
+    "vistas": 1.15,
     "interaccion": 0.96
    }
   },
@@ -129,8 +129,8 @@
    "pop": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.1,
-    "interaccion": 1.07
+    "vistas": 1.11,
+    "interaccion": 1.08
    },
    "pizarra": {
     "n": 32,
@@ -215,7 +215,7 @@
    "Espacio": {
     "n": 20,
     "videos": 5,
-    "vistas": 1.27,
+    "vistas": 1.28,
     "interaccion": 1.03
    },
    "Historia": {
@@ -363,7 +363,7 @@
    "medio": {
     "n": 76,
     "videos": 19,
-    "vistas": 1.01,
+    "vistas": 1.02,
     "interaccion": 1.08
    },
    "rápido (>2,9 pal/s)": {
@@ -455,7 +455,7 @@
    "asombro": {
     "n": 144,
     "videos": 36,
-    "vistas": 1.07,
+    "vistas": 1.08,
     "interaccion": 1.02
    },
    "intriga": {
@@ -539,7 +539,7 @@
    "sí": {
     "n": 72,
     "videos": 18,
-    "vistas": 1.11,
+    "vistas": 1.12,
     "interaccion": 1.08
    }
   },
@@ -661,7 +661,7 @@
    "campanita": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.13,
+    "vistas": 1.14,
     "interaccion": 1.05
    },
    "pop": {
@@ -711,8 +711,8 @@
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.17,
-    "interaccion": 1.07
+    "vistas": 1.19,
+    "interaccion": 1.08
    },
    "5egO01tkUjEzu7xSSE8M": {
     "n": 8,
@@ -750,7 +750,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.18,
-    "interaccion": 1.01
+    "interaccion": 1.02
    }
   }
  },
@@ -802,12 +802,12 @@
      },
      {
       "v": "20-22 h",
-      "vistas": 0.94,
+      "vistas": 0.95,
       "n": 64
      }
     ]
    },
-   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.88×; frente a 12-14 h 1.02× (18 vídeos), 20-22 h 0.94× (18 vídeos)."
+   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.88×; frente a 12-14 h 1.02× (18 vídeos), 20-22 h 0.95× (18 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -824,7 +824,7 @@
     "resto": [
      {
       "v": "pop",
-      "vistas": 1.1,
+      "vistas": 1.11,
       "n": 36
      },
      {
@@ -834,7 +834,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.35× el alcance medio (7 vídeos) e interacción 1.17×; frente a pop 1.10× (9 vídeos), limpio 0.98× (7 vídeos)."
+   "texto": "estilo: «papel» consigue 1.35× el alcance medio (7 vídeos) e interacción 1.17×; frente a pop 1.11× (9 vídeos), limpio 0.98× (7 vídeos)."
   },
   {
    "tipo": "regla",
@@ -888,7 +888,7 @@
    "detalle": {
     "mejor": {
      "v": "asombro",
-     "vistas": 1.07,
+     "vistas": 1.08,
      "interaccion": 1.02,
      "n": 144
     },
@@ -900,7 +900,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.07× el alcance medio (36 vídeos) e interacción 1.02×; frente a intriga 0.80× (4 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.08× el alcance medio (36 vídeos) e interacción 1.02×; frente a intriga 0.80× (4 vídeos)."
   },
   {
    "tipo": "regla",
@@ -939,7 +939,7 @@
     "resto": [
      {
       "v": "campanita",
-      "vistas": 1.13,
+      "vistas": 1.14,
       "n": 32
      },
      {
@@ -949,7 +949,7 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.09×; frente a campanita 1.13× (8 vídeos), marimba 1.11× (2 vídeos)."
+   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.09×; frente a campanita 1.14× (8 vídeos), marimba 1.11× (2 vídeos)."
   }
  ],
  "pesos": {
@@ -967,9 +967,9 @@
   "estilo": {
    "papel": 0.234,
    "neon": 0.178,
-   "pop": 0.208,
+   "pop": 0.209,
    "pizarra": 0.186,
-   "limpio": 0.194
+   "limpio": 0.193
   }
  },
  "horas_recomendadas": [
@@ -1219,18 +1219,18 @@
    "indice": 0.68
   },
   {
+   "id": "2026-12-01-2145",
+   "titulo": "¿Por qué la Luna parece gigante al salir? No es la atmósfera",
+   "indice": 0.64,
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
+  },
+  {
    "id": "2026-11-24-2215",
    "titulo": "Te enseñaron que Edison inventó la bombilla. Es falso",
    "indice": 0.63,
    "variable": "gancho_tipo",
    "variante": "contradicción"
-  },
-  {
-   "id": "2026-12-01-2145",
-   "titulo": "¿Por qué la Luna parece gigante al salir? No es la atmósfera",
-   "indice": 0.6,
-   "variable": "gancho_tipo",
-   "variante": "pregunta"
   },
   {
    "id": "2026-11-17-2145",
