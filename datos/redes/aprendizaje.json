@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T03:19:00.765Z",
+ "actualizado": "2026-12-02T04:19:26.225Z",
  "publicaciones": 180,
  "videos": 51,
  "factores": {
@@ -327,7 +327,7 @@
    "pregunta": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.2,
+    "vistas": 1.19,
     "interaccion": 0.99
    }
   },
@@ -493,7 +493,7 @@
    "pregunta": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.2,
+    "vistas": 1.19,
     "interaccion": 0.99
    },
    "segunda persona": {
@@ -1144,16 +1144,16 @@
    "indice": 0.92
   },
   {
-   "id": "2026-12-01-1415",
-   "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
-   "indice": 0.92
-  },
-  {
    "id": "2026-11-18-2030",
    "titulo": "Más de 140 horas distintas en un país: los trenes inventaron la tuya",
    "indice": 0.91,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
+  },
+  {
+   "id": "2026-12-01-1415",
+   "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
+   "indice": 0.91
   },
   {
    "id": "2026-11-29-1315",
