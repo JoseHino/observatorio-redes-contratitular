@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T09:19:08.479Z",
+ "actualizado": "2026-12-03T10:19:35.141Z",
  "publicaciones": 192,
  "videos": 54,
  "factores": {
@@ -71,7 +71,7 @@
    "20-22 h": {
     "n": 68,
     "videos": 19,
-    "vistas": 1.02,
+    "vistas": 1.03,
     "interaccion": 0.83
    },
    "12-14 h": {
@@ -240,7 +240,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.87,
-    "interaccion": 2.16
+    "interaccion": 2.17
    },
    "Mito #9": {
     "n": 4,
@@ -258,7 +258,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.84,
-    "interaccion": 1.01
+    "interaccion": 1.02
    },
    "Mito #13": {
     "n": 4,
@@ -293,14 +293,14 @@
    "Mito #17": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.63,
-    "interaccion": 1.03
+    "vistas": 1.64,
+    "interaccion": 1.02
    },
    "Números": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.67,
-    "interaccion": 0.91
+    "vistas": 1.69,
+    "interaccion": 0.9
    }
   },
   "duración": {
@@ -729,14 +729,14 @@
    "5egO01tkUjEzu7xSSE8M": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.17,
-    "interaccion": 1.01
+    "vistas": 1.18,
+    "interaccion": 1
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 12,
     "videos": 3,
     "vistas": 1.29,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 8,
@@ -814,12 +814,12 @@
      },
      {
       "v": "20-22 h",
-      "vistas": 1.02,
+      "vistas": 1.03,
       "n": 68
      }
     ]
    },
-   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.85×; frente a 12-14 h 1.07× (19 vídeos), 20-22 h 1.02× (19 vídeos)."
+   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.85×; frente a 12-14 h 1.07× (19 vídeos), 20-22 h 1.03× (19 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1055,14 +1055,14 @@
   {
    "id": "2026-12-02-2000",
    "titulo": "¿Cuánto pesa una nube? Lo mismo que 100 elefantes (y no se cae)",
-   "indice": 2.16,
+   "indice": 2.19,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
   {
    "id": "2026-12-02-1300",
    "titulo": "Te enseñaron que bostezamos por falta de oxígeno. Es falso",
-   "indice": 2.09
+   "indice": 2.1
   },
   {
    "id": "2026-11-27-1200",
