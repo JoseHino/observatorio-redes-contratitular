@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T05:20:18.162Z",
+ "actualizado": "2026-12-03T06:21:06.626Z",
  "publicaciones": 188,
  "videos": 53,
  "factores": {
@@ -25,7 +25,7 @@
    "miércoles": {
     "n": 28,
     "videos": 8,
-    "vistas": 0.88,
+    "vistas": 0.89,
     "interaccion": 1.01
    },
    "jueves": {
@@ -135,7 +135,7 @@
    "pizarra": {
     "n": 36,
     "videos": 9,
-    "vistas": 1,
+    "vistas": 1.01,
     "interaccion": 0.97
    },
    "limpio": {
@@ -293,8 +293,8 @@
    "Mito #17": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.59,
-    "interaccion": 1.07
+    "vistas": 1.6,
+    "interaccion": 1.06
    }
   },
   "duración": {
@@ -356,7 +356,7 @@
     "n": 152,
     "videos": 38,
     "vistas": 1.13,
-    "interaccion": 1.03
+    "interaccion": 1.02
    },
    "sí": {
     "n": 12,
@@ -846,7 +846,7 @@
     "mejor": {
      "v": "no",
      "vistas": 1.13,
-     "interaccion": 1.03,
+     "interaccion": 1.02,
      "n": 152
     },
     "resto": [
@@ -857,7 +857,7 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.13× el alcance medio (38 vídeos) e interacción 1.03×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.13× el alcance medio (38 vídeos) e interacción 1.02×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -988,10 +988,10 @@
    "tum": 0.135
   },
   "estilo": {
-   "papel": 0.232,
+   "papel": 0.231,
    "neon": 0.177,
    "pop": 0.208,
-   "pizarra": 0.191,
+   "pizarra": 0.192,
    "limpio": 0.192
   }
  },
@@ -1049,7 +1049,7 @@
   {
    "id": "2026-12-02-1300",
    "titulo": "Te enseñaron que bostezamos por falta de oxígeno. Es falso",
-   "indice": 2.01
+   "indice": 2.02
   },
   {
    "id": "2026-11-27-1200",
