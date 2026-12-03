@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:19:36.782Z",
+ "actualizado": "2026-12-03T16:20:06.355Z",
  "publicaciones": 192,
  "videos": 54,
  "factores": {
@@ -161,7 +161,7 @@
    "Tal día como hoy": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 0.88
    },
    "Ciencia": {
@@ -275,7 +275,7 @@
    "Mito #14": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.95,
+    "vistas": 0.97,
     "interaccion": 1.07
    },
    "Mito #15": {
@@ -299,7 +299,7 @@
    "Números": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.98,
+    "vistas": 1.99,
     "interaccion": 0.78
    }
   },
@@ -395,13 +395,13 @@
    "pocos (<12/min)": {
     "n": 100,
     "videos": 25,
-    "vistas": 0.96,
+    "vistas": 0.95,
     "interaccion": 0.95
    },
    "medios": {
     "n": 68,
     "videos": 17,
-    "vistas": 1.34,
+    "vistas": 1.35,
     "interaccion": 1.05
    }
   },
@@ -430,7 +430,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.4,
-    "interaccion": 0.87
+    "interaccion": 0.86
    },
    "cuerpo humano": {
     "n": 36,
@@ -487,7 +487,7 @@
    "otro": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.79,
+    "vistas": 0.78,
     "interaccion": 0.57
    },
    "contradicción": {
@@ -565,7 +565,7 @@
    "no": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.79,
+    "vistas": 0.78,
     "interaccion": 0.57
    }
   },
@@ -597,7 +597,7 @@
    "llamada a la acción": {
     "n": 64,
     "videos": 16,
-    "vistas": 1.18,
+    "vistas": 1.19,
     "interaccion": 1.08
    }
   },
@@ -605,7 +605,7 @@
    "sí": {
     "n": 164,
     "videos": 41,
-    "vistas": 1.08,
+    "vistas": 1.09,
     "interaccion": 0.98
    },
    "no": {
@@ -649,7 +649,7 @@
    "gota": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.24,
+    "vistas": 1.23,
     "interaccion": 0.51
    },
    "burbuja": {
@@ -679,7 +679,7 @@
    "pop": {
     "n": 20,
     "videos": 5,
-    "vistas": 1.07,
+    "vistas": 1.08,
     "interaccion": 1.29
    },
    "marimba": {
@@ -741,7 +741,7 @@
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 8,
     "videos": 2,
-    "vistas": 1.27,
+    "vistas": 1.29,
     "interaccion": 1.23
    }
   },
@@ -900,19 +900,19 @@
    "detalle": {
     "mejor": {
      "v": "medios",
-     "vistas": 1.34,
+     "vistas": 1.35,
      "interaccion": 1.05,
      "n": 68
     },
     "resto": [
      {
       "v": "pocos (<12/min)",
-      "vistas": 0.96,
+      "vistas": 0.95,
       "n": 100
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.34× el alcance medio (17 vídeos) e interacción 1.05×; frente a pocos (<12/min) 0.96× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.35× el alcance medio (17 vídeos) e interacción 1.05×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -995,7 +995,7 @@
     "resto": [
      {
       "v": "gota",
-      "vistas": 1.24,
+      "vistas": 1.23,
       "n": 16
      },
      {
@@ -1005,12 +1005,12 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.09×; frente a gota 1.24× (4 vídeos), campanita 1.21× (8 vídeos)."
+   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.09×; frente a gota 1.23× (4 vídeos), campanita 1.21× (8 vídeos)."
   }
  ],
  "pesos": {
   "familia": {
-   "pop": 0.122,
+   "pop": 0.123,
    "gota": 0.09,
    "madera": 0.108,
    "marimba": 0.115,
@@ -1061,7 +1061,7 @@
   {
    "id": "2026-12-02-2000",
    "titulo": "¿Cuánto pesa una nube? Lo mismo que 100 elefantes (y no se cae)",
-   "indice": 2.8,
+   "indice": 2.81,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
@@ -1214,14 +1214,14 @@
    "variante": "pregunta"
   },
   {
+   "id": "2026-11-30-1215",
+   "titulo": "Te enseñaron que la Gran Muralla se ve desde el espacio. Es falso",
+   "indice": 0.96
+  },
+  {
    "id": "2026-11-26-1430",
    "titulo": "Te enseñaron que usamos el 10 % del cerebro. Es falso.",
    "indice": 0.95
-  },
-  {
-   "id": "2026-11-30-1215",
-   "titulo": "Te enseñaron que la Gran Muralla se ve desde el espacio. Es falso",
-   "indice": 0.92
   },
   {
    "id": "2026-11-18-2030",
@@ -1229,11 +1229,6 @@
    "indice": 0.91,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
-  },
-  {
-   "id": "2026-11-09-1330",
-   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.89
   },
   {
    "id": "2026-11-29-1315",
@@ -1251,6 +1246,11 @@
    "id": "2026-12-01-1415",
    "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
    "indice": 0.89
+  },
+  {
+   "id": "2026-11-09-1330",
+   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
+   "indice": 0.88
   },
   {
    "id": "2026-11-25-1230",
