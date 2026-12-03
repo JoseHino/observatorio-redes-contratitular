@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T00:21:04.096Z",
+ "actualizado": "2026-12-03T01:20:04.398Z",
  "publicaciones": 188,
  "videos": 53,
  "factores": {
@@ -72,7 +72,7 @@
     "n": 64,
     "videos": 18,
     "vistas": 0.98,
-    "interaccion": 0.85
+    "interaccion": 0.84
    },
    "12-14 h": {
     "n": 64,
@@ -115,7 +115,7 @@
    "youtube": {
     "n": 47,
     "videos": 47,
-    "vistas": 0.82,
+    "vistas": 0.83,
     "interaccion": 1.09
    },
    "facebook": {
@@ -161,7 +161,7 @@
    "Tal día como hoy": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.92,
+    "vistas": 0.93,
     "interaccion": 0.87
    },
    "Ciencia": {
@@ -269,7 +269,7 @@
    "Idiomas": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.92,
+    "vistas": 0.93,
     "interaccion": 0.91
    },
    "Mito #14": {
@@ -389,7 +389,7 @@
    "pocos (<12/min)": {
     "n": 100,
     "videos": 25,
-    "vistas": 0.95,
+    "vistas": 0.96,
     "interaccion": 0.94
    },
    "medios": {
@@ -403,7 +403,7 @@
    "sí": {
     "n": 44,
     "videos": 11,
-    "vistas": 0.96,
+    "vistas": 0.97,
     "interaccion": 1.12
    },
    "no": {
@@ -481,7 +481,7 @@
    "otro": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.78,
+    "vistas": 0.79,
     "interaccion": 0.58
    },
    "contradicción": {
@@ -531,7 +531,7 @@
    "España": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.92,
+    "vistas": 0.93,
     "interaccion": 0.91
    }
   },
@@ -559,7 +559,7 @@
    "no": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.78,
+    "vistas": 0.79,
     "interaccion": 0.58
    }
   },
@@ -723,13 +723,13 @@
    "5egO01tkUjEzu7xSSE8M": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.15,
+    "vistas": 1.14,
     "interaccion": 1.05
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 8,
     "videos": 2,
-    "vistas": 1.04,
+    "vistas": 1.05,
     "interaccion": 1.12
    },
    "Nh2zY9kknu6z4pZy6FhD": {
@@ -743,7 +743,7 @@
    "cifra chocante": {
     "n": 40,
     "videos": 10,
-    "vistas": 1,
+    "vistas": 1.01,
     "interaccion": 1.05
    },
    "contradicción": {
@@ -874,12 +874,12 @@
     "resto": [
      {
       "v": "pocos (<12/min)",
-      "vistas": 0.95,
+      "vistas": 0.96,
       "n": 100
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.28× el alcance medio (16 vídeos) e interacción 1.08×; frente a pocos (<12/min) 0.95× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.28× el alcance medio (16 vídeos) e interacción 1.08×; frente a pocos (<12/min) 0.96× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1054,7 +1054,7 @@
   {
    "id": "2026-12-02-1300",
    "titulo": "Te enseñaron que bostezamos por falta de oxígeno. Es falso",
-   "indice": 1.92
+   "indice": 1.91
   },
   {
    "id": "2026-11-13-1430",
@@ -1191,26 +1191,26 @@
    "variante": "cifra chocante"
   },
   {
+   "id": "2026-11-09-1330",
+   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
+   "indice": 0.89
+  },
+  {
    "id": "2026-11-29-1315",
    "titulo": "Te enseñaron que los billetes son de papel. Es falso",
    "indice": 0.89
   },
   {
+   "id": "2026-11-29-2045",
+   "titulo": "«Ojalá» es una oración disfrazada de palabra",
+   "indice": 0.89,
+   "variable": "gancho_tipo",
+   "variante": "cifra chocante"
+  },
+  {
    "id": "2026-12-01-1415",
    "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
    "indice": 0.89
-  },
-  {
-   "id": "2026-11-09-1330",
-   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.88
-  },
-  {
-   "id": "2026-11-29-2045",
-   "titulo": "«Ojalá» es una oración disfrazada de palabra",
-   "indice": 0.88,
-   "variable": "gancho_tipo",
-   "variante": "cifra chocante"
   },
   {
    "id": "2026-11-25-1230",
@@ -1246,7 +1246,7 @@
   {
    "id": "2026-11-09-2100-v2",
    "titulo": "Por qué huele tan bien la lluvia: el olor que fabrican las bacterias",
-   "indice": 0.69
+   "indice": 0.7
   },
   {
    "id": "2026-11-10-2200",
