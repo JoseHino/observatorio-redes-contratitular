@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T20:20:32.151Z",
+ "actualizado": "2026-12-03T21:19:04.352Z",
  "publicaciones": 192,
  "videos": 54,
  "factores": {
@@ -396,7 +396,7 @@
     "n": 100,
     "videos": 25,
     "vistas": 0.95,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "medios": {
     "n": 68,
@@ -468,7 +468,7 @@
     "n": 152,
     "videos": 38,
     "vistas": 1.14,
-    "interaccion": 0.99
+    "interaccion": 1
    },
    "intriga": {
     "n": 16,
@@ -923,7 +923,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.14,
-     "interaccion": 0.99,
+     "interaccion": 1,
      "n": 152
     },
     "resto": [
@@ -934,7 +934,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.14× el alcance medio (38 vídeos) e interacción 0.99×; frente a intriga 0.80× (4 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.14× el alcance medio (38 vídeos) e interacción 1.00×; frente a intriga 0.80× (4 vídeos)."
   },
   {
    "tipo": "regla",
