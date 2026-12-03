@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T18:22:23.751Z",
+ "actualizado": "2026-12-03T19:20:47.722Z",
  "publicaciones": 192,
  "videos": 54,
  "factores": {
@@ -38,7 +38,7 @@
     "n": 24,
     "videos": 7,
     "vistas": 1.11,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "sábado": {
     "n": 24,
@@ -64,7 +64,7 @@
     "n": 16,
     "videos": 5,
     "vistas": 1.45,
-    "interaccion": 0.86
+    "interaccion": 0.87
    }
   },
   "hora": {
@@ -96,7 +96,7 @@
     "n": 16,
     "videos": 5,
     "vistas": 1.45,
-    "interaccion": 0.86
+    "interaccion": 0.87
    }
   },
   "red": {
@@ -122,7 +122,7 @@
     "n": 48,
     "videos": 48,
     "vistas": 1.31,
-    "interaccion": 0.9
+    "interaccion": 0.91
    }
   },
   "estilo": {
@@ -148,7 +148,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 1.35,
-    "interaccion": 1.15
+    "interaccion": 1.16
    },
    "neon": {
     "n": 36,
@@ -210,7 +210,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.51,
-    "interaccion": 1.19
+    "interaccion": 1.2
    },
    "Espacio": {
     "n": 20,
@@ -282,7 +282,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.12,
-    "interaccion": 0.92
+    "interaccion": 0.93
    },
    "Mito #16": {
     "n": 4,
@@ -320,7 +320,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.99,
-    "interaccion": 0.98
+    "interaccion": 0.99
    }
   },
   "gancho": {
@@ -592,7 +592,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.09,
-    "interaccion": 0.81
+    "interaccion": 0.82
    },
    "llamada a la acción": {
     "n": 64,
@@ -612,7 +612,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.51,
-    "interaccion": 1.19
+    "interaccion": 1.2
    }
   },
   "movimiento 1s": {
@@ -674,7 +674,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.21,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "pop": {
     "n": 20,
@@ -698,7 +698,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.92,
-    "interaccion": 0.93
+    "interaccion": 0.94
    }
   },
   "voz": {
@@ -776,7 +776,7 @@
     "mejor": {
      "v": "tarde",
      "vistas": 1.45,
-     "interaccion": 0.86,
+     "interaccion": 0.87,
      "n": 16
     },
     "resto": [
@@ -792,7 +792,7 @@
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a mediodía 1.02× (26 vídeos), noche 1.01× (23 vídeos)."
+   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.87×; frente a mediodía 1.02× (26 vídeos), noche 1.01× (23 vídeos)."
   },
   {
    "tipo": "regla",
@@ -803,7 +803,7 @@
     "mejor": {
      "v": "18-20 h",
      "vistas": 1.45,
-     "interaccion": 0.86,
+     "interaccion": 0.87,
      "n": 16
     },
     "resto": [
@@ -819,7 +819,7 @@
      }
     ]
    },
-   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a 12-14 h 1.07× (19 vídeos), 20-22 h 1.04× (19 vídeos)."
+   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.87×; frente a 12-14 h 1.07× (19 vídeos), 20-22 h 1.04× (19 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1014,7 +1014,7 @@
    "gota": 0.09,
    "madera": 0.108,
    "marimba": 0.115,
-   "kalimba": 0.101,
+   "kalimba": 0.102,
    "campanita": 0.116,
    "cuerda": 0.102,
    "burbuja": 0.111,
