@@ -1,26 +1,5 @@
 {
- "activo": {
-  "min_por_variante": 8,
-  "max_dias": 35,
-  "variable": "gancho_tipo",
-  "pregunta": "¿Qué primera frase retiene más: cifra chocante, pregunta o contradicción?",
-  "variantes": [
-   {
-    "id": "pregunta",
-    "instruccion": "La PRIMERA frase es una pregunta directa al espectador, corta (≤ 10 palabras), que no sepa responder y cuya respuesta sea el vídeo."
-   },
-   {
-    "id": "contradicción",
-    "instruccion": "La PRIMERA frase niega algo que casi todo el mundo cree («Te enseñaron que X. Es falso.»), en ≤ 12 palabras."
-   }
-  ],
-  "inicio": "2026-11-11",
-  "asignados": {
-   "contradicción": 15,
-   "pregunta": 16
-  },
-  "nota": "26-11-2026: quitada «cifra chocante» (0,80× frente a pregunta 1,35× con 6-8 vídeos); sigue pregunta vs contradicción."
- },
+ "activo": null,
  "cola": [
   {
    "variable": "cierre",
@@ -134,5 +113,44 @@
    "origen": "revisión 2026-11-29"
   }
  ],
- "cerrados": []
+ "cerrados": [
+  {
+   "min_por_variante": 8,
+   "max_dias": 35,
+   "variable": "gancho_tipo",
+   "pregunta": "¿Qué primera frase retiene más: cifra chocante, pregunta o contradicción?",
+   "variantes": [
+    {
+     "id": "pregunta",
+     "instruccion": "La PRIMERA frase es una pregunta directa al espectador, corta (≤ 10 palabras), que no sepa responder y cuya respuesta sea el vídeo."
+    },
+    {
+     "id": "contradicción",
+     "instruccion": "La PRIMERA frase niega algo que casi todo el mundo cree («Te enseñaron que X. Es falso.»), en ≤ 12 palabras."
+    }
+   ],
+   "inicio": "2026-11-11",
+   "asignados": {
+    "contradicción": 15,
+    "pregunta": 16
+   },
+   "nota": "26-11-2026: quitada «cifra chocante» (0,80× frente a pregunta 1,35× con 6-8 vídeos); sigue pregunta vs contradicción.",
+   "fin": "2026-12-03",
+   "resultado": [
+    {
+     "variante": "pregunta",
+     "n": 11,
+     "indice": 1.32
+    },
+    {
+     "variante": "contradicción",
+     "n": 8,
+     "indice": 1.25
+    }
+   ],
+   "ganadora": null,
+   "p": 0.823,
+   "conclusion": "Sin diferencia clara («pregunta» 1.32×, n=11; «contradicción» 1.25×, n=8; p=0.823). Se puede usar cualquiera."
+  }
+ ]
 }
