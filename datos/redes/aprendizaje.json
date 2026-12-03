@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:23:08.342Z",
+ "actualizado": "2026-12-03T13:21:19.757Z",
  "publicaciones": 192,
  "videos": 54,
  "factores": {
@@ -20,7 +20,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 0.84,
-    "interaccion": 0.83
+    "interaccion": 0.84
    },
    "miércoles": {
     "n": 32,
@@ -130,7 +130,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.17,
-    "interaccion": 1.03
+    "interaccion": 1.04
    },
    "pizarra": {
     "n": 36,
@@ -162,7 +162,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.93,
-    "interaccion": 0.87
+    "interaccion": 0.88
    },
    "Ciencia": {
     "n": 16,
@@ -180,7 +180,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.86,
-    "interaccion": 1.24
+    "interaccion": 1.25
    },
    "Dinero": {
     "n": 8,
@@ -252,7 +252,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.58,
-    "interaccion": 1.31
+    "interaccion": 1.32
    },
    "Mito #11": {
     "n": 4,
@@ -299,8 +299,8 @@
    "Números": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.95,
-    "interaccion": 0.79
+    "vistas": 1.98,
+    "interaccion": 0.78
    }
   },
   "duración": {
@@ -328,7 +328,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 0.86,
-    "interaccion": 0.89
+    "interaccion": 0.9
    },
    "afirmación": {
     "n": 80,
@@ -442,7 +442,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.86,
-    "interaccion": 1.24
+    "interaccion": 1.25
    },
    "economía": {
     "n": 12,
@@ -532,7 +532,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.58,
-    "interaccion": 1.31
+    "interaccion": 1.32
    },
    "España": {
     "n": 4,
@@ -574,7 +574,7 @@
     "n": 64,
     "videos": 16,
     "vistas": 1.11,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "dato final": {
     "n": 20,
@@ -598,7 +598,7 @@
     "n": 64,
     "videos": 16,
     "vistas": 1.18,
-    "interaccion": 1.07
+    "interaccion": 1.08
    }
   },
   "primer fotograma claro": {
@@ -649,7 +649,7 @@
    "gota": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.23,
+    "vistas": 1.24,
     "interaccion": 0.51
    },
    "burbuja": {
@@ -662,7 +662,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.58,
-    "interaccion": 1.08
+    "interaccion": 1.09
    },
    "madera": {
     "n": 20,
@@ -674,7 +674,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.21,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "pop": {
     "n": 20,
@@ -724,7 +724,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.39,
-    "interaccion": 0.97
+    "interaccion": 0.98
    },
    "5egO01tkUjEzu7xSSE8M": {
     "n": 12,
@@ -736,7 +736,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.38,
-    "interaccion": 0.99
+    "interaccion": 0.98
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 8,
@@ -750,13 +750,13 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.01,
-    "interaccion": 1.06
+    "interaccion": 1.07
    },
    "contradicción": {
     "n": 32,
     "videos": 8,
     "vistas": 1.23,
-    "interaccion": 1.17
+    "interaccion": 1.18
    },
    "pregunta": {
     "n": 44,
@@ -989,13 +989,13 @@
     "mejor": {
      "v": "tum",
      "vistas": 1.58,
-     "interaccion": 1.08,
+     "interaccion": 1.09,
      "n": 16
     },
     "resto": [
      {
       "v": "gota",
-      "vistas": 1.23,
+      "vistas": 1.24,
       "n": 16
      },
      {
@@ -1005,16 +1005,16 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.08×; frente a gota 1.23× (4 vídeos), campanita 1.21× (8 vídeos)."
+   "texto": "sonido: «tum» consigue 1.58× el alcance medio (4 vídeos) e interacción 1.09×; frente a gota 1.24× (4 vídeos), campanita 1.21× (8 vídeos)."
   }
  ],
  "pesos": {
   "familia": {
-   "pop": 0.123,
+   "pop": 0.122,
    "gota": 0.09,
    "madera": 0.108,
    "marimba": 0.115,
-   "kalimba": 0.102,
+   "kalimba": 0.101,
    "campanita": 0.116,
    "cuerda": 0.102,
    "burbuja": 0.111,
@@ -1061,7 +1061,7 @@
   {
    "id": "2026-12-02-2000",
    "titulo": "¿Cuánto pesa una nube? Lo mismo que 100 elefantes (y no se cae)",
-   "indice": 2.73,
+   "indice": 2.78,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
