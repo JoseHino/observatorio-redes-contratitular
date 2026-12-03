@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T14:20:41.573Z",
+ "actualizado": "2026-12-03T15:19:36.782Z",
  "publicaciones": 192,
  "videos": 54,
  "factores": {
@@ -52,7 +52,7 @@
     "n": 84,
     "videos": 23,
     "vistas": 1.01,
-    "interaccion": 0.92
+    "interaccion": 0.93
    },
    "mediodía": {
     "n": 92,
@@ -116,7 +116,7 @@
     "n": 48,
     "videos": 48,
     "vistas": 0.83,
-    "interaccion": 1.08
+    "interaccion": 1.09
    },
    "facebook": {
     "n": 48,
@@ -216,7 +216,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.41,
-    "interaccion": 0.97
+    "interaccion": 0.98
    },
    "Historia": {
     "n": 8,
@@ -362,7 +362,7 @@
     "n": 156,
     "videos": 39,
     "vistas": 1.16,
-    "interaccion": 1.02
+    "interaccion": 1.03
    },
    "sí": {
     "n": 12,
@@ -376,7 +376,7 @@
     "n": 84,
     "videos": 21,
     "vistas": 1.13,
-    "interaccion": 1.03
+    "interaccion": 1.04
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
@@ -430,7 +430,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.4,
-    "interaccion": 0.86
+    "interaccion": 0.87
    },
    "cuerpo humano": {
     "n": 36,
@@ -552,7 +552,7 @@
     "n": 80,
     "videos": 20,
     "vistas": 1.24,
-    "interaccion": 1.03
+    "interaccion": 1.04
    }
   },
   "giro": {
@@ -718,13 +718,13 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.85,
-    "interaccion": 1.32
+    "interaccion": 1.33
    },
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 12,
     "videos": 3,
     "vistas": 1.39,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "5egO01tkUjEzu7xSSE8M": {
     "n": 12,
@@ -735,7 +735,7 @@
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.38,
+    "vistas": 1.39,
     "interaccion": 0.98
    },
    "Nh2zY9kknu6z4pZy6FhD": {
@@ -761,7 +761,7 @@
    "pregunta": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.33,
+    "vistas": 1.34,
     "interaccion": 0.95
    }
   }
@@ -879,7 +879,7 @@
     "mejor": {
      "v": "no",
      "vistas": 1.16,
-     "interaccion": 1.02,
+     "interaccion": 1.03,
      "n": 156
     },
     "resto": [
@@ -890,7 +890,7 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.16× el alcance medio (39 vídeos) e interacción 1.02×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.16× el alcance medio (39 vídeos) e interacción 1.03×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -945,7 +945,7 @@
     "mejor": {
      "v": "sí",
      "vistas": 1.24,
-     "interaccion": 1.03,
+     "interaccion": 1.04,
      "n": 80
     },
     "resto": [
@@ -956,7 +956,7 @@
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.24× el alcance medio (20 vídeos) e interacción 1.03×; frente a no 0.98× (22 vídeos)."
+   "texto": "promesa: «sí» consigue 1.24× el alcance medio (20 vídeos) e interacción 1.04×; frente a no 0.98× (22 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1061,7 +1061,7 @@
   {
    "id": "2026-12-02-2000",
    "titulo": "¿Cuánto pesa una nube? Lo mismo que 100 elefantes (y no se cae)",
-   "indice": 2.78,
+   "indice": 2.8,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
