@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T17:19:49.724Z",
+ "actualizado": "2026-12-04T18:23:05.838Z",
  "publicaciones": 200,
  "videos": 56,
  "factores": {
@@ -7,7 +7,7 @@
    "domingo": {
     "n": 28,
     "videos": 9,
-    "vistas": 1.26,
+    "vistas": 1.27,
     "interaccion": 0.78
    },
    "lunes": {
@@ -64,7 +64,7 @@
     "n": 16,
     "videos": 5,
     "vistas": 1.45,
-    "interaccion": 0.88
+    "interaccion": 0.87
    }
   },
   "hora": {
@@ -96,7 +96,7 @@
     "n": 16,
     "videos": 5,
     "vistas": 1.45,
-    "interaccion": 0.88
+    "interaccion": 0.87
    }
   },
   "red": {
@@ -167,7 +167,7 @@
    "Ciencia": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.16,
+    "vistas": 1.17,
     "interaccion": 0.88
    },
    "Cuerpo humano": {
@@ -394,7 +394,7 @@
     "n": 80,
     "videos": 20,
     "vistas": 1.07,
-    "interaccion": 0.94
+    "interaccion": 0.93
    },
    "pausado (<2,4 pal/s)": {
     "n": 4,
@@ -479,7 +479,7 @@
    "asombro": {
     "n": 160,
     "videos": 40,
-    "vistas": 1.18,
+    "vistas": 1.19,
     "interaccion": 1
    },
    "intriga": {
@@ -499,7 +499,7 @@
    "otro": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.79,
+    "vistas": 0.8,
     "interaccion": 0.58
    },
    "contradicción": {
@@ -577,7 +577,7 @@
    "no": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.79,
+    "vistas": 0.8,
     "interaccion": 0.58
    }
   },
@@ -788,7 +788,7 @@
     "mejor": {
      "v": "tarde",
      "vistas": 1.45,
-     "interaccion": 0.88,
+     "interaccion": 0.87,
      "n": 16
     },
     "resto": [
@@ -804,7 +804,7 @@
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.88×; frente a mediodía 1.07× (27 vídeos), noche 1.04× (24 vídeos)."
+   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.87×; frente a mediodía 1.07× (27 vídeos), noche 1.04× (24 vídeos)."
   },
   {
    "tipo": "regla",
@@ -815,7 +815,7 @@
     "mejor": {
      "v": "18-20 h",
      "vistas": 1.45,
-     "interaccion": 0.88,
+     "interaccion": 0.87,
      "n": 16
     },
     "resto": [
@@ -831,7 +831,7 @@
      }
     ]
    },
-   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.88×; frente a 12-14 h 1.14× (20 vídeos), 22-24 h 1.05× (5 vídeos)."
+   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.87×; frente a 12-14 h 1.14× (20 vídeos), 22-24 h 1.05× (5 vídeos)."
   },
   {
    "tipo": "regla",
@@ -988,7 +988,7 @@
    "detalle": {
     "mejor": {
      "v": "asombro",
-     "vistas": 1.18,
+     "vistas": 1.19,
      "interaccion": 1,
      "n": 160
     },
@@ -1000,7 +1000,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.18× el alcance medio (40 vídeos) e interacción 1.00×; frente a intriga 0.80× (4 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.19× el alcance medio (40 vídeos) e interacción 1.00×; frente a intriga 0.80× (4 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1197,7 +1197,7 @@
   {
    "id": "2026-12-03-2230",
    "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
-   "indice": 1.98,
+   "indice": 1.97,
    "variable": "gancho_tipo",
    "variante": "contradicción"
   },
@@ -1338,7 +1338,7 @@
   {
    "id": "2026-11-09-1330",
    "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.89
+   "indice": 0.9
   },
   {
    "id": "2026-11-29-1315",
@@ -1391,7 +1391,7 @@
   {
    "id": "2026-11-09-2100-v2",
    "titulo": "Por qué huele tan bien la lluvia: el olor que fabrican las bacterias",
-   "indice": 0.7
+   "indice": 0.71
   },
   {
    "id": "2026-11-10-2200",
