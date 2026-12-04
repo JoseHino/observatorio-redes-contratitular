@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T00:21:03.928Z",
+ "actualizado": "2026-12-04T01:20:19.665Z",
  "publicaciones": 196,
  "videos": 55,
  "factores": {
@@ -32,7 +32,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 1.36,
-    "interaccion": 1.35
+    "interaccion": 1.34
    },
    "viernes": {
     "n": 24,
@@ -305,7 +305,7 @@
    "Mito #18": {
     "n": 4,
     "videos": 1,
-    "vistas": 2.19,
+    "vistas": 2.18,
     "interaccion": 1.27
    }
   },
@@ -430,7 +430,7 @@
     "n": 52,
     "videos": 13,
     "vistas": 1.2,
-    "interaccion": 1.23
+    "interaccion": 1.22
    },
    "ciencia": {
     "n": 40,
@@ -543,7 +543,7 @@
    "España": {
     "n": 8,
     "videos": 2,
-    "vistas": 1.53,
+    "vistas": 1.52,
     "interaccion": 1.09
    }
   },
@@ -1139,16 +1139,16 @@
  },
  "videos_indice": [
   {
-   "id": "2026-12-03-1200",
-   "titulo": "Te enseñaron que Colón demostró que la Tierra era redonda. Es falso",
-   "indice": 3.23
-  },
-  {
    "id": "2026-11-15-2015",
    "titulo": "El mar que oyes dentro de una caracola no es el mar",
    "indice": 3.21,
    "variable": "gancho_tipo",
    "variante": "pregunta"
+  },
+  {
+   "id": "2026-12-03-1200",
+   "titulo": "Te enseñaron que Colón demostró que la Tierra era redonda. Es falso",
+   "indice": 3.21
   },
   {
    "id": "2026-12-02-2000",
