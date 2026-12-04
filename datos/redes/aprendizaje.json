@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T13:20:35.143Z",
+ "actualizado": "2026-12-04T14:20:50.387Z",
  "publicaciones": 200,
  "videos": 56,
  "factores": {
@@ -104,7 +104,7 @@
     "n": 50,
     "videos": 50,
     "vistas": 1.16,
-    "interaccion": 0.86
+    "interaccion": 0.85
    },
    "tiktok": {
     "n": 50,
@@ -122,7 +122,7 @@
     "n": 50,
     "videos": 50,
     "vistas": 1.41,
-    "interaccion": 0.95
+    "interaccion": 0.96
    }
   },
   "estilo": {
@@ -311,7 +311,7 @@
    "Mito #19": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.42,
+    "vistas": 1.43,
     "interaccion": 0.81
    }
   },
@@ -673,8 +673,8 @@
    "tum": {
     "n": 20,
     "videos": 5,
-    "vistas": 1.6,
-    "interaccion": 1.02
+    "vistas": 1.61,
+    "interaccion": 1.01
    },
    "madera": {
     "n": 20,
@@ -723,7 +723,7 @@
    "RgXx32WYOGrd7gFNifSf": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.98,
+    "vistas": 0.99,
     "interaccion": 0.89
    },
    "W5JElH3dK1UYYAiHH7uh": {
@@ -1054,8 +1054,8 @@
    "detalle": {
     "mejor": {
      "v": "tum",
-     "vistas": 1.6,
-     "interaccion": 1.02,
+     "vistas": 1.61,
+     "interaccion": 1.01,
      "n": 20
     },
     "resto": [
@@ -1071,7 +1071,7 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.60× el alcance medio (5 vídeos) e interacción 1.02×; frente a pop 1.27× (6 vídeos), gota 1.24× (4 vídeos)."
+   "texto": "sonido: «tum» consigue 1.61× el alcance medio (5 vídeos) e interacción 1.01×; frente a pop 1.27× (6 vídeos), gota 1.24× (4 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1209,15 +1209,15 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-11-19-1215",
-   "titulo": "Te enseñaron que la lengua tiene zonas de sabores. Es falso",
-   "indice": 1.69,
+   "id": "2026-12-03-2230",
+   "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
+   "indice": 1.72,
    "variable": "gancho_tipo",
    "variante": "contradicción"
   },
   {
-   "id": "2026-12-03-2230",
-   "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
+   "id": "2026-11-19-1215",
+   "titulo": "Te enseñaron que la lengua tiene zonas de sabores. Es falso",
    "indice": 1.69,
    "variable": "gancho_tipo",
    "variante": "contradicción"
