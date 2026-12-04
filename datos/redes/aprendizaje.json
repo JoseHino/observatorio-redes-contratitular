@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T03:19:00.274Z",
+ "actualizado": "2026-12-04T04:19:28.170Z",
  "publicaciones": 196,
  "videos": 55,
  "factores": {
@@ -142,7 +142,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.11,
-    "interaccion": 0.95
+    "interaccion": 0.96
    },
    "papel": {
     "n": 32,
@@ -228,25 +228,25 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.42,
-    "interaccion": 1.06
+    "interaccion": 1.07
    },
    "Récords": {
     "n": 4,
     "videos": 1,
     "vistas": 1.06,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "Mito #8": {
     "n": 4,
     "videos": 1,
     "vistas": 0.87,
-    "interaccion": 2.19
+    "interaccion": 2.2
    },
    "Mito #9": {
     "n": 4,
     "videos": 1,
     "vistas": 0.96,
-    "interaccion": 1.16
+    "interaccion": 1.17
    },
    "Mito #10": {
     "n": 4,
@@ -314,7 +314,7 @@
     "n": 148,
     "videos": 37,
     "vistas": 1.2,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    ">43 s": {
     "n": 12,
@@ -326,7 +326,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.99,
-    "interaccion": 0.98
+    "interaccion": 0.99
    }
   },
   "gancho": {
@@ -394,7 +394,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.96,
-    "interaccion": 1.16
+    "interaccion": 1.17
    }
   },
   "cortes": {
@@ -586,7 +586,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.01,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "bucle": {
     "n": 8,
@@ -612,7 +612,7 @@
     "n": 168,
     "videos": 42,
     "vistas": 1.11,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "no": {
     "n": 4,
@@ -686,7 +686,7 @@
     "n": 24,
     "videos": 6,
     "vistas": 1.27,
-    "interaccion": 1.3
+    "interaccion": 1.31
    },
    "marimba": {
     "n": 8,
@@ -704,7 +704,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.92,
-    "interaccion": 0.93
+    "interaccion": 0.94
    }
   },
   "voz": {
@@ -863,7 +863,7 @@
     "mejor": {
      "v": "33-43 s",
      "vistas": 1.2,
-     "interaccion": 1,
+     "interaccion": 1.01,
      "n": 148
     },
     "resto": [
@@ -879,7 +879,7 @@
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.20× el alcance medio (37 vídeos) e interacción 1.00×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.20× el alcance medio (37 vídeos) e interacción 1.01×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1101,7 +1101,7 @@
    "gota": 0.089,
    "madera": 0.107,
    "marimba": 0.114,
-   "kalimba": 0.1,
+   "kalimba": 0.101,
    "campanita": 0.115,
    "cuerda": 0.101,
    "burbuja": 0.11,
@@ -1109,10 +1109,10 @@
   },
   "estilo": {
    "papel": 0.239,
-   "neon": 0.174,
+   "neon": 0.173,
    "pop": 0.205,
-   "pizarra": 0.189,
-   "limpio": 0.194
+   "pizarra": 0.188,
+   "limpio": 0.195
   }
  },
  "horas_recomendadas": [
