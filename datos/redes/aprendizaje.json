@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T11:20:42.798Z",
+ "actualizado": "2026-12-04T12:22:32.828Z",
  "publicaciones": 200,
  "videos": 56,
  "factores": {
@@ -14,7 +14,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 0.9,
-    "interaccion": 0.91
+    "interaccion": 0.92
    },
    "martes": {
     "n": 32,
@@ -148,7 +148,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.5,
-    "interaccion": 1.19
+    "interaccion": 1.2
    },
    "neon": {
     "n": 40,
@@ -198,7 +198,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 1.41,
-    "interaccion": 1.63
+    "interaccion": 1.61
    },
    "Inventos": {
     "n": 12,
@@ -311,8 +311,8 @@
    "Mito #19": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.35,
-    "interaccion": 0.86
+    "vistas": 1.38,
+    "interaccion": 0.84
    }
   },
   "duración": {
@@ -332,7 +332,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.99,
-    "interaccion": 0.99
+    "interaccion": 1
    }
   },
   "gancho": {
@@ -394,7 +394,7 @@
     "n": 80,
     "videos": 20,
     "vistas": 1.07,
-    "interaccion": 0.94
+    "interaccion": 0.93
    },
    "pausado (<2,4 pal/s)": {
     "n": 4,
@@ -472,7 +472,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 1.41,
-    "interaccion": 1.63
+    "interaccion": 1.61
    }
   },
   "emocion": {
@@ -500,7 +500,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.79,
-    "interaccion": 0.57
+    "interaccion": 0.58
    },
    "contradicción": {
     "n": 48,
@@ -578,7 +578,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.79,
-    "interaccion": 0.57
+    "interaccion": 0.58
    }
   },
   "cierre": {
@@ -668,12 +668,12 @@
     "n": 24,
     "videos": 6,
     "vistas": 0.94,
-    "interaccion": 1.16
+    "interaccion": 1.15
    },
    "tum": {
     "n": 20,
     "videos": 5,
-    "vistas": 1.58,
+    "vistas": 1.59,
     "interaccion": 1.03
    },
    "madera": {
@@ -698,7 +698,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 1.11,
-    "interaccion": 1.06
+    "interaccion": 1.07
    },
    "cuerda": {
     "n": 16,
@@ -767,7 +767,7 @@
    "contradicción": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.26,
+    "vistas": 1.27,
     "interaccion": 1.13
    },
    "pregunta": {
@@ -842,7 +842,7 @@
     "mejor": {
      "v": "papel",
      "vistas": 1.5,
-     "interaccion": 1.19,
+     "interaccion": 1.2,
      "n": 32
     },
     "resto": [
@@ -858,7 +858,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.50× el alcance medio (8 vídeos) e interacción 1.19×; frente a pop 1.17× (9 vídeos), limpio 1.11× (8 vídeos)."
+   "texto": "estilo: «papel» consigue 1.50× el alcance medio (8 vídeos) e interacción 1.20×; frente a pop 1.17× (9 vídeos), limpio 1.11× (8 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1047,14 +1047,14 @@
    "texto": "personaje: «sí» consigue 1.28× el alcance medio (30 vídeos) e interacción 1.07×; frente a no 0.88× (14 vídeos)."
   },
   {
-   "tipo": "hipotesis",
+   "tipo": "regla",
    "factor": "sonido",
    "mejor": "tum",
    "n": 43,
    "detalle": {
     "mejor": {
      "v": "tum",
-     "vistas": 1.58,
+     "vistas": 1.59,
      "interaccion": 1.03,
      "n": 20
     },
@@ -1071,7 +1071,7 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.58× el alcance medio (5 vídeos) e interacción 1.03×; frente a pop 1.27× (6 vídeos), gota 1.24× (4 vídeos)."
+   "texto": "sonido: «tum» consigue 1.59× el alcance medio (5 vídeos) e interacción 1.03×; frente a pop 1.27× (6 vídeos), gota 1.24× (4 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1118,7 +1118,7 @@
    "neon": 0.176,
    "pop": 0.204,
    "pizarra": 0.188,
-   "limpio": 0.194
+   "limpio": 0.193
   }
  },
  "horas_recomendadas": [
@@ -1218,7 +1218,7 @@
   {
    "id": "2026-12-03-2230",
    "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
-   "indice": 1.57,
+   "indice": 1.61,
    "variable": "gancho_tipo",
    "variante": "contradicción"
   },
