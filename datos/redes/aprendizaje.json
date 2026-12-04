@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T20:20:31.669Z",
+ "actualizado": "2026-12-04T21:18:57.065Z",
  "publicaciones": 200,
  "videos": 56,
  "factores": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 88,
     "videos": 24,
-    "vistas": 1.04,
+    "vistas": 1.05,
     "interaccion": 0.92
    },
    "mediodía": {
@@ -90,7 +90,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.05,
-    "interaccion": 1.19
+    "interaccion": 1.18
    },
    "18-20 h": {
     "n": 16,
@@ -311,8 +311,8 @@
    "Mito #19": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.57,
-    "interaccion": 0.77
+    "vistas": 1.59,
+    "interaccion": 0.76
    }
   },
   "duración": {
@@ -388,7 +388,7 @@
     "n": 92,
     "videos": 23,
     "vistas": 1.21,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
@@ -523,7 +523,7 @@
    "segunda persona": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.19,
+    "vistas": 1.2,
     "interaccion": 1.22
    }
   },
@@ -767,7 +767,7 @@
    "contradicción": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.29,
+    "vistas": 1.3,
     "interaccion": 1.11
    },
    "pregunta": {
@@ -799,12 +799,12 @@
      },
      {
       "v": "noche",
-      "vistas": 1.04,
+      "vistas": 1.05,
       "n": 88
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.87×; frente a mediodía 1.07× (27 vídeos), noche 1.04× (24 vídeos)."
+   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.87×; frente a mediodía 1.07× (27 vídeos), noche 1.05× (24 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1190,16 +1190,16 @@
    "indice": 2.18
   },
   {
+   "id": "2026-12-03-2230",
+   "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
+   "indice": 2.01,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
+  },
+  {
    "id": "2026-11-27-1200",
    "titulo": "Te enseñaron que Napoleón era bajito. Es falso",
    "indice": 1.98
-  },
-  {
-   "id": "2026-12-03-2230",
-   "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
-   "indice": 1.97,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
   },
   {
    "id": "2026-11-13-1430",
