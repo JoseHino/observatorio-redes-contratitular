@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T05:20:03.441Z",
+ "actualizado": "2026-12-04T06:21:02.539Z",
  "publicaciones": 196,
  "videos": 55,
  "factores": {
@@ -31,8 +31,8 @@
    "jueves": {
     "n": 28,
     "videos": 7,
-    "vistas": 1.35,
-    "interaccion": 1.34
+    "vistas": 1.36,
+    "interaccion": 1.35
    },
    "viernes": {
     "n": 24,
@@ -147,8 +147,8 @@
    "papel": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.49,
-    "interaccion": 1.18
+    "vistas": 1.5,
+    "interaccion": 1.19
    },
    "neon": {
     "n": 36,
@@ -168,7 +168,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.16,
-    "interaccion": 0.87
+    "interaccion": 0.88
    },
    "Cuerpo humano": {
     "n": 12,
@@ -222,7 +222,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 1.36,
-    "interaccion": 1.03
+    "interaccion": 1.04
    },
    "Comida y bebida": {
     "n": 4,
@@ -288,7 +288,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.93,
-    "interaccion": 0.84
+    "interaccion": 0.85
    },
    "Mito #17": {
     "n": 4,
@@ -305,7 +305,7 @@
    "Mito #18": {
     "n": 4,
     "videos": 1,
-    "vistas": 2.16,
+    "vistas": 2.17,
     "interaccion": 1.26
    }
   },
@@ -320,7 +320,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.65,
-    "interaccion": 0.86
+    "interaccion": 0.87
    },
    "<33 s": {
     "n": 12,
@@ -402,7 +402,7 @@
     "n": 100,
     "videos": 25,
     "vistas": 0.96,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "medios": {
     "n": 72,
@@ -500,7 +500,7 @@
     "n": 48,
     "videos": 12,
     "vistas": 1.12,
-    "interaccion": 0.85
+    "interaccion": 0.86
    },
    "misterio": {
     "n": 8,
@@ -552,13 +552,13 @@
     "n": 88,
     "videos": 22,
     "vistas": 0.98,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "sí": {
     "n": 84,
     "videos": 21,
     "vistas": 1.3,
-    "interaccion": 1.04
+    "interaccion": 1.05
    }
   },
   "giro": {
@@ -648,7 +648,7 @@
     "n": 116,
     "videos": 29,
     "vistas": 1.27,
-    "interaccion": 1.07
+    "interaccion": 1.08
    }
   },
   "sonido": {
@@ -680,13 +680,13 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.21,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "pop": {
     "n": 24,
     "videos": 6,
     "vistas": 1.27,
-    "interaccion": 1.3
+    "interaccion": 1.31
    },
    "marimba": {
     "n": 8,
@@ -835,8 +835,8 @@
    "detalle": {
     "mejor": {
      "v": "papel",
-     "vistas": 1.49,
-     "interaccion": 1.18,
+     "vistas": 1.5,
+     "interaccion": 1.19,
      "n": 32
     },
     "resto": [
@@ -852,7 +852,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.49× el alcance medio (8 vídeos) e interacción 1.18×; frente a pop 1.17× (9 vídeos), limpio 1.11× (8 vídeos)."
+   "texto": "estilo: «papel» consigue 1.50× el alcance medio (8 vídeos) e interacción 1.19×; frente a pop 1.17× (9 vídeos), limpio 1.11× (8 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1005,7 +1005,7 @@
     "mejor": {
      "v": "sí",
      "vistas": 1.3,
-     "interaccion": 1.04,
+     "interaccion": 1.05,
      "n": 84
     },
     "resto": [
@@ -1016,7 +1016,7 @@
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.30× el alcance medio (21 vídeos) e interacción 1.04×; frente a no 0.98× (22 vídeos)."
+   "texto": "promesa: «sí» consigue 1.30× el alcance medio (21 vídeos) e interacción 1.05×; frente a no 0.98× (22 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1027,7 +1027,7 @@
     "mejor": {
      "v": "sí",
      "vistas": 1.27,
-     "interaccion": 1.07,
+     "interaccion": 1.08,
      "n": 116
     },
     "resto": [
@@ -1038,7 +1038,7 @@
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.27× el alcance medio (29 vídeos) e interacción 1.07×; frente a no 0.88× (14 vídeos)."
+   "texto": "personaje: «sí» consigue 1.27× el alcance medio (29 vídeos) e interacción 1.08×; frente a no 0.88× (14 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1108,11 +1108,11 @@
    "tum": 0.132
   },
   "estilo": {
-   "papel": 0.239,
+   "papel": 0.24,
    "neon": 0.173,
-   "pop": 0.205,
+   "pop": 0.204,
    "pizarra": 0.188,
-   "limpio": 0.195
+   "limpio": 0.194
   }
  },
  "horas_recomendadas": [
@@ -1148,7 +1148,7 @@
   {
    "id": "2026-12-03-1200",
    "titulo": "Te enseñaron que Colón demostró que la Tierra era redonda. Es falso",
-   "indice": 3.18
+   "indice": 3.19
   },
   {
    "id": "2026-12-02-2000",
