@@ -1,5 +1,24 @@
 {
- "activo": null,
+ "activo": {
+  "min_por_variante": 8,
+  "max_dias": 35,
+  "variable": "duracion",
+  "pregunta": "En los vídeos de ciencia explicada, ¿rinde más uno de 40-45 s o uno de 55-60 s con la explicación completa?",
+  "variantes": [
+   {
+    "id": "medio",
+    "instruccion": "Duración objetivo 40-45 s (unas 110-120 palabras): pregunta, mecanismo en 2 pasos, giro y cierre."
+   },
+   {
+    "id": "largo",
+    "instruccion": "Duración objetivo 55-60 s (unas 145-160 palabras): pregunta, mecanismo en 3 pasos con un reenganche entre ellos, giro y cierre."
+   }
+  ],
+  "inicio": "2026-12-04",
+  "asignados": {
+   "medio": 1
+  }
+ },
  "cola": [
   {
    "variable": "cierre",
@@ -12,20 +31,6 @@
     {
      "id": "bucle",
      "instruccion": "La ÚLTIMA frase enlaza con la primera, de modo que al repetirse el vídeo la frase inicial la continúa (bucle). No pidas reenviar ni comentar."
-    }
-   ]
-  },
-  {
-   "variable": "duracion",
-   "pregunta": "¿Rinde más un vídeo corto o uno largo con más historia?",
-   "variantes": [
-    {
-     "id": "corto",
-     "instruccion": "Duración objetivo 25-32 s: una sola idea, sin desvíos."
-    },
-    {
-     "id": "largo",
-     "instruccion": "Duración objetivo 48-58 s: con desarrollo, giro y al menos dos reenganches."
     }
    ]
   },

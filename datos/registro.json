@@ -5221,5 +5221,109 @@
     "por_que": "La pregunta inicial con el título grande y un giro contra Edison enganchan, pero la animación es sencilla y el personaje genérico, y el ritmo explicativo puede cansar hacia el final."
    }
   }
+ },
+ {
+  "carpeta": "2026-12-07-2030",
+  "titulo": "¿Por qué la cebolla te hace llorar? Es un arma que fabrica al cortarla",
+  "fecha": "2026-12-05",
+  "duracion": 43.5,
+  "estilo": "cine",
+  "serie": "¿Por qué? #1",
+  "gancho": "¿La cebolla te hace llorar? ¿Por qué solo al cortarla?",
+  "palabras": 123,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 3.03,
+    "frase": "¿La cebolla te hace llorar? ¿Por qué solo al cortarla?",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 2,
+    "inicio": 3.03,
+    "fin": 7.38,
+    "frase": "Y no, no es su olor: es un arma química que fabrica justo en ese instante,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 3,
+    "inicio": 7.38,
+    "fin": 13.32,
+    "frase": "porque cada célula guarda dos ingredientes separados: una sustancia con azufre y una enzima.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 4,
+    "inicio": 13.32,
+    "fin": 17.74,
+    "frase": "Pero al cortarla rompes miles de células, y los dos se mezclan,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 5,
+    "inicio": 17.74,
+    "fin": 21.64,
+    "frase": "y entonces otra enzima lo convierte en un gas que flota hasta tus ojos,",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 6,
+    "inicio": 21.64,
+    "fin": 27.38,
+    "frase": "y allí los nervios dan la alarma: tu cerebro abre el grifo de las lágrimas.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 7,
+    "inicio": 27.38,
+    "fin": 34.84,
+    "frase": "Pero no es un accidente: se cree que es su escudo contra los animales que la muerden. Y el que la muerde… eres tú.",
+    "tipo": "dibujo"
+   },
+   {
+    "n": 8,
+    "inicio": 34.84,
+    "fin": 43.49,
+    "frase": "Así que pruébalo con un cuchillo bien afilado: rompe menos células. Mándaselo a quien llora con cada cebolla.",
+    "tipo": "dibujo"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "id": "2026-12-07-2030",
+  "texto": "¿Por qué la cebolla te hace llorar? Es un arma que fabrica al cortarla ¿Por qué? #1 · Lo que te hace llorar no está guardado dentro de la cebolla: lo fabrica en el instante en que rompes sus células. Dos enzimas convierten un compuesto con azufre en syn-propanotial-S-óxido, un gas que activa los nervios de tus ojos. En 2025, un equipo de Cornell grabó cómo el cuchillo lanza una nube de gotitas: con una hoja afilada y cortando despacio salen muchas menos. 🧅 ¿Conoces a alguien que llora con cada cebolla? Mándaselo. ¿La cebolla te hace llorar? ¿Por qué solo al cortarla? Y no, no es su olor: es un arma química que fabrica justo en ese instante, porque cada célula guarda dos ingredientes separados: una sustancia con azufre y una enzima. Pero al cortarla rompes miles de células, y los dos se mezclan, y entonces otra enzima lo convierte en un gas que flota hasta tus ojos, y allí los nervios dan la alarma: tu cerebro abre el grifo de las lágrimas. Pero no es un accidente: se cree que es su escudo contra los animales que la muerden. Y el que la muerde… eres tú. Así que pruébalo con un cuchillo bien afilado: rompe menos células. Mándaselo a quien llora con cada cebolla.",
+  "familia": "pop",
+  "voz": "t9LRTh3y1ioN00e9wsNh",
+  "experimento": {
+   "variable": "duracion",
+   "variante": "medio"
+  },
+  "huella": {
+   "version": 1,
+   "fecha": "2026-12-05",
+   "medido": {
+    "palabras_s": 2.83,
+    "escenas_min": 11,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 10,
+    "portada_texto": true,
+    "giro_en_guion": true
+   },
+   "visto": {
+    "tema": "ciencia",
+    "emocion": "intriga",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "no",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "no",
+    "por_que": "La duda cotidiana y el «arma química» enganchan pronto, pero la explicación de enzimas y gas en las frases 3-5 puede sentirse a clase y provocar abandono."
+   }
+  }
  }
 ]
