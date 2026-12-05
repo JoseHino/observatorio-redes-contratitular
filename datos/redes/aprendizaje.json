@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T19:20:37.245Z",
+ "actualizado": "2026-12-05T20:20:58.294Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -37,7 +37,7 @@
    "viernes": {
     "n": 32,
     "videos": 9,
-    "vistas": 1.06,
+    "vistas": 1.05,
     "interaccion": 1.07
    },
    "sábado": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 92,
     "videos": 25,
-    "vistas": 1.05,
+    "vistas": 1.04,
     "interaccion": 0.9
    },
    "mediodía": {
@@ -323,7 +323,7 @@
    "Mito #21": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.88,
+    "vistas": 0.84,
     "interaccion": 0.97
    }
   },
@@ -357,7 +357,7 @@
    "afirmación": {
     "n": 88,
     "videos": 22,
-    "vistas": 1.09,
+    "vistas": 1.08,
     "interaccion": 1.01
    },
    "pregunta": {
@@ -385,7 +385,7 @@
    "no": {
     "n": 172,
     "videos": 43,
-    "vistas": 1.2,
+    "vistas": 1.19,
     "interaccion": 1.01
    },
    "sí": {
@@ -425,7 +425,7 @@
    "medios": {
     "n": 84,
     "videos": 21,
-    "vistas": 1.4,
+    "vistas": 1.39,
     "interaccion": 1.03
    }
   },
@@ -465,7 +465,7 @@
    "naturaleza": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.86,
+    "vistas": 0.84,
     "interaccion": 1.16
    },
    "economía": {
@@ -535,7 +535,7 @@
    "segunda persona": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.16,
+    "vistas": 1.15,
     "interaccion": 1.17
    }
   },
@@ -575,7 +575,7 @@
    "sí": {
     "n": 96,
     "videos": 24,
-    "vistas": 1.3,
+    "vistas": 1.29,
     "interaccion": 1.02
    }
   },
@@ -629,7 +629,7 @@
    "sí": {
     "n": 180,
     "videos": 45,
-    "vistas": 1.13,
+    "vistas": 1.12,
     "interaccion": 0.97
    },
    "no": {
@@ -697,7 +697,7 @@
    "campanita": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.2,
+    "vistas": 1.19,
     "interaccion": 0.99
    },
    "pop": {
@@ -747,7 +747,7 @@
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.32,
+    "vistas": 1.3,
     "interaccion": 0.97
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -779,7 +779,7 @@
    "contradicción": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.24,
+    "vistas": 1.23,
     "interaccion": 1.07
    },
    "pregunta": {
@@ -811,12 +811,12 @@
      },
      {
       "v": "noche",
-      "vistas": 1.05,
+      "vistas": 1.04,
       "n": 92
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a mediodía 1.07× (28 vídeos), noche 1.05× (25 vídeos)."
+   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a mediodía 1.07× (28 vídeos), noche 1.04× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -914,7 +914,7 @@
     "resto": [
      {
       "v": "afirmación",
-      "vistas": 1.09,
+      "vistas": 1.08,
       "n": 88
      },
      {
@@ -924,7 +924,7 @@
      }
     ]
    },
-   "texto": "gancho: «pregunta» consigue 1.39× el alcance medio (16 vídeos) e interacción 0.98×; frente a afirmación 1.09× (22 vídeos), con cifra 0.86× (8 vídeos)."
+   "texto": "gancho: «pregunta» consigue 1.39× el alcance medio (16 vídeos) e interacción 0.98×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
   },
   {
    "tipo": "regla",
@@ -956,7 +956,7 @@
    "detalle": {
     "mejor": {
      "v": "no",
-     "vistas": 1.2,
+     "vistas": 1.19,
      "interaccion": 1.01,
      "n": 172
     },
@@ -968,7 +968,7 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.20× el alcance medio (43 vídeos) e interacción 1.01×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.19× el alcance medio (43 vídeos) e interacción 1.01×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -978,7 +978,7 @@
    "detalle": {
     "mejor": {
      "v": "medios",
-     "vistas": 1.4,
+     "vistas": 1.39,
      "interaccion": 1.03,
      "n": 84
     },
@@ -990,7 +990,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.40× el alcance medio (21 vídeos) e interacción 1.03×; frente a pocos (<12/min) 0.95× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.39× el alcance medio (21 vídeos) e interacción 1.03×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1022,7 +1022,7 @@
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.3,
+     "vistas": 1.29,
      "interaccion": 1.02,
      "n": 96
     },
@@ -1034,7 +1034,7 @@
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.30× el alcance medio (24 vídeos) e interacción 1.02×; frente a no 0.98× (22 vídeos)."
+   "texto": "promesa: «sí» consigue 1.29× el alcance medio (24 vídeos) e interacción 1.02×; frente a no 0.98× (22 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1105,12 +1105,12 @@
      },
      {
       "v": "Qvbf0AoA7UZSgJUp8Ba5",
-      "vistas": 1.32,
+      "vistas": 1.3,
       "n": 16
      }
     ]
    },
-   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.32× (4 vídeos)."
+   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.30× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1120,7 +1120,7 @@
    "madera": 0.107,
    "marimba": 0.116,
    "kalimba": 0.101,
-   "campanita": 0.115,
+   "campanita": 0.114,
    "cuerda": 0.102,
    "burbuja": 0.11,
    "tum": 0.13
@@ -1375,13 +1375,6 @@
    "indice": 0.88
   },
   {
-   "id": "2026-12-04-2130",
-   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
-   "indice": 0.83,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
-  },
-  {
    "id": "2026-11-25-1230",
    "titulo": "Te enseñaron que las zanahorias te hacen ver de noche. Es falso.",
    "indice": 0.81
@@ -1397,6 +1390,13 @@
    "id": "2026-11-28-1415",
    "titulo": "Te enseñaron que crujirte los nudillos da artrosis. Es falso.",
    "indice": 0.77
+  },
+  {
+   "id": "2026-12-04-2130",
+   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
+   "indice": 0.77,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
   },
   {
    "id": "2026-11-27-2145",
