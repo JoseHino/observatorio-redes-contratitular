@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T03:18:57.035Z",
+ "actualizado": "2026-12-05T04:19:31.022Z",
  "publicaciones": 204,
  "videos": 57,
  "factores": {
@@ -38,7 +38,7 @@
     "n": 28,
     "videos": 8,
     "vistas": 1.14,
-    "interaccion": 1.08
+    "interaccion": 1.09
    },
    "sábado": {
     "n": 24,
@@ -317,7 +317,7 @@
    "Mito #20": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.2,
+    "vistas": 1.19,
     "interaccion": 1.22
    }
   },
@@ -379,7 +379,7 @@
    "no": {
     "n": 168,
     "videos": 42,
-    "vistas": 1.22,
+    "vistas": 1.21,
     "interaccion": 1.02
    },
    "sí": {
@@ -703,7 +703,7 @@
    "marimba": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.17,
+    "vistas": 1.16,
     "interaccion": 1.13
    },
    "cuerda": {
@@ -950,7 +950,7 @@
    "detalle": {
     "mejor": {
      "v": "no",
-     "vistas": 1.22,
+     "vistas": 1.21,
      "interaccion": 1.02,
      "n": 168
     },
@@ -962,7 +962,7 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.22× el alcance medio (42 vídeos) e interacción 1.02×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.21× el alcance medio (42 vídeos) e interacción 1.02×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1209,16 +1209,16 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-12-04-1415",
-   "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
-   "indice": 1.32
-  },
-  {
    "id": "2026-11-22-1230",
    "titulo": "Naciste con casi 100 huesos más de los que tienes ahora",
    "indice": 1.3,
    "variable": "gancho_tipo",
    "variante": "pregunta"
+  },
+  {
+   "id": "2026-12-04-1415",
+   "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
+   "indice": 1.3
   },
   {
    "id": "2026-11-12-2200",
