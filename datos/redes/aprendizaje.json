@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T13:20:32.976Z",
+ "actualizado": "2026-12-05T14:20:28.934Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 92,
     "videos": 25,
-    "vistas": 1.06,
+    "vistas": 1.05,
     "interaccion": 0.9
    },
    "mediodía": {
@@ -174,7 +174,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.15,
-    "interaccion": 0.62
+    "interaccion": 0.63
    },
    "Animales": {
     "n": 12,
@@ -323,7 +323,7 @@
    "Mito #21": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.99,
+    "vistas": 0.98,
     "interaccion": 0.97
    }
   },
@@ -535,7 +535,7 @@
    "segunda persona": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.18,
+    "vistas": 1.17,
     "interaccion": 1.17
    }
   },
@@ -549,7 +549,7 @@
    "universal": {
     "n": 136,
     "videos": 34,
-    "vistas": 1.19,
+    "vistas": 1.18,
     "interaccion": 1
    },
    "Europa": {
@@ -697,7 +697,7 @@
    "campanita": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.23,
+    "vistas": 1.22,
     "interaccion": 0.99
    },
    "pop": {
@@ -742,12 +742,12 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.88,
-    "interaccion": 1.32
+    "interaccion": 1.31
    },
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.38,
+    "vistas": 1.37,
     "interaccion": 0.97
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -811,12 +811,12 @@
      },
      {
       "v": "noche",
-      "vistas": 1.06,
+      "vistas": 1.05,
       "n": 92
      }
     ]
    },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a mediodía 1.07× (28 vídeos), noche 1.06× (25 vídeos)."
+   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a mediodía 1.07× (28 vídeos), noche 1.05× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1105,12 +1105,12 @@
      },
      {
       "v": "Qvbf0AoA7UZSgJUp8Ba5",
-      "vistas": 1.38,
+      "vistas": 1.37,
       "n": 16
      }
     ]
    },
-   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.38× (4 vídeos)."
+   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.37× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1329,18 +1329,18 @@
    "indice": 1
   },
   {
-   "id": "2026-12-04-2130",
-   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
-   "indice": 0.99,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
-  },
-  {
    "id": "2026-11-21-1430",
    "titulo": "El primer pasajero de un globo no fue una persona",
    "indice": 0.98,
    "variable": "gancho_tipo",
    "variante": "pregunta"
+  },
+  {
+   "id": "2026-12-04-2130",
+   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
+   "indice": 0.97,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
   },
   {
    "id": "2026-11-30-1215",
