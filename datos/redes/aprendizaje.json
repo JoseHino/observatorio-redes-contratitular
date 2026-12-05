@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T22:19:24.528Z",
+ "actualizado": "2026-12-05T23:20:02.045Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -318,7 +318,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1,
-    "interaccion": 1.22
+    "interaccion": 1.21
    },
    "Mito #21": {
     "n": 4,
@@ -378,7 +378,7 @@
     "n": 144,
     "videos": 36,
     "vistas": 1.21,
-    "interaccion": 1.09
+    "interaccion": 1.08
    }
   },
   "escenas de datos": {
@@ -710,7 +710,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.08,
-    "interaccion": 1.13
+    "interaccion": 1.12
    },
    "cuerda": {
     "n": 16,
@@ -935,7 +935,7 @@
     "mejor": {
      "v": "corto (≤12)",
      "vistas": 1.21,
-     "interaccion": 1.09,
+     "interaccion": 1.08,
      "n": 144
     },
     "resto": [
@@ -946,7 +946,7 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.21× el alcance medio (36 vídeos) e interacción 1.09×; frente a largo (>12) 0.92× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.21× el alcance medio (36 vídeos) e interacción 1.08×; frente a largo (>12) 0.92× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1120,7 +1120,7 @@
    "madera": 0.107,
    "marimba": 0.116,
    "kalimba": 0.101,
-   "campanita": 0.114,
+   "campanita": 0.115,
    "cuerda": 0.102,
    "burbuja": 0.11,
    "tum": 0.13
