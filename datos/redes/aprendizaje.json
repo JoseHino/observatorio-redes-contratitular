@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:20:28.934Z",
+ "actualizado": "2026-12-05T15:19:12.562Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -103,7 +103,7 @@
    "instagram": {
     "n": 52,
     "videos": 52,
-    "vistas": 1.17,
+    "vistas": 1.16,
     "interaccion": 0.85
    },
    "tiktok": {
@@ -323,7 +323,7 @@
    "Mito #21": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.98,
+    "vistas": 0.97,
     "interaccion": 0.97
    }
   },
@@ -465,7 +465,7 @@
    "naturaleza": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.89,
+    "vistas": 0.88,
     "interaccion": 1.16
    },
    "economía": {
@@ -575,7 +575,7 @@
    "sí": {
     "n": 96,
     "videos": 24,
-    "vistas": 1.31,
+    "vistas": 1.3,
     "interaccion": 1.02
    }
   },
@@ -747,7 +747,7 @@
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.37,
+    "vistas": 1.36,
     "interaccion": 0.97
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -1022,7 +1022,7 @@
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.31,
+     "vistas": 1.3,
      "interaccion": 1.02,
      "n": 96
     },
@@ -1034,7 +1034,7 @@
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.31× el alcance medio (24 vídeos) e interacción 1.02×; frente a no 0.98× (22 vídeos)."
+   "texto": "promesa: «sí» consigue 1.30× el alcance medio (24 vídeos) e interacción 1.02×; frente a no 0.98× (22 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1105,12 +1105,12 @@
      },
      {
       "v": "Qvbf0AoA7UZSgJUp8Ba5",
-      "vistas": 1.37,
+      "vistas": 1.36,
       "n": 16
      }
     ]
    },
-   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.37× (4 vídeos)."
+   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.36× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1336,16 +1336,16 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-12-04-2130",
-   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
-   "indice": 0.97,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
-  },
-  {
    "id": "2026-11-30-1215",
    "titulo": "Te enseñaron que la Gran Muralla se ve desde el espacio. Es falso",
    "indice": 0.96
+  },
+  {
+   "id": "2026-12-04-2130",
+   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
+   "indice": 0.96,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
   },
   {
    "id": "2026-11-26-1430",
