@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T05:19:50.706Z",
+ "actualizado": "2026-12-05T06:21:00.440Z",
  "publicaciones": 204,
  "videos": 57,
  "factores": {
@@ -317,7 +317,7 @@
    "Mito #20": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.18,
+    "vistas": 1.17,
     "interaccion": 1.22
    }
   },
@@ -453,7 +453,7 @@
    "cuerpo humano": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.19,
+    "vistas": 1.18,
     "interaccion": 0.92
    },
    "naturaleza": {
@@ -544,7 +544,7 @@
     "n": 132,
     "videos": 33,
     "vistas": 1.2,
-    "interaccion": 1.01
+    "interaccion": 1
    },
    "Europa": {
     "n": 4,
@@ -577,7 +577,7 @@
    "sí": {
     "n": 176,
     "videos": 44,
-    "vistas": 1.17,
+    "vistas": 1.16,
     "interaccion": 1
    },
    "no": {
@@ -1216,16 +1216,16 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-12-04-1415",
-   "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
-   "indice": 1.29
-  },
-  {
    "id": "2026-11-12-2200",
    "titulo": "El plástico de burbujas nació como papel pintado y fracasó dos veces",
    "indice": 1.27,
    "variable": "gancho_tipo",
    "variante": "pregunta"
+  },
+  {
+   "id": "2026-12-04-1415",
+   "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
+   "indice": 1.27
   },
   {
    "id": "2026-11-26-2030",
