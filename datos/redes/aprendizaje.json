@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:20:13.505Z",
+ "actualizado": "2026-12-05T18:23:05.044Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -121,7 +121,7 @@
    "facebook": {
     "n": 52,
     "videos": 52,
-    "vistas": 1.35,
+    "vistas": 1.34,
     "interaccion": 0.93
    }
   },
@@ -323,7 +323,7 @@
    "Mito #21": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.95,
+    "vistas": 0.93,
     "interaccion": 0.97
    }
   },
@@ -399,7 +399,7 @@
    "medio": {
     "n": 100,
     "videos": 25,
-    "vistas": 1.21,
+    "vistas": 1.2,
     "interaccion": 1.02
    },
    "rápido (>2,9 pal/s)": {
@@ -465,7 +465,7 @@
    "naturaleza": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.88,
+    "vistas": 0.87,
     "interaccion": 1.16
    },
    "economía": {
@@ -535,7 +535,7 @@
    "segunda persona": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.17,
+    "vistas": 1.16,
     "interaccion": 1.17
    }
   },
@@ -665,7 +665,7 @@
    "sí": {
     "n": 128,
     "videos": 32,
-    "vistas": 1.28,
+    "vistas": 1.27,
     "interaccion": 1.05
    }
   },
@@ -697,7 +697,7 @@
    "campanita": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.22,
+    "vistas": 1.21,
     "interaccion": 0.99
    },
    "pop": {
@@ -747,7 +747,7 @@
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.36,
+    "vistas": 1.34,
     "interaccion": 0.97
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -779,7 +779,7 @@
    "contradicción": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.26,
+    "vistas": 1.25,
     "interaccion": 1.07
    },
    "pregunta": {
@@ -1044,7 +1044,7 @@
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.28,
+     "vistas": 1.27,
      "interaccion": 1.05,
      "n": 128
     },
@@ -1056,7 +1056,7 @@
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.28× el alcance medio (32 vídeos) e interacción 1.05×; frente a no 0.88× (14 vídeos)."
+   "texto": "personaje: «sí» consigue 1.27× el alcance medio (32 vídeos) e interacción 1.05×; frente a no 0.88× (14 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1105,12 +1105,12 @@
      },
      {
       "v": "Qvbf0AoA7UZSgJUp8Ba5",
-      "vistas": 1.36,
+      "vistas": 1.34,
       "n": 16
      }
     ]
    },
-   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.36× (4 vídeos)."
+   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.34× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1120,7 +1120,7 @@
    "madera": 0.107,
    "marimba": 0.116,
    "kalimba": 0.101,
-   "campanita": 0.116,
+   "campanita": 0.115,
    "cuerda": 0.101,
    "burbuja": 0.11,
    "tum": 0.13
@@ -1346,13 +1346,6 @@
    "indice": 0.95
   },
   {
-   "id": "2026-12-04-2130",
-   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
-   "indice": 0.93,
-   "variable": "gancho_tipo",
-   "variante": "contradicción"
-  },
-  {
    "id": "2026-11-18-2030",
    "titulo": "Más de 140 horas distintas en un país: los trenes inventaron la tuya",
    "indice": 0.91,
@@ -1375,6 +1368,13 @@
    "id": "2026-12-01-1415",
    "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
    "indice": 0.89
+  },
+  {
+   "id": "2026-12-04-2130",
+   "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
+   "indice": 0.89,
+   "variable": "gancho_tipo",
+   "variante": "contradicción"
   },
   {
    "id": "2026-11-09-1330",
