@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T02:20:01.201Z",
+ "actualizado": "2026-12-05T03:18:57.035Z",
  "publicaciones": 204,
  "videos": 57,
  "factores": {
@@ -32,13 +32,13 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.42,
-    "interaccion": 1.22
+    "interaccion": 1.23
    },
    "viernes": {
     "n": 28,
     "videos": 8,
     "vistas": 1.14,
-    "interaccion": 1.09
+    "interaccion": 1.08
    },
    "sábado": {
     "n": 24,
@@ -90,7 +90,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.05,
-    "interaccion": 1.16
+    "interaccion": 1.17
    },
    "18-20 h": {
     "n": 16,
@@ -116,12 +116,12 @@
     "n": 51,
     "videos": 51,
     "vistas": 0.85,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "facebook": {
     "n": 51,
     "videos": 51,
-    "vistas": 1.41,
+    "vistas": 1.4,
     "interaccion": 0.95
    }
   },
@@ -154,7 +154,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 0.99,
-    "interaccion": 0.83
+    "interaccion": 0.84
    }
   },
   "serie": {
@@ -312,12 +312,12 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.59,
-    "interaccion": 0.74
+    "interaccion": 0.77
    },
    "Mito #20": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.21,
+    "vistas": 1.2,
     "interaccion": 1.22
    }
   },
@@ -325,7 +325,7 @@
    "33-43 s": {
     "n": 156,
     "videos": 39,
-    "vistas": 1.23,
+    "vistas": 1.22,
     "interaccion": 0.99
    },
    ">43 s": {
@@ -380,7 +380,7 @@
     "n": 168,
     "videos": 42,
     "vistas": 1.22,
-    "interaccion": 1.01
+    "interaccion": 1.02
    },
    "sí": {
     "n": 12,
@@ -448,7 +448,7 @@
     "n": 44,
     "videos": 11,
     "vistas": 1.49,
-    "interaccion": 0.83
+    "interaccion": 0.84
    },
    "cuerpo humano": {
     "n": 40,
@@ -544,7 +544,7 @@
     "n": 132,
     "videos": 33,
     "vistas": 1.2,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "Europa": {
     "n": 4,
@@ -616,7 +616,7 @@
     "n": 76,
     "videos": 19,
     "vistas": 1.31,
-    "interaccion": 1.06
+    "interaccion": 1.07
    }
   },
   "primer fotograma claro": {
@@ -680,7 +680,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.65,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "madera": {
     "n": 20,
@@ -730,12 +730,12 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.02,
-    "interaccion": 0.85
+    "interaccion": 0.86
    },
    "W5JElH3dK1UYYAiHH7uh": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.94,
+    "vistas": 0.93,
     "interaccion": 1.32
    },
    "Qvbf0AoA7UZSgJUp8Ba5": {
@@ -874,7 +874,7 @@
    "detalle": {
     "mejor": {
      "v": "33-43 s",
-     "vistas": 1.23,
+     "vistas": 1.22,
      "interaccion": 0.99,
      "n": 156
     },
@@ -891,7 +891,7 @@
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.23× el alcance medio (39 vídeos) e interacción 0.99×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.22× el alcance medio (39 vídeos) e interacción 0.99×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -951,7 +951,7 @@
     "mejor": {
      "v": "no",
      "vistas": 1.22,
-     "interaccion": 1.01,
+     "interaccion": 1.02,
      "n": 168
     },
     "resto": [
@@ -962,7 +962,7 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.22× el alcance medio (42 vídeos) e interacción 1.01×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.22× el alcance medio (42 vídeos) e interacción 1.02×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1061,7 +1061,7 @@
     "mejor": {
      "v": "tum",
      "vistas": 1.65,
-     "interaccion": 0.98,
+     "interaccion": 0.99,
      "n": 20
     },
     "resto": [
@@ -1077,7 +1077,7 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.65× el alcance medio (5 vídeos) e interacción 0.98×; frente a pop 1.27× (6 vídeos), campanita 1.26× (8 vídeos)."
+   "texto": "sonido: «tum» consigue 1.65× el alcance medio (5 vídeos) e interacción 0.99×; frente a pop 1.27× (6 vídeos), campanita 1.26× (8 vídeos)."
   }
  ],
  "pesos": {
@@ -1090,7 +1090,7 @@
    "campanita": 0.117,
    "cuerda": 0.101,
    "burbuja": 0.109,
-   "tum": 0.129
+   "tum": 0.13
   },
   "estilo": {
    "papel": 0.238,
@@ -1211,7 +1211,7 @@
   {
    "id": "2026-12-04-1415",
    "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
-   "indice": 1.33
+   "indice": 1.32
   },
   {
    "id": "2026-11-22-1230",
