@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T16:19:36.141Z",
+ "actualizado": "2026-12-05T17:20:13.505Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -13,7 +13,7 @@
    "lunes": {
     "n": 28,
     "videos": 7,
-    "vistas": 0.9,
+    "vistas": 0.89,
     "interaccion": 0.9
    },
    "martes": {
@@ -37,7 +37,7 @@
    "viernes": {
     "n": 32,
     "videos": 9,
-    "vistas": 1.08,
+    "vistas": 1.07,
     "interaccion": 1.07
    },
    "sábado": {
@@ -103,7 +103,7 @@
    "instagram": {
     "n": 52,
     "videos": 52,
-    "vistas": 1.16,
+    "vistas": 1.17,
     "interaccion": 0.85
    },
    "tiktok": {
@@ -135,7 +135,7 @@
    "pizarra": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.01,
+    "vistas": 1,
     "interaccion": 0.96
    },
    "limpio": {
@@ -161,7 +161,7 @@
    "Tal día como hoy": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.93,
+    "vistas": 0.92,
     "interaccion": 0.87
    },
    "Ciencia": {
@@ -293,7 +293,7 @@
    "Mito #17": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.68,
+    "vistas": 1.69,
     "interaccion": 1
    },
    "Números": {
@@ -323,7 +323,7 @@
    "Mito #21": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.96,
+    "vistas": 0.95,
     "interaccion": 0.97
    }
   },
@@ -419,7 +419,7 @@
    "pocos (<12/min)": {
     "n": 100,
     "videos": 25,
-    "vistas": 0.96,
+    "vistas": 0.95,
     "interaccion": 0.93
    },
    "medios": {
@@ -453,7 +453,7 @@
    "ciencia": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.49,
+    "vistas": 1.48,
     "interaccion": 0.83
    },
    "cuerpo humano": {
@@ -529,7 +529,7 @@
    "pregunta": {
     "n": 60,
     "videos": 15,
-    "vistas": 1.31,
+    "vistas": 1.32,
     "interaccion": 0.96
    },
    "segunda persona": {
@@ -985,12 +985,12 @@
     "resto": [
      {
       "v": "pocos (<12/min)",
-      "vistas": 0.96,
+      "vistas": 0.95,
       "n": 100
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.40× el alcance medio (21 vídeos) e interacción 1.03×; frente a pocos (<12/min) 0.96× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.40× el alcance medio (21 vídeos) e interacción 1.03×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1127,10 +1127,10 @@
   },
   "estilo": {
    "papel": 0.238,
-   "neon": 0.175,
+   "neon": 0.176,
    "pop": 0.206,
-   "pizarra": 0.187,
-   "limpio": 0.193
+   "pizarra": 0.186,
+   "limpio": 0.194
   }
  },
  "horas_recomendadas": [
@@ -1199,7 +1199,7 @@
   {
    "id": "2026-12-02-1300",
    "titulo": "Te enseñaron que bostezamos por falta de oxígeno. Es falso",
-   "indice": 2.18
+   "indice": 2.2
   },
   {
    "id": "2026-12-03-2230",
@@ -1348,7 +1348,7 @@
   {
    "id": "2026-12-04-2130",
    "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
-   "indice": 0.94,
+   "indice": 0.93,
    "variable": "gancho_tipo",
    "variante": "contradicción"
   },
@@ -1358,11 +1358,6 @@
    "indice": 0.91,
    "variable": "gancho_tipo",
    "variante": "cifra chocante"
-  },
-  {
-   "id": "2026-11-09-1330",
-   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.89
   },
   {
    "id": "2026-11-29-1315",
@@ -1380,6 +1375,11 @@
    "id": "2026-12-01-1415",
    "titulo": "Te enseñaron que el chicle tragado se queda 7 años dentro. Es falso",
    "indice": 0.89
+  },
+  {
+   "id": "2026-11-09-1330",
+   "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
+   "indice": 0.88
   },
   {
    "id": "2026-11-25-1230",
