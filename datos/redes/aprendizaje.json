@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T10:19:55.430Z",
+ "actualizado": "2026-12-05T11:20:47.719Z",
  "publicaciones": 208,
  "videos": 58,
  "factores": {
@@ -37,7 +37,7 @@
    "viernes": {
     "n": 32,
     "videos": 9,
-    "vistas": 1.11,
+    "vistas": 1.1,
     "interaccion": 1.06
    },
    "sábado": {
@@ -72,7 +72,7 @@
     "n": 72,
     "videos": 20,
     "vistas": 1.06,
-    "interaccion": 0.83
+    "interaccion": 0.84
    },
    "12-14 h": {
     "n": 68,
@@ -83,8 +83,8 @@
    "14-16 h": {
     "n": 32,
     "videos": 8,
-    "vistas": 0.96,
-    "interaccion": 0.83
+    "vistas": 0.95,
+    "interaccion": 0.84
    },
    "22-24 h": {
     "n": 20,
@@ -121,7 +121,7 @@
    "facebook": {
     "n": 52,
     "videos": 52,
-    "vistas": 1.38,
+    "vistas": 1.37,
     "interaccion": 0.93
    }
   },
@@ -129,7 +129,7 @@
    "pop": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.21,
+    "vistas": 1.2,
     "interaccion": 1.05
    },
    "pizarra": {
@@ -142,7 +142,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.11,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "papel": {
     "n": 32,
@@ -270,7 +270,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.93,
-    "interaccion": 0.9
+    "interaccion": 0.91
    },
    "Mito #14": {
     "n": 4,
@@ -300,7 +300,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.99,
-    "interaccion": 0.76
+    "interaccion": 0.77
    },
    "Mito #18": {
     "n": 4,
@@ -317,21 +317,21 @@
    "Mito #20": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.13,
+    "vistas": 1.09,
     "interaccion": 1.21
    },
    "Mito #21": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.02,
-    "interaccion": 0.98
+    "vistas": 1.01,
+    "interaccion": 0.97
    }
   },
   "duración": {
    "33-43 s": {
     "n": 160,
     "videos": 40,
-    "vistas": 1.22,
+    "vistas": 1.21,
     "interaccion": 0.99
    },
    ">43 s": {
@@ -459,7 +459,7 @@
    "cuerpo humano": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.18,
+    "vistas": 1.17,
     "interaccion": 0.91
    },
    "naturaleza": {
@@ -621,7 +621,7 @@
    "llamada a la acción": {
     "n": 80,
     "videos": 20,
-    "vistas": 1.29,
+    "vistas": 1.28,
     "interaccion": 1.05
    }
   },
@@ -629,7 +629,7 @@
    "sí": {
     "n": 180,
     "videos": 45,
-    "vistas": 1.14,
+    "vistas": 1.13,
     "interaccion": 0.97
    },
    "no": {
@@ -709,7 +709,7 @@
    "marimba": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.14,
+    "vistas": 1.12,
     "interaccion": 1.12
    },
    "cuerda": {
@@ -741,13 +741,13 @@
    "W5JElH3dK1UYYAiHH7uh": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.92,
+    "vistas": 0.9,
     "interaccion": 1.31
    },
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.39,
+    "vistas": 1.38,
     "interaccion": 0.97
    },
    "5egO01tkUjEzu7xSSE8M": {
@@ -760,7 +760,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.39,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 12,
@@ -846,7 +846,7 @@
    "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.86×; frente a 12-14 h 1.14× (20 vídeos), 20-22 h 1.06× (20 vídeos)."
   },
   {
-   "tipo": "hipotesis",
+   "tipo": "regla",
    "factor": "estilo",
    "mejor": "papel",
    "n": 46,
@@ -860,7 +860,7 @@
     "resto": [
      {
       "v": "pop",
-      "vistas": 1.21,
+      "vistas": 1.2,
       "n": 40
      },
      {
@@ -870,7 +870,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.50× el alcance medio (8 vídeos) e interacción 1.17×; frente a pop 1.21× (10 vídeos), limpio 1.11× (8 vídeos)."
+   "texto": "estilo: «papel» consigue 1.50× el alcance medio (8 vídeos) e interacción 1.17×; frente a pop 1.20× (10 vídeos), limpio 1.11× (8 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -880,7 +880,7 @@
    "detalle": {
     "mejor": {
      "v": "33-43 s",
-     "vistas": 1.22,
+     "vistas": 1.21,
      "interaccion": 0.99,
      "n": 160
     },
@@ -897,7 +897,7 @@
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.22× el alcance medio (40 vídeos) e interacción 0.99×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.21× el alcance medio (40 vídeos) e interacción 0.99×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1099,18 +1099,18 @@
     },
     "resto": [
      {
-      "v": "Qvbf0AoA7UZSgJUp8Ba5",
-      "vistas": 1.39,
-      "n": 16
-     },
-     {
       "v": "43h7ymOnaaYdWr3dRbsS",
       "vistas": 1.39,
       "n": 12
+     },
+     {
+      "v": "Qvbf0AoA7UZSgJUp8Ba5",
+      "vistas": 1.38,
+      "n": 16
      }
     ]
    },
-   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a Qvbf0AoA7UZSgJUp8Ba5 1.39× (4 vídeos), 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos)."
+   "texto": "voz: «Nh2zY9kknu6z4pZy6FhD» consigue 1.67× el alcance medio (3 vídeos) e interacción 1.26×; frente a 43h7ymOnaaYdWr3dRbsS 1.39× (3 vídeos), Qvbf0AoA7UZSgJUp8Ba5 1.38× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1118,19 +1118,19 @@
    "pop": 0.131,
    "gota": 0.089,
    "madera": 0.107,
-   "marimba": 0.118,
-   "kalimba": 0.1,
+   "marimba": 0.117,
+   "kalimba": 0.101,
    "campanita": 0.116,
    "cuerda": 0.101,
-   "burbuja": 0.109,
+   "burbuja": 0.11,
    "tum": 0.129
   },
   "estilo": {
    "papel": 0.238,
    "neon": 0.175,
-   "pop": 0.208,
+   "pop": 0.207,
    "pizarra": 0.187,
-   "limpio": 0.192
+   "limpio": 0.193
   }
  },
  "horas_recomendadas": [
@@ -1277,11 +1277,6 @@
    "variante": "contradicción"
   },
   {
-   "id": "2026-12-04-1415",
-   "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
-   "indice": 1.2
-  },
-  {
    "id": "2026-11-21-2000",
    "titulo": "Tus dedos no se arrugan por hincharse: los arruga tu cerebro",
    "indice": 1.18,
@@ -1308,6 +1303,11 @@
    "variante": "pregunta"
   },
   {
+   "id": "2026-12-04-1415",
+   "titulo": "Te enseñaron que la sangre de tus venas es azul. Es falso",
+   "indice": 1.14
+  },
+  {
    "id": "2026-11-16-1345",
    "titulo": "Te enseñaron que tienes 10 veces más bacterias que células. Es falso",
    "indice": 1.11,
@@ -1331,7 +1331,7 @@
   {
    "id": "2026-12-04-2130",
    "titulo": "Te enseñaron que el avestruz esconde la cabeza bajo tierra. Es falso",
-   "indice": 1.03,
+   "indice": 1.02,
    "variable": "gancho_tipo",
    "variante": "contradicción"
   },
