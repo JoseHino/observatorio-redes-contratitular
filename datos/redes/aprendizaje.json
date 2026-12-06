@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:23:01.386Z",
+ "actualizado": "2026-12-06T13:20:35.987Z",
  "publicaciones": 216,
  "videos": 60,
  "factores": {
@@ -148,7 +148,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.56,
-    "interaccion": 1.18
+    "interaccion": 1.17
    },
    "neon": {
     "n": 40,
@@ -192,7 +192,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1,
-    "interaccion": 1.01
+    "interaccion": 1
    },
    "Geografía": {
     "n": 8,
@@ -370,7 +370,7 @@
     "n": 72,
     "videos": 18,
     "vistas": 1.41,
-    "interaccion": 0.98
+    "interaccion": 0.97
    }
   },
   "gancho largo": {
@@ -483,8 +483,8 @@
    "cultura": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.03,
-    "interaccion": 0.95
+    "vistas": 1.04,
+    "interaccion": 0.94
    },
    "geografía": {
     "n": 8,
@@ -710,7 +710,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 1.37,
-    "interaccion": 1.29
+    "interaccion": 1.28
    },
    "marimba": {
     "n": 12,
@@ -766,7 +766,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.54,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 12,
@@ -860,7 +860,7 @@
     "mejor": {
      "v": "papel",
      "vistas": 1.56,
-     "interaccion": 1.18,
+     "interaccion": 1.17,
      "n": 36
     },
     "resto": [
@@ -876,7 +876,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.56× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.18× (10 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.56× el alcance medio (9 vídeos) e interacción 1.17×; frente a pop 1.18× (10 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -914,7 +914,7 @@
     "mejor": {
      "v": "pregunta",
      "vistas": 1.41,
-     "interaccion": 0.98,
+     "interaccion": 0.97,
      "n": 72
     },
     "resto": [
@@ -930,7 +930,7 @@
      }
     ]
    },
-   "texto": "gancho: «pregunta» consigue 1.41× el alcance medio (18 vídeos) e interacción 0.98×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
+   "texto": "gancho: «pregunta» consigue 1.41× el alcance medio (18 vídeos) e interacción 0.97×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1094,7 +1094,7 @@
  ],
  "pesos": {
   "familia": {
-   "pop": 0.136,
+   "pop": 0.135,
    "gota": 0.089,
    "madera": 0.107,
    "marimba": 0.115,
@@ -1169,6 +1169,13 @@
    "variante": "contradicción"
   },
   {
+   "id": "2026-12-05-2215",
+   "titulo": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida",
+   "indice": 2.21,
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
+  },
+  {
    "id": "2026-11-15-1230",
    "titulo": "Te enseñaron que los vikingos llevaban cuernos. Es falso",
    "indice": 2.2,
@@ -1179,13 +1186,6 @@
    "id": "2026-12-02-1300",
    "titulo": "Te enseñaron que bostezamos por falta de oxígeno. Es falso",
    "indice": 2.2
-  },
-  {
-   "id": "2026-12-05-2215",
-   "titulo": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida",
-   "indice": 2.2,
-   "variable": "gancho_tipo",
-   "variante": "pregunta"
   },
   {
    "id": "2026-12-03-2230",
