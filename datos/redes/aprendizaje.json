@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:19:10.168Z",
+ "actualizado": "2026-12-06T16:19:53.099Z",
  "publicaciones": 216,
  "videos": 60,
  "factores": {
@@ -135,7 +135,7 @@
    "pizarra": {
     "n": 40,
     "videos": 10,
-    "vistas": 0.99,
+    "vistas": 0.98,
     "interaccion": 0.94
    },
    "limpio": {
@@ -161,7 +161,7 @@
    "Tal día como hoy": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.92,
+    "vistas": 0.91,
     "interaccion": 0.86
    },
    "Ciencia": {
@@ -305,7 +305,7 @@
    "Mito #18": {
     "n": 4,
     "videos": 1,
-    "vistas": 2.17,
+    "vistas": 2.15,
     "interaccion": 1.24
    },
    "Mito #19": {
@@ -791,7 +791,7 @@
    "pregunta": {
     "n": 48,
     "videos": 12,
-    "vistas": 1.43,
+    "vistas": 1.44,
     "interaccion": 0.95
    }
   }
@@ -1118,7 +1118,7 @@
   {
    "id": "2026-12-03-1200",
    "titulo": "Te enseñaron que Colón demostró que la Tierra era redonda. Es falso",
-   "indice": 3.19
+   "indice": 3.16
   },
   {
    "id": "2026-12-02-2000",
@@ -1130,7 +1130,7 @@
   {
    "id": "2026-12-05-2215",
    "titulo": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida",
-   "indice": 2.42,
+   "indice": 2.44,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
@@ -1336,7 +1336,7 @@
   {
    "id": "2026-11-09-1330",
    "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.88
+   "indice": 0.87
   },
   {
    "id": "2026-11-25-1230",
