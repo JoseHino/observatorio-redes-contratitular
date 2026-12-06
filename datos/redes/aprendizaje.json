@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:23:30.542Z",
+ "actualizado": "2026-12-06T19:20:48.891Z",
  "publicaciones": 216,
  "videos": 60,
  "factores": {
@@ -90,7 +90,7 @@
     "n": 24,
     "videos": 6,
     "vistas": 1.2,
-    "interaccion": 1.18
+    "interaccion": 1.17
    },
    "18-20 h": {
     "n": 16,
@@ -147,7 +147,7 @@
    "papel": {
     "n": 36,
     "videos": 9,
-    "vistas": 1.57,
+    "vistas": 1.58,
     "interaccion": 1.18
    },
    "neon": {
@@ -483,7 +483,7 @@
    "cultura": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.06,
+    "vistas": 1.07,
     "interaccion": 0.95
    },
    "geografía": {
@@ -498,7 +498,7 @@
     "n": 176,
     "videos": 44,
     "vistas": 1.2,
-    "interaccion": 0.98
+    "interaccion": 0.97
    },
    "intriga": {
     "n": 16,
@@ -650,7 +650,7 @@
     "n": 192,
     "videos": 48,
     "vistas": 1.15,
-    "interaccion": 0.97
+    "interaccion": 0.96
    }
   },
   "texto 0s": {
@@ -658,7 +658,7 @@
     "n": 192,
     "videos": 48,
     "vistas": 1.15,
-    "interaccion": 0.97
+    "interaccion": 0.96
    }
   },
   "personaje": {
@@ -859,7 +859,7 @@
    "detalle": {
     "mejor": {
      "v": "papel",
-     "vistas": 1.57,
+     "vistas": 1.58,
      "interaccion": 1.18,
      "n": 36
     },
@@ -876,7 +876,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.57× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.18× (10 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.58× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.18× (10 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1007,7 +1007,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.2,
-     "interaccion": 0.98,
+     "interaccion": 0.97,
      "n": 176
     },
     "resto": [
@@ -1018,7 +1018,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.20× el alcance medio (44 vídeos) e interacción 0.98×; frente a intriga 0.80× (4 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.20× el alcance medio (44 vídeos) e interacción 0.97×; frente a intriga 0.80× (4 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1130,7 +1130,7 @@
   {
    "id": "2026-12-05-2215",
    "titulo": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida",
-   "indice": 2.47,
+   "indice": 2.52,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
