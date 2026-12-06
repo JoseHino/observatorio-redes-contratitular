@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T09:18:55.169Z",
+ "actualizado": "2026-12-06T10:19:57.879Z",
  "publicaciones": 216,
  "videos": 60,
  "factores": {
@@ -43,8 +43,8 @@
    "sábado": {
     "n": 32,
     "videos": 10,
-    "vistas": 1.29,
-    "interaccion": 1
+    "vistas": 1.28,
+    "interaccion": 0.99
    }
   },
   "franja": {
@@ -329,8 +329,8 @@
    "Mito #22": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.26,
-    "interaccion": 0.9
+    "vistas": 1.22,
+    "interaccion": 0.88
    }
   },
   "duración": {
@@ -431,7 +431,7 @@
    "medios": {
     "n": 92,
     "videos": 23,
-    "vistas": 1.42,
+    "vistas": 1.41,
     "interaccion": 1.02
    }
   },
@@ -445,7 +445,7 @@
    "no": {
     "n": 140,
     "videos": 35,
-    "vistas": 1.18,
+    "vistas": 1.19,
     "interaccion": 0.94
    }
   },
@@ -477,13 +477,13 @@
    "economía": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.69,
+    "vistas": 0.68,
     "interaccion": 0.63
    },
    "cultura": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.02,
+    "vistas": 1.03,
     "interaccion": 0.94
    },
    "geografía": {
@@ -498,7 +498,7 @@
     "n": 176,
     "videos": 44,
     "vistas": 1.2,
-    "interaccion": 0.98
+    "interaccion": 0.97
    },
    "intriga": {
     "n": 16,
@@ -535,7 +535,7 @@
    "pregunta": {
     "n": 68,
     "videos": 17,
-    "vistas": 1.36,
+    "vistas": 1.35,
     "interaccion": 0.96
    },
    "segunda persona": {
@@ -555,7 +555,7 @@
    "universal": {
     "n": 140,
     "videos": 35,
-    "vistas": 1.19,
+    "vistas": 1.2,
     "interaccion": 0.99
    },
    "Europa": {
@@ -567,8 +567,8 @@
    "España": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.49,
-    "interaccion": 1
+    "vistas": 1.47,
+    "interaccion": 0.99
    }
   },
   "promesa": {
@@ -650,7 +650,7 @@
     "n": 192,
     "videos": 48,
     "vistas": 1.15,
-    "interaccion": 0.97
+    "interaccion": 0.96
    }
   },
   "texto 0s": {
@@ -658,7 +658,7 @@
     "n": 192,
     "videos": 48,
     "vistas": 1.15,
-    "interaccion": 0.97
+    "interaccion": 0.96
    }
   },
   "personaje": {
@@ -686,7 +686,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 0.99,
-    "interaccion": 1.08
+    "interaccion": 1.07
    },
    "tum": {
     "n": 20,
@@ -759,7 +759,7 @@
    "5egO01tkUjEzu7xSSE8M": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.24,
+    "vistas": 1.23,
     "interaccion": 0.95
    },
    "43h7ymOnaaYdWr3dRbsS": {
@@ -984,7 +984,7 @@
    "detalle": {
     "mejor": {
      "v": "medios",
-     "vistas": 1.42,
+     "vistas": 1.41,
      "interaccion": 1.02,
      "n": 92
     },
@@ -996,7 +996,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.42× el alcance medio (23 vídeos) e interacción 1.02×; frente a pocos (<12/min) 0.95× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.41× el alcance medio (23 vídeos) e interacción 1.02×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1007,7 +1007,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.2,
-     "interaccion": 0.98,
+     "interaccion": 0.97,
      "n": 176
     },
     "resto": [
@@ -1018,7 +1018,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.20× el alcance medio (44 vídeos) e interacción 0.98×; frente a intriga 0.80× (4 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.20× el alcance medio (44 vídeos) e interacción 0.97×; frente a intriga 0.80× (4 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1102,7 +1102,7 @@
    "campanita": 0.114,
    "cuerda": 0.101,
    "burbuja": 0.11,
-   "tum": 0.129
+   "tum": 0.13
   },
   "estilo": {
    "papel": 0.242,
@@ -1183,7 +1183,7 @@
   {
    "id": "2026-12-05-2215",
    "titulo": "¿Por qué la ñ lleva esa rayita encima? Es otra letra escondida",
-   "indice": 2.06,
+   "indice": 2.11,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
@@ -1230,7 +1230,7 @@
   {
    "id": "2026-12-05-1300",
    "titulo": "Te enseñaron que un billete roto ya no vale. Es falso",
-   "indice": 1.42
+   "indice": 1.35
   },
   {
    "id": "2026-11-22-1230",
