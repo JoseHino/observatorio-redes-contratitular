@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T03:19:01.539Z",
+ "actualizado": "2026-12-06T04:19:22.650Z",
  "publicaciones": 212,
  "videos": 59,
  "factores": {
@@ -44,7 +44,7 @@
     "n": 28,
     "videos": 9,
     "vistas": 1.21,
-    "interaccion": 0.96
+    "interaccion": 0.98
    }
   },
   "franja": {
@@ -58,7 +58,7 @@
     "n": 104,
     "videos": 29,
     "vistas": 1.08,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "tarde": {
     "n": 16,
@@ -78,7 +78,7 @@
     "n": 72,
     "videos": 21,
     "vistas": 1.15,
-    "interaccion": 1.09
+    "interaccion": 1.1
    },
    "14-16 h": {
     "n": 32,
@@ -104,7 +104,7 @@
     "n": 53,
     "videos": 53,
     "vistas": 1.2,
-    "interaccion": 0.83
+    "interaccion": 0.84
    },
    "tiktok": {
     "n": 53,
@@ -142,7 +142,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.14,
-    "interaccion": 0.93
+    "interaccion": 0.94
    },
    "papel": {
     "n": 32,
@@ -329,8 +329,8 @@
    "Mito #22": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.26,
-    "interaccion": 0.86
+    "vistas": 1.27,
+    "interaccion": 0.95
    }
   },
   "duración": {
@@ -370,7 +370,7 @@
     "n": 68,
     "videos": 17,
     "vistas": 1.39,
-    "interaccion": 0.97
+    "interaccion": 0.98
    }
   },
   "gancho largo": {
@@ -384,7 +384,7 @@
     "n": 148,
     "videos": 37,
     "vistas": 1.21,
-    "interaccion": 1.07
+    "interaccion": 1.08
    }
   },
   "escenas de datos": {
@@ -440,7 +440,7 @@
     "n": 52,
     "videos": 13,
     "vistas": 1.07,
-    "interaccion": 1.04
+    "interaccion": 1.06
    },
    "no": {
     "n": 136,
@@ -478,7 +478,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.69,
-    "interaccion": 0.63
+    "interaccion": 0.65
    },
    "cultura": {
     "n": 12,
@@ -568,7 +568,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.49,
-    "interaccion": 0.99
+    "interaccion": 1.03
    }
   },
   "promesa": {
@@ -627,7 +627,7 @@
    "llamada a la acción": {
     "n": 84,
     "videos": 21,
-    "vistas": 1.26,
+    "vistas": 1.27,
     "interaccion": 1.04
    }
   },
@@ -636,7 +636,7 @@
     "n": 184,
     "videos": 46,
     "vistas": 1.13,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "no": {
     "n": 4,
@@ -686,7 +686,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 0.99,
-    "interaccion": 1.08
+    "interaccion": 1.1
    },
    "tum": {
     "n": 20,
@@ -760,7 +760,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.24,
-    "interaccion": 0.95
+    "interaccion": 0.98
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 12,
@@ -914,7 +914,7 @@
     "mejor": {
      "v": "pregunta",
      "vistas": 1.39,
-     "interaccion": 0.97,
+     "interaccion": 0.98,
      "n": 68
     },
     "resto": [
@@ -930,7 +930,7 @@
      }
     ]
    },
-   "texto": "gancho: «pregunta» consigue 1.39× el alcance medio (17 vídeos) e interacción 0.97×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
+   "texto": "gancho: «pregunta» consigue 1.39× el alcance medio (17 vídeos) e interacción 0.98×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
   },
   {
    "tipo": "regla",
@@ -941,7 +941,7 @@
     "mejor": {
      "v": "corto (≤12)",
      "vistas": 1.21,
-     "interaccion": 1.07,
+     "interaccion": 1.08,
      "n": 148
     },
     "resto": [
@@ -952,7 +952,7 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.21× el alcance medio (37 vídeos) e interacción 1.07×; frente a largo (>12) 0.92× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.21× el alcance medio (37 vídeos) e interacción 1.08×; frente a largo (>12) 0.92× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1128,15 +1128,15 @@
    "kalimba": 0.101,
    "campanita": 0.115,
    "cuerda": 0.101,
-   "burbuja": 0.11,
+   "burbuja": 0.111,
    "tum": 0.13
   },
   "estilo": {
-   "papel": 0.239,
+   "papel": 0.238,
    "neon": 0.176,
    "pop": 0.206,
    "pizarra": 0.185,
-   "limpio": 0.194
+   "limpio": 0.195
   }
  },
  "horas_recomendadas": [
@@ -1250,7 +1250,7 @@
   {
    "id": "2026-12-05-1300",
    "titulo": "Te enseñaron que un billete roto ya no vale. Es falso",
-   "indice": 1.41
+   "indice": 1.43
   },
   {
    "id": "2026-11-22-1230",
