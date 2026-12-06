@@ -116,6 +116,36 @@
     }
    ],
    "origen": "revisión 2026-11-29"
+  },
+  {
+   "variable": "prueba_en_casa",
+   "pregunta": "¿Llega a más gente el vídeo que invita a comprobar el dato con algo que el espectador tiene a mano que el que solo lo cuenta?",
+   "variantes": [
+    {
+     "id": "con_prueba",
+     "instruccion": "Incluye en la penúltima escena una prueba que el espectador pueda hacer ahora con un objeto cotidiano (taza, mano, móvil, vaso de agua), con el objeto dibujado en pantalla."
+    },
+    {
+     "id": "sin_prueba",
+     "instruccion": "No propongas ninguna prueba ni acción física: la penúltima escena da el último dato o consecuencia del fenómeno."
+    }
+   ],
+   "origen": "revisión 2026-12-06"
+  },
+  {
+   "variable": "texto_portada",
+   "pregunta": "¿Qué texto de portada y de primer fotograma retiene más en el gancho: la pregunta o el mito tachado con «FALSO»?",
+   "variantes": [
+    {
+     "id": "pregunta",
+     "instruccion": "La portada y el texto en pantalla del segundo 0 muestran la pregunta del tema en 6 palabras como mucho, con signos de interrogación (p. ej. «¿Por qué suena el mar?»)."
+    },
+    {
+     "id": "mito_tachado",
+     "instruccion": "La portada y el texto en pantalla del segundo 0 muestran la creencia popular en 6 palabras como mucho, tachada y con un sello grande de «FALSO»."
+    }
+   ],
+   "origen": "revisión 2026-12-06"
   }
  ],
  "cerrados": [
