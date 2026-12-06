@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T01:19:50.674Z",
+ "actualizado": "2026-12-06T02:20:17.396Z",
  "publicaciones": 212,
  "videos": 59,
  "factores": {
@@ -43,8 +43,8 @@
    "sábado": {
     "n": 28,
     "videos": 9,
-    "vistas": 1.2,
-    "interaccion": 0.97
+    "vistas": 1.21,
+    "interaccion": 0.96
    }
   },
   "franja": {
@@ -58,7 +58,7 @@
     "n": 104,
     "videos": 29,
     "vistas": 1.08,
-    "interaccion": 1.01
+    "interaccion": 1
    },
    "tarde": {
     "n": 16,
@@ -103,7 +103,7 @@
    "instagram": {
     "n": 53,
     "videos": 53,
-    "vistas": 1.19,
+    "vistas": 1.2,
     "interaccion": 0.83
    },
    "tiktok": {
@@ -142,7 +142,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.14,
-    "interaccion": 0.94
+    "interaccion": 0.93
    },
    "papel": {
     "n": 32,
@@ -329,15 +329,15 @@
    "Mito #22": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.22,
-    "interaccion": 0.9
+    "vistas": 1.24,
+    "interaccion": 0.88
    }
   },
   "duración": {
    "33-43 s": {
     "n": 164,
     "videos": 41,
-    "vistas": 1.2,
+    "vistas": 1.21,
     "interaccion": 0.98
    },
    ">43 s": {
@@ -478,7 +478,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.68,
-    "interaccion": 0.64
+    "interaccion": 0.63
    },
    "cultura": {
     "n": 12,
@@ -567,8 +567,8 @@
    "España": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.47,
-    "interaccion": 1.01
+    "vistas": 1.48,
+    "interaccion": 1
    }
   },
   "promesa": {
@@ -636,7 +636,7 @@
     "n": 184,
     "videos": 46,
     "vistas": 1.13,
-    "interaccion": 0.97
+    "interaccion": 0.96
    },
    "no": {
     "n": 4,
@@ -686,7 +686,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 0.99,
-    "interaccion": 1.09
+    "interaccion": 1.08
    },
    "tum": {
     "n": 20,
@@ -759,8 +759,8 @@
    "5egO01tkUjEzu7xSSE8M": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.22,
-    "interaccion": 0.96
+    "vistas": 1.23,
+    "interaccion": 0.95
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 12,
@@ -886,7 +886,7 @@
    "detalle": {
     "mejor": {
      "v": "33-43 s",
-     "vistas": 1.2,
+     "vistas": 1.21,
      "interaccion": 0.98,
      "n": 164
     },
@@ -903,7 +903,7 @@
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.20× el alcance medio (41 vídeos) e interacción 0.98×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.21× el alcance medio (41 vídeos) e interacción 0.98×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1128,15 +1128,15 @@
    "kalimba": 0.101,
    "campanita": 0.115,
    "cuerda": 0.101,
-   "burbuja": 0.111,
+   "burbuja": 0.11,
    "tum": 0.13
   },
   "estilo": {
-   "papel": 0.238,
+   "papel": 0.239,
    "neon": 0.176,
    "pop": 0.206,
    "pizarra": 0.185,
-   "limpio": 0.195
+   "limpio": 0.194
   }
  },
  "horas_recomendadas": [
@@ -1250,7 +1250,7 @@
   {
    "id": "2026-12-05-1300",
    "titulo": "Te enseñaron que un billete roto ya no vale. Es falso",
-   "indice": 1.34
+   "indice": 1.38
   },
   {
    "id": "2026-11-22-1230",
