@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T13:20:20.082Z",
+ "actualizado": "2026-12-07T14:20:09.039Z",
  "publicaciones": 224,
  "videos": 62,
  "factores": {
@@ -1354,18 +1354,18 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-12-06-1930",
-   "titulo": "¿Quién grabó la primera voz de la historia? No fue Edison",
-   "indice": 0.74,
-   "variable": "gancho_tipo",
-   "variante": "pregunta"
-  },
-  {
    "id": "2026-11-16-2000",
    "titulo": "Te enseñaron que los murciélagos son ciegos. Es falso",
    "indice": 0.73,
    "variable": "gancho_tipo",
    "variante": "contradicción"
+  },
+  {
+   "id": "2026-12-06-1930",
+   "titulo": "¿Quién grabó la primera voz de la historia? No fue Edison",
+   "indice": 0.73,
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
   },
   {
    "id": "2026-11-09-2100-v2",
