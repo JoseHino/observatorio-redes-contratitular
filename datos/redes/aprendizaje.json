@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T00:21:03.424Z",
+ "actualizado": "2026-12-07T01:19:47.569Z",
  "publicaciones": 220,
  "videos": 61,
  "factores": {
@@ -38,7 +38,7 @@
     "n": 32,
     "videos": 9,
     "vistas": 1.05,
-    "interaccion": 1.06
+    "interaccion": 1.05
    },
    "sábado": {
     "n": 32,
@@ -318,7 +318,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1,
-    "interaccion": 1.2
+    "interaccion": 1.19
    },
    "Mito #21": {
     "n": 4,
@@ -344,7 +344,7 @@
     "n": 172,
     "videos": 43,
     "vistas": 1.23,
-    "interaccion": 0.99
+    "interaccion": 0.98
    },
    ">43 s": {
     "n": 12,
@@ -438,7 +438,7 @@
     "n": 96,
     "videos": 24,
     "vistas": 1.42,
-    "interaccion": 1.03
+    "interaccion": 1.02
    }
   },
   "cifra en 5 primeras palabras": {
@@ -460,7 +460,7 @@
     "n": 52,
     "videos": 13,
     "vistas": 1.19,
-    "interaccion": 1.2
+    "interaccion": 1.21
    },
    "ciencia": {
     "n": 44,
@@ -496,7 +496,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.49,
-    "interaccion": 1.4
+    "interaccion": 1.39
    }
   },
   "emocion": {
@@ -510,7 +510,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.8,
-    "interaccion": 0.88
+    "interaccion": 0.89
    }
   },
   "tipo de gancho": {
@@ -716,7 +716,7 @@
     "n": 28,
     "videos": 7,
     "vistas": 1.36,
-    "interaccion": 1.29
+    "interaccion": 1.28
    },
    "marimba": {
     "n": 12,
@@ -893,7 +893,7 @@
     "mejor": {
      "v": "33-43 s",
      "vistas": 1.23,
-     "interaccion": 0.99,
+     "interaccion": 0.98,
      "n": 172
     },
     "resto": [
@@ -909,7 +909,7 @@
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.23× el alcance medio (43 vídeos) e interacción 0.99×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.23× el alcance medio (43 vídeos) e interacción 0.98×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
   },
   {
    "tipo": "regla",
@@ -991,7 +991,7 @@
     "mejor": {
      "v": "medios",
      "vistas": 1.42,
-     "interaccion": 1.03,
+     "interaccion": 1.02,
      "n": 96
     },
     "resto": [
@@ -1002,7 +1002,7 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.42× el alcance medio (24 vídeos) e interacción 1.03×; frente a pocos (<12/min) 0.95× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.42× el alcance medio (24 vídeos) e interacción 1.02×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1102,7 +1102,7 @@
   "familia": {
    "pop": 0.134,
    "gota": 0.089,
-   "madera": 0.106,
+   "madera": 0.107,
    "marimba": 0.115,
    "kalimba": 0.1,
    "campanita": 0.114,
