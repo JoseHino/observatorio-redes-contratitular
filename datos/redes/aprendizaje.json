@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T01:19:47.569Z",
+ "actualizado": "2026-12-07T02:19:59.024Z",
  "publicaciones": 220,
  "videos": 61,
  "factores": {
@@ -335,7 +335,7 @@
    "Mito #23": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.42,
+    "vistas": 1.41,
     "interaccion": 1.02
    }
   },
@@ -677,7 +677,7 @@
    "sí": {
     "n": 140,
     "videos": 35,
-    "vistas": 1.3,
+    "vistas": 1.29,
     "interaccion": 1.04
    }
   },
@@ -1056,7 +1056,7 @@
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.3,
+     "vistas": 1.29,
      "interaccion": 1.04,
      "n": 140
     },
@@ -1068,7 +1068,7 @@
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.30× el alcance medio (35 vídeos) e interacción 1.04×; frente a no 0.88× (14 vídeos)."
+   "texto": "personaje: «sí» consigue 1.29× el alcance medio (35 vídeos) e interacción 1.04×; frente a no 0.88× (14 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1220,16 +1220,16 @@
    "variante": "pregunta"
   },
   {
-   "id": "2026-12-06-1200",
-   "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
-   "indice": 1.7
-  },
-  {
    "id": "2026-11-19-1215",
    "titulo": "Te enseñaron que la lengua tiene zonas de sabores. Es falso",
    "indice": 1.69,
    "variable": "gancho_tipo",
    "variante": "contradicción"
+  },
+  {
+   "id": "2026-12-06-1200",
+   "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
+   "indice": 1.68
   },
   {
    "id": "2026-12-01-2145",
