@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T02:19:59.024Z",
+ "actualizado": "2026-12-07T03:19:11.683Z",
  "publicaciones": 220,
  "videos": 61,
  "factores": {
@@ -31,7 +31,7 @@
    "jueves": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.42,
+    "vistas": 1.43,
     "interaccion": 1.21
    },
    "viernes": {
@@ -77,7 +77,7 @@
    "12-14 h": {
     "n": 76,
     "videos": 22,
-    "vistas": 1.17,
+    "vistas": 1.16,
     "interaccion": 1.09
    },
    "14-16 h": {
@@ -89,7 +89,7 @@
    "22-24 h": {
     "n": 24,
     "videos": 6,
-    "vistas": 1.17,
+    "vistas": 1.18,
     "interaccion": 1.17
    },
    "18-20 h": {
@@ -121,7 +121,7 @@
    "facebook": {
     "n": 55,
     "videos": 55,
-    "vistas": 1.26,
+    "vistas": 1.25,
     "interaccion": 0.94
    }
   },
@@ -153,7 +153,7 @@
    "neon": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.04,
+    "vistas": 1.05,
     "interaccion": 0.84
    }
   },
@@ -311,7 +311,7 @@
    "Mito #19": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.59,
+    "vistas": 1.66,
     "interaccion": 0.74
    },
    "Mito #20": {
@@ -335,8 +335,8 @@
    "Mito #23": {
     "n": 4,
     "videos": 1,
-    "vistas": 1.41,
-    "interaccion": 1.02
+    "vistas": 1.4,
+    "interaccion": 1
    }
   },
   "duración": {
@@ -383,7 +383,7 @@
    "largo (>12)": {
     "n": 40,
     "videos": 10,
-    "vistas": 0.92,
+    "vistas": 0.91,
     "interaccion": 0.68
    },
    "corto (≤12)": {
@@ -465,7 +465,7 @@
    "ciencia": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.48,
+    "vistas": 1.49,
     "interaccion": 0.82
    },
    "cuerpo humano": {
@@ -495,7 +495,7 @@
    "geografía": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.49,
+    "vistas": 1.48,
     "interaccion": 1.39
    }
   },
@@ -517,7 +517,7 @@
    "cifra chocante": {
     "n": 24,
     "videos": 6,
-    "vistas": 0.98,
+    "vistas": 0.97,
     "interaccion": 1.01
    },
    "otro": {
@@ -587,7 +587,7 @@
    "sí": {
     "n": 104,
     "videos": 26,
-    "vistas": 1.31,
+    "vistas": 1.32,
     "interaccion": 1.01
    }
   },
@@ -677,7 +677,7 @@
    "sí": {
     "n": 140,
     "videos": 35,
-    "vistas": 1.29,
+    "vistas": 1.3,
     "interaccion": 1.04
    }
   },
@@ -697,7 +697,7 @@
    "tum": {
     "n": 20,
     "videos": 5,
-    "vistas": 1.65,
+    "vistas": 1.67,
     "interaccion": 0.97
    },
    "madera": {
@@ -741,13 +741,13 @@
    "Tristan HD": {
     "n": 96,
     "videos": 24,
-    "vistas": 1.08,
+    "vistas": 1.07,
     "interaccion": 0.92
    },
    "RgXx32WYOGrd7gFNifSf": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.02,
+    "vistas": 1.04,
     "interaccion": 0.84
    },
    "W5JElH3dK1UYYAiHH7uh": {
@@ -791,7 +791,7 @@
    "contradicción": {
     "n": 40,
     "videos": 10,
-    "vistas": 1.23,
+    "vistas": 1.24,
     "interaccion": 1.06
    },
    "pregunta": {
@@ -844,18 +844,18 @@
     },
     "resto": [
      {
-      "v": "12-14 h",
-      "vistas": 1.17,
-      "n": 76
+      "v": "22-24 h",
+      "vistas": 1.18,
+      "n": 24
      },
      {
-      "v": "22-24 h",
-      "vistas": 1.17,
-      "n": 24
+      "v": "12-14 h",
+      "vistas": 1.16,
+      "n": 76
      }
     ]
    },
-   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.85×; frente a 12-14 h 1.17× (22 vídeos), 22-24 h 1.17× (6 vídeos)."
+   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.85×; frente a 22-24 h 1.18× (6 vídeos), 12-14 h 1.16× (22 vídeos)."
   },
   {
    "tipo": "regla",
@@ -953,12 +953,12 @@
     "resto": [
      {
       "v": "largo (>12)",
-      "vistas": 0.92,
+      "vistas": 0.91,
       "n": 40
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.23× el alcance medio (39 vídeos) e interacción 1.07×; frente a largo (>12) 0.92× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.23× el alcance medio (39 vídeos) e interacción 1.07×; frente a largo (>12) 0.91× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1034,7 +1034,7 @@
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.31,
+     "vistas": 1.32,
      "interaccion": 1.01,
      "n": 104
     },
@@ -1046,7 +1046,7 @@
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.31× el alcance medio (26 vídeos) e interacción 1.01×; frente a no 1.00× (23 vídeos)."
+   "texto": "promesa: «sí» consigue 1.32× el alcance medio (26 vídeos) e interacción 1.01×; frente a no 1.00× (23 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1056,7 +1056,7 @@
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.29,
+     "vistas": 1.3,
      "interaccion": 1.04,
      "n": 140
     },
@@ -1068,7 +1068,7 @@
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.29× el alcance medio (35 vídeos) e interacción 1.04×; frente a no 0.88× (14 vídeos)."
+   "texto": "personaje: «sí» consigue 1.30× el alcance medio (35 vídeos) e interacción 1.04×; frente a no 0.88× (14 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1078,7 +1078,7 @@
    "detalle": {
     "mejor": {
      "v": "tum",
-     "vistas": 1.65,
+     "vistas": 1.67,
      "interaccion": 0.97,
      "n": 20
     },
@@ -1095,24 +1095,24 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.65× el alcance medio (5 vídeos) e interacción 0.97×; frente a pop 1.36× (7 vídeos), gota 1.23× (4 vídeos)."
+   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.97×; frente a pop 1.36× (7 vídeos), gota 1.23× (4 vídeos)."
   }
  ],
  "pesos": {
   "familia": {
    "pop": 0.134,
    "gota": 0.089,
-   "madera": 0.107,
+   "madera": 0.106,
    "marimba": 0.115,
    "kalimba": 0.1,
    "campanita": 0.114,
    "cuerda": 0.101,
    "burbuja": 0.112,
-   "tum": 0.129
+   "tum": 0.13
   },
   "estilo": {
    "papel": 0.241,
-   "neon": 0.179,
+   "neon": 0.18,
    "pop": 0.205,
    "pizarra": 0.183,
    "limpio": 0.192
@@ -1120,7 +1120,7 @@
  },
  "horas_recomendadas": [
   "18-20 h",
-  "12-14 h"
+  "22-24 h"
  ],
  "retencion": {
   "0-1,5 s (gancho)": {
@@ -1196,7 +1196,7 @@
   {
    "id": "2026-12-03-2230",
    "titulo": "Te enseñaron que el desagüe gira al revés en Australia. Es falso",
-   "indice": 2.01,
+   "indice": 2.14,
    "variable": "gancho_tipo",
    "variante": "contradicción"
   },
@@ -1229,7 +1229,7 @@
   {
    "id": "2026-12-06-1200",
    "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
-   "indice": 1.68
+   "indice": 1.66
   },
   {
    "id": "2026-12-01-2145",
