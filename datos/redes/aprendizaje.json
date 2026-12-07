@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T12:22:28.713Z",
+ "actualizado": "2026-12-07T13:20:20.082Z",
  "publicaciones": 224,
  "videos": 62,
  "factores": {
@@ -63,7 +63,7 @@
    "tarde": {
     "n": 20,
     "videos": 6,
-    "vistas": 1.29,
+    "vistas": 1.28,
     "interaccion": 0.85
    }
   },
@@ -95,7 +95,7 @@
    "18-20 h": {
     "n": 20,
     "videos": 6,
-    "vistas": 1.29,
+    "vistas": 1.28,
     "interaccion": 0.85
    }
   },
@@ -129,7 +129,7 @@
    "pop": {
     "n": 44,
     "videos": 11,
-    "vistas": 1.14,
+    "vistas": 1.13,
     "interaccion": 1.02
    },
    "pizarra": {
@@ -203,7 +203,7 @@
    "Inventos": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.88,
+    "vistas": 0.87,
     "interaccion": 1.05
    },
    "Comida": {
@@ -459,7 +459,7 @@
    "historia": {
     "n": 56,
     "videos": 14,
-    "vistas": 1.16,
+    "vistas": 1.15,
     "interaccion": 1.18
    },
    "ciencia": {
@@ -721,7 +721,7 @@
    "marimba": {
     "n": 16,
     "videos": 4,
-    "vistas": 1,
+    "vistas": 0.99,
     "interaccion": 1.04
    },
    "cuerda": {
@@ -747,7 +747,7 @@
    "RgXx32WYOGrd7gFNifSf": {
     "n": 20,
     "videos": 5,
-    "vistas": 0.98,
+    "vistas": 0.97,
     "interaccion": 0.84
    },
    "W5JElH3dK1UYYAiHH7uh": {
@@ -797,7 +797,7 @@
    "pregunta": {
     "n": 52,
     "videos": 13,
-    "vistas": 1.36,
+    "vistas": 1.35,
     "interaccion": 0.95
    }
   }
@@ -818,7 +818,7 @@
     "resto": [
      {
       "v": "pop",
-      "vistas": 1.14,
+      "vistas": 1.13,
       "n": 44
      },
      {
@@ -828,7 +828,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.55× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.14× (11 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.55× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.13× (11 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1347,15 +1347,15 @@
    "variante": "contradicción"
   },
   {
-   "id": "2026-12-06-1930",
-   "titulo": "¿Quién grabó la primera voz de la historia? No fue Edison",
-   "indice": 0.75,
+   "id": "2026-11-27-2145",
+   "titulo": "El cielo debería ser violeta. Esta es la razón por la que no lo es",
+   "indice": 0.74,
    "variable": "gancho_tipo",
    "variante": "pregunta"
   },
   {
-   "id": "2026-11-27-2145",
-   "titulo": "El cielo debería ser violeta. Esta es la razón por la que no lo es",
+   "id": "2026-12-06-1930",
+   "titulo": "¿Quién grabó la primera voz de la historia? No fue Edison",
    "indice": 0.74,
    "variable": "gancho_tipo",
    "variante": "pregunta"
