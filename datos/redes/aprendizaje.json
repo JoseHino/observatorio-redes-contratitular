@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-07T06:20:44.073Z",
- "publicaciones": 220,
- "videos": 61,
+ "actualizado": "2026-12-07T07:19:45.936Z",
+ "publicaciones": 224,
+ "videos": 62,
  "factores": {
   "día": {
    "domingo": {
-    "n": 32,
-    "videos": 10,
-    "vistas": 1.29,
+    "n": 36,
+    "videos": 11,
+    "vistas": 1.23,
     "interaccion": 0.79
    },
    "lunes": {
@@ -26,25 +26,25 @@
     "n": 32,
     "videos": 9,
     "vistas": 1.02,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "jueves": {
     "n": 32,
     "videos": 8,
     "vistas": 1.43,
-    "interaccion": 1.21
+    "interaccion": 1.22
    },
    "viernes": {
     "n": 32,
     "videos": 9,
     "vistas": 1.05,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "sábado": {
     "n": 32,
     "videos": 10,
     "vistas": 1.27,
-    "interaccion": 0.99
+    "interaccion": 1
    }
   },
   "franja": {
@@ -58,13 +58,13 @@
     "n": 108,
     "videos": 30,
     "vistas": 1.09,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "tarde": {
-    "n": 16,
-    "videos": 5,
-    "vistas": 1.45,
-    "interaccion": 0.85
+    "n": 20,
+    "videos": 6,
+    "vistas": 1.3,
+    "interaccion": 0.84
    }
   },
   "hora": {
@@ -72,7 +72,7 @@
     "n": 72,
     "videos": 20,
     "vistas": 1.04,
-    "interaccion": 0.83
+    "interaccion": 0.84
    },
    "12-14 h": {
     "n": 76,
@@ -90,47 +90,47 @@
     "n": 24,
     "videos": 6,
     "vistas": 1.18,
-    "interaccion": 1.17
+    "interaccion": 1.18
    },
    "18-20 h": {
-    "n": 16,
-    "videos": 5,
-    "vistas": 1.45,
-    "interaccion": 0.85
+    "n": 20,
+    "videos": 6,
+    "vistas": 1.3,
+    "interaccion": 0.84
    }
   },
   "red": {
    "instagram": {
-    "n": 55,
-    "videos": 55,
-    "vistas": 1.3,
+    "n": 56,
+    "videos": 56,
+    "vistas": 1.29,
     "interaccion": 0.84
    },
    "tiktok": {
-    "n": 55,
-    "videos": 55,
+    "n": 56,
+    "videos": 56,
     "vistas": 1.05,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "youtube": {
-    "n": 55,
-    "videos": 55,
+    "n": 56,
+    "videos": 56,
     "vistas": 0.88,
     "interaccion": 1.06
    },
    "facebook": {
-    "n": 55,
-    "videos": 55,
-    "vistas": 1.25,
+    "n": 56,
+    "videos": 56,
+    "vistas": 1.23,
     "interaccion": 0.94
    }
   },
   "estilo": {
    "pop": {
-    "n": 40,
-    "videos": 10,
-    "vistas": 1.18,
-    "interaccion": 1.04
+    "n": 44,
+    "videos": 11,
+    "vistas": 1.14,
+    "interaccion": 1.02
    },
    "pizarra": {
     "n": 40,
@@ -162,7 +162,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.91,
-    "interaccion": 0.86
+    "interaccion": 0.87
    },
    "Ciencia": {
     "n": 16,
@@ -180,13 +180,13 @@
     "n": 12,
     "videos": 3,
     "vistas": 0.86,
-    "interaccion": 1.22
+    "interaccion": 1.23
    },
    "Dinero": {
     "n": 8,
     "videos": 2,
     "vistas": 0.46,
-    "interaccion": 0.51
+    "interaccion": 0.52
    },
    "Palabras": {
     "n": 16,
@@ -201,22 +201,22 @@
     "interaccion": 1.58
    },
    "Inventos": {
-    "n": 12,
-    "videos": 3,
-    "vistas": 0.92,
-    "interaccion": 1.13
+    "n": 16,
+    "videos": 4,
+    "vistas": 0.89,
+    "interaccion": 1.05
    },
    "Comida": {
     "n": 4,
     "videos": 1,
     "vistas": 1.51,
-    "interaccion": 1.18
+    "interaccion": 1.19
    },
    "Espacio": {
     "n": 20,
     "videos": 5,
     "vistas": 1.49,
-    "interaccion": 0.95
+    "interaccion": 0.96
    },
    "Historia": {
     "n": 8,
@@ -228,25 +228,25 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.42,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "Récords": {
     "n": 4,
     "videos": 1,
     "vistas": 1.06,
-    "interaccion": 0.97
+    "interaccion": 0.98
    },
    "Mito #8": {
     "n": 4,
     "videos": 1,
     "vistas": 0.87,
-    "interaccion": 2.17
+    "interaccion": 2.18
    },
    "Mito #9": {
     "n": 4,
     "videos": 1,
     "vistas": 0.96,
-    "interaccion": 1.15
+    "interaccion": 1.16
    },
    "Mito #10": {
     "n": 4,
@@ -270,31 +270,31 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.93,
-    "interaccion": 0.9
+    "interaccion": 0.91
    },
    "Mito #14": {
     "n": 4,
     "videos": 1,
     "vistas": 0.97,
-    "interaccion": 1.05
+    "interaccion": 1.06
    },
    "Mito #15": {
     "n": 4,
     "videos": 1,
     "vistas": 1.12,
-    "interaccion": 0.91
+    "interaccion": 0.92
    },
    "Mito #16": {
     "n": 4,
     "videos": 1,
     "vistas": 0.93,
-    "interaccion": 0.83
+    "interaccion": 0.84
    },
    "Mito #17": {
     "n": 4,
     "videos": 1,
     "vistas": 1.69,
-    "interaccion": 0.99
+    "interaccion": 1
    },
    "Números": {
     "n": 4,
@@ -306,51 +306,51 @@
     "n": 4,
     "videos": 1,
     "vistas": 2.15,
-    "interaccion": 1.25
+    "interaccion": 1.26
    },
    "Mito #19": {
     "n": 4,
     "videos": 1,
     "vistas": 1.66,
-    "interaccion": 0.74
+    "interaccion": 0.75
    },
    "Mito #20": {
     "n": 4,
     "videos": 1,
     "vistas": 1,
-    "interaccion": 1.19
+    "interaccion": 1.2
    },
    "Mito #21": {
     "n": 4,
     "videos": 1,
     "vistas": 0.83,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "Mito #22": {
     "n": 4,
     "videos": 1,
     "vistas": 1.13,
-    "interaccion": 0.87
+    "interaccion": 0.88
    },
    "Mito #23": {
     "n": 4,
     "videos": 1,
     "vistas": 1.35,
-    "interaccion": 1
+    "interaccion": 1.01
    }
   },
   "duración": {
    "33-43 s": {
-    "n": 172,
-    "videos": 43,
-    "vistas": 1.23,
-    "interaccion": 0.98
+    "n": 176,
+    "videos": 44,
+    "vistas": 1.21,
+    "interaccion": 0.99
    },
    ">43 s": {
     "n": 12,
     "videos": 3,
     "vistas": 0.65,
-    "interaccion": 0.85
+    "interaccion": 0.86
    },
    "<33 s": {
     "n": 12,
@@ -373,9 +373,9 @@
     "interaccion": 1.01
    },
    "pregunta": {
-    "n": 76,
-    "videos": 19,
-    "vistas": 1.42,
+    "n": 80,
+    "videos": 20,
+    "vistas": 1.38,
     "interaccion": 0.98
    }
   },
@@ -387,17 +387,17 @@
     "interaccion": 0.68
    },
    "corto (≤12)": {
-    "n": 156,
-    "videos": 39,
-    "vistas": 1.23,
+    "n": 160,
+    "videos": 40,
+    "vistas": 1.22,
     "interaccion": 1.07
    }
   },
   "escenas de datos": {
    "no": {
-    "n": 184,
-    "videos": 46,
-    "vistas": 1.22,
+    "n": 188,
+    "videos": 47,
+    "vistas": 1.21,
     "interaccion": 1
    },
    "sí": {
@@ -409,22 +409,22 @@
   },
   "ritmo": {
    "medio": {
-    "n": 112,
-    "videos": 28,
-    "vistas": 1.23,
+    "n": 116,
+    "videos": 29,
+    "vistas": 1.22,
     "interaccion": 1.01
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
     "videos": 20,
     "vistas": 1.07,
-    "interaccion": 0.91
+    "interaccion": 0.92
    },
    "pausado (<2,4 pal/s)": {
     "n": 4,
     "videos": 1,
     "vistas": 0.96,
-    "interaccion": 1.15
+    "interaccion": 1.16
    }
   },
   "cortes": {
@@ -435,9 +435,9 @@
     "interaccion": 0.93
    },
    "medios": {
-    "n": 96,
-    "videos": 24,
-    "vistas": 1.42,
+    "n": 100,
+    "videos": 25,
+    "vistas": 1.39,
     "interaccion": 1.02
    }
   },
@@ -446,27 +446,27 @@
     "n": 52,
     "videos": 13,
     "vistas": 1.06,
-    "interaccion": 1.04
+    "interaccion": 1.05
    },
    "no": {
-    "n": 144,
-    "videos": 36,
-    "vistas": 1.2,
+    "n": 148,
+    "videos": 37,
+    "vistas": 1.18,
     "interaccion": 0.95
    }
   },
   "tema": {
    "historia": {
-    "n": 52,
-    "videos": 13,
-    "vistas": 1.19,
-    "interaccion": 1.2
+    "n": 56,
+    "videos": 14,
+    "vistas": 1.16,
+    "interaccion": 1.18
    },
    "ciencia": {
     "n": 44,
     "videos": 11,
     "vistas": 1.49,
-    "interaccion": 0.82
+    "interaccion": 0.83
    },
    "cuerpo humano": {
     "n": 40,
@@ -478,7 +478,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.84,
-    "interaccion": 1.15
+    "interaccion": 1.16
    },
    "economía": {
     "n": 16,
@@ -495,15 +495,15 @@
    "geografía": {
     "n": 12,
     "videos": 3,
-    "vistas": 1.46,
+    "vistas": 1.45,
     "interaccion": 1.39
    }
   },
   "emocion": {
    "asombro": {
-    "n": 180,
-    "videos": 45,
-    "vistas": 1.2,
+    "n": 184,
+    "videos": 46,
+    "vistas": 1.19,
     "interaccion": 0.98
    },
    "intriga": {
@@ -518,44 +518,44 @@
     "n": 24,
     "videos": 6,
     "vistas": 0.97,
-    "interaccion": 1.01
+    "interaccion": 1.02
    },
    "otro": {
     "n": 4,
     "videos": 1,
     "vistas": 0.78,
-    "interaccion": 0.56
+    "interaccion": 0.57
    },
    "contradicción": {
     "n": 52,
     "videos": 13,
-    "vistas": 1.15,
-    "interaccion": 0.85
+    "vistas": 1.14,
+    "interaccion": 0.86
    },
    "misterio": {
     "n": 8,
     "videos": 2,
     "vistas": 0.77,
-    "interaccion": 1.36
+    "interaccion": 1.37
    },
    "pregunta": {
-    "n": 68,
-    "videos": 17,
-    "vistas": 1.35,
+    "n": 72,
+    "videos": 18,
+    "vistas": 1.31,
     "interaccion": 0.96
    },
    "segunda persona": {
     "n": 40,
     "videos": 10,
     "vistas": 1.15,
-    "interaccion": 1.16
+    "interaccion": 1.17
    }
   },
   "cercania": {
    "mundo": {
-    "n": 36,
-    "videos": 9,
-    "vistas": 0.86,
+    "n": 40,
+    "videos": 10,
+    "vistas": 0.85,
     "interaccion": 0.84
    },
    "universal": {
@@ -574,7 +574,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.42,
-    "interaccion": 0.99
+    "interaccion": 1
    }
   },
   "promesa": {
@@ -582,27 +582,27 @@
     "n": 92,
     "videos": 23,
     "vistas": 1,
-    "interaccion": 0.93
+    "interaccion": 0.94
    },
    "sí": {
-    "n": 104,
-    "videos": 26,
-    "vistas": 1.32,
+    "n": 108,
+    "videos": 27,
+    "vistas": 1.29,
     "interaccion": 1.01
    }
   },
   "giro": {
    "sí": {
-    "n": 192,
-    "videos": 48,
-    "vistas": 1.17,
+    "n": 196,
+    "videos": 49,
+    "vistas": 1.16,
     "interaccion": 0.99
    },
    "no": {
     "n": 4,
     "videos": 1,
     "vistas": 0.78,
-    "interaccion": 0.56
+    "interaccion": 0.57
    }
   },
   "cierre": {
@@ -610,13 +610,13 @@
     "n": 64,
     "videos": 16,
     "vistas": 1.1,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "dato final": {
     "n": 20,
     "videos": 5,
     "vistas": 1.01,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "bucle": {
     "n": 8,
@@ -628,42 +628,42 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.09,
-    "interaccion": 0.8
+    "interaccion": 0.81
    },
    "llamada a la acción": {
-    "n": 92,
-    "videos": 23,
-    "vistas": 1.3,
+    "n": 96,
+    "videos": 24,
+    "vistas": 1.27,
     "interaccion": 1.04
    }
   },
   "primer fotograma claro": {
    "sí": {
-    "n": 192,
-    "videos": 48,
-    "vistas": 1.15,
+    "n": 196,
+    "videos": 49,
+    "vistas": 1.14,
     "interaccion": 0.97
    },
    "no": {
     "n": 4,
     "videos": 1,
     "vistas": 1.51,
-    "interaccion": 1.18
+    "interaccion": 1.19
    }
   },
   "movimiento 1s": {
    "sí": {
-    "n": 196,
-    "videos": 49,
-    "vistas": 1.16,
+    "n": 200,
+    "videos": 50,
+    "vistas": 1.15,
     "interaccion": 0.97
    }
   },
   "texto 0s": {
    "sí": {
-    "n": 196,
-    "videos": 49,
-    "vistas": 1.16,
+    "n": 200,
+    "videos": 50,
+    "vistas": 1.15,
     "interaccion": 0.97
    }
   },
@@ -675,9 +675,9 @@
     "interaccion": 0.83
    },
    "sí": {
-    "n": 140,
-    "videos": 35,
-    "vistas": 1.29,
+    "n": 144,
+    "videos": 36,
+    "vistas": 1.28,
     "interaccion": 1.04
    }
   },
@@ -692,49 +692,49 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.03,
-    "interaccion": 1.07
+    "interaccion": 1.08
    },
    "tum": {
     "n": 20,
     "videos": 5,
     "vistas": 1.67,
-    "interaccion": 0.97
+    "interaccion": 0.98
    },
    "madera": {
     "n": 20,
     "videos": 5,
     "vistas": 1.01,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "campanita": {
     "n": 36,
     "videos": 9,
     "vistas": 1.19,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "pop": {
     "n": 28,
     "videos": 7,
     "vistas": 1.36,
-    "interaccion": 1.28
+    "interaccion": 1.29
    },
    "marimba": {
-    "n": 12,
-    "videos": 3,
-    "vistas": 1.08,
-    "interaccion": 1.11
+    "n": 16,
+    "videos": 4,
+    "vistas": 1.01,
+    "interaccion": 1.03
    },
    "cuerda": {
     "n": 16,
     "videos": 4,
     "vistas": 0.88,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "kalimba": {
     "n": 12,
     "videos": 3,
     "vistas": 0.92,
-    "interaccion": 0.92
+    "interaccion": 0.93
    }
   },
   "voz": {
@@ -742,19 +742,19 @@
     "n": 96,
     "videos": 24,
     "vistas": 1.07,
-    "interaccion": 0.92
+    "interaccion": 0.93
    },
    "RgXx32WYOGrd7gFNifSf": {
-    "n": 16,
-    "videos": 4,
-    "vistas": 1.04,
+    "n": 20,
+    "videos": 5,
+    "vistas": 0.99,
     "interaccion": 0.84
    },
    "W5JElH3dK1UYYAiHH7uh": {
     "n": 16,
     "videos": 4,
     "vistas": 0.88,
-    "interaccion": 1.3
+    "interaccion": 1.31
    },
    "Qvbf0AoA7UZSgJUp8Ba5": {
     "n": 16,
@@ -766,7 +766,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.2,
-    "interaccion": 0.95
+    "interaccion": 0.96
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 16,
@@ -777,7 +777,7 @@
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.65,
+    "vistas": 1.64,
     "interaccion": 1.2
    }
   },
@@ -786,82 +786,28 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.01,
-    "interaccion": 1.04
+    "interaccion": 1.05
    },
    "contradicción": {
     "n": 40,
     "videos": 10,
     "vistas": 1.24,
-    "interaccion": 1.06
+    "interaccion": 1.07
    },
    "pregunta": {
-    "n": 48,
-    "videos": 12,
-    "vistas": 1.42,
-    "interaccion": 0.96
+    "n": 52,
+    "videos": 13,
+    "vistas": 1.36,
+    "interaccion": 0.95
    }
   }
  },
  "conclusiones": [
   {
    "tipo": "regla",
-   "factor": "franja",
-   "mejor": "tarde",
-   "n": 61,
-   "detalle": {
-    "mejor": {
-     "v": "tarde",
-     "vistas": 1.45,
-     "interaccion": 0.85,
-     "n": 16
-    },
-    "resto": [
-     {
-      "v": "mediodía",
-      "vistas": 1.09,
-      "n": 108
-     },
-     {
-      "v": "noche",
-      "vistas": 1.07,
-      "n": 96
-     }
-    ]
-   },
-   "texto": "franja: «tarde» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.85×; frente a mediodía 1.09× (30 vídeos), noche 1.07× (26 vídeos)."
-  },
-  {
-   "tipo": "hipotesis",
-   "factor": "hora",
-   "mejor": "18-20 h",
-   "n": 61,
-   "detalle": {
-    "mejor": {
-     "v": "18-20 h",
-     "vistas": 1.45,
-     "interaccion": 0.85,
-     "n": 16
-    },
-    "resto": [
-     {
-      "v": "22-24 h",
-      "vistas": 1.18,
-      "n": 24
-     },
-     {
-      "v": "12-14 h",
-      "vistas": 1.16,
-      "n": 76
-     }
-    ]
-   },
-   "texto": "hora: «18-20 h» consigue 1.45× el alcance medio (5 vídeos) e interacción 0.85×; frente a 22-24 h 1.18× (6 vídeos), 12-14 h 1.16× (22 vídeos)."
-  },
-  {
-   "tipo": "regla",
    "factor": "estilo",
    "mejor": "papel",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "papel",
@@ -872,8 +818,8 @@
     "resto": [
      {
       "v": "pop",
-      "vistas": 1.18,
-      "n": 40
+      "vistas": 1.14,
+      "n": 44
      },
      {
       "v": "limpio",
@@ -882,19 +828,19 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.55× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.18× (10 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.55× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.14× (11 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
    "factor": "duración",
    "mejor": "33-43 s",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "33-43 s",
-     "vistas": 1.23,
-     "interaccion": 0.98,
-     "n": 172
+     "vistas": 1.21,
+     "interaccion": 0.99,
+     "n": 176
     },
     "resto": [
      {
@@ -909,19 +855,19 @@
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.23× el alcance medio (43 vídeos) e interacción 0.98×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.21× el alcance medio (44 vídeos) e interacción 0.99×; frente a <33 s 0.99× (3 vídeos), >43 s 0.65× (3 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "gancho",
    "mejor": "pregunta",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "pregunta",
-     "vistas": 1.42,
+     "vistas": 1.38,
      "interaccion": 0.98,
-     "n": 76
+     "n": 80
     },
     "resto": [
      {
@@ -936,19 +882,19 @@
      }
     ]
    },
-   "texto": "gancho: «pregunta» consigue 1.42× el alcance medio (19 vídeos) e interacción 0.98×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
+   "texto": "gancho: «pregunta» consigue 1.38× el alcance medio (20 vídeos) e interacción 0.98×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "gancho largo",
    "mejor": "corto (≤12)",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "corto (≤12)",
-     "vistas": 1.23,
+     "vistas": 1.22,
      "interaccion": 1.07,
-     "n": 156
+     "n": 160
     },
     "resto": [
      {
@@ -958,19 +904,19 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.23× el alcance medio (39 vídeos) e interacción 1.07×; frente a largo (>12) 0.91× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.22× el alcance medio (40 vídeos) e interacción 1.07×; frente a largo (>12) 0.91× (10 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "escenas de datos",
    "mejor": "no",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "no",
-     "vistas": 1.22,
+     "vistas": 1.21,
      "interaccion": 1,
-     "n": 184
+     "n": 188
     },
     "resto": [
      {
@@ -980,19 +926,19 @@
      }
     ]
    },
-   "texto": "escenas de datos: «no» consigue 1.22× el alcance medio (46 vídeos) e interacción 1.00×; frente a sí 0.59× (3 vídeos)."
+   "texto": "escenas de datos: «no» consigue 1.21× el alcance medio (47 vídeos) e interacción 1.00×; frente a sí 0.59× (3 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "cortes",
    "mejor": "medios",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "medios",
-     "vistas": 1.42,
+     "vistas": 1.39,
      "interaccion": 1.02,
-     "n": 96
+     "n": 100
     },
     "resto": [
      {
@@ -1002,19 +948,19 @@
      }
     ]
    },
-   "texto": "cortes: «medios» consigue 1.42× el alcance medio (24 vídeos) e interacción 1.02×; frente a pocos (<12/min) 0.95× (25 vídeos)."
+   "texto": "cortes: «medios» consigue 1.39× el alcance medio (25 vídeos) e interacción 1.02×; frente a pocos (<12/min) 0.95× (25 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "emocion",
    "mejor": "asombro",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "asombro",
-     "vistas": 1.2,
+     "vistas": 1.19,
      "interaccion": 0.98,
-     "n": 180
+     "n": 184
     },
     "resto": [
      {
@@ -1024,19 +970,19 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.20× el alcance medio (45 vídeos) e interacción 0.98×; frente a intriga 0.80× (4 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.19× el alcance medio (46 vídeos) e interacción 0.98×; frente a intriga 0.80× (4 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "promesa",
    "mejor": "sí",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.32,
+     "vistas": 1.29,
      "interaccion": 1.01,
-     "n": 104
+     "n": 108
     },
     "resto": [
      {
@@ -1046,19 +992,19 @@
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.32× el alcance medio (26 vídeos) e interacción 1.01×; frente a no 1.00× (23 vídeos)."
+   "texto": "promesa: «sí» consigue 1.29× el alcance medio (27 vídeos) e interacción 1.01×; frente a no 1.00× (23 vídeos)."
   },
   {
    "tipo": "regla",
    "factor": "personaje",
    "mejor": "sí",
-   "n": 49,
+   "n": 50,
    "detalle": {
     "mejor": {
      "v": "sí",
-     "vistas": 1.29,
+     "vistas": 1.28,
      "interaccion": 1.04,
-     "n": 140
+     "n": 144
     },
     "resto": [
      {
@@ -1068,18 +1014,18 @@
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.29× el alcance medio (35 vídeos) e interacción 1.04×; frente a no 0.88× (14 vídeos)."
+   "texto": "personaje: «sí» consigue 1.28× el alcance medio (36 vídeos) e interacción 1.04×; frente a no 0.88× (14 vídeos)."
   },
   {
    "tipo": "hipotesis",
    "factor": "sonido",
    "mejor": "tum",
-   "n": 48,
+   "n": 49,
    "detalle": {
     "mejor": {
      "v": "tum",
      "vistas": 1.67,
-     "interaccion": 0.97,
+     "interaccion": 0.98,
      "n": 20
     },
     "resto": [
@@ -1095,27 +1041,27 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.97×; frente a pop 1.36× (7 vídeos), gota 1.23× (4 vídeos)."
+   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.98×; frente a pop 1.36× (7 vídeos), gota 1.23× (4 vídeos)."
   }
  ],
  "pesos": {
   "familia": {
-   "pop": 0.134,
+   "pop": 0.135,
    "gota": 0.089,
-   "madera": 0.106,
-   "marimba": 0.115,
-   "kalimba": 0.1,
-   "campanita": 0.114,
-   "cuerda": 0.101,
-   "burbuja": 0.111,
-   "tum": 0.13
+   "madera": 0.107,
+   "marimba": 0.109,
+   "kalimba": 0.101,
+   "campanita": 0.115,
+   "cuerda": 0.102,
+   "burbuja": 0.112,
+   "tum": 0.131
   },
   "estilo": {
-   "papel": 0.241,
-   "neon": 0.179,
-   "pop": 0.205,
-   "pizarra": 0.183,
-   "limpio": 0.192
+   "papel": 0.242,
+   "neon": 0.18,
+   "pop": 0.201,
+   "pizarra": 0.184,
+   "limpio": 0.193
   }
  },
  "horas_recomendadas": [
@@ -1124,19 +1070,19 @@
  ],
  "retencion": {
   "0-1,5 s (gancho)": {
-   "n": 49,
+   "n": 50,
    "pierde_s": 25.3
   },
   "resto de la 1.ª escena": {
-   "n": 49,
-   "pierde_s": 10.9
+   "n": 50,
+   "pierde_s": 11.1
   },
   "escenas centrales": {
-   "n": 49,
+   "n": 50,
    "pierde_s": 1.1
   },
   "última escena": {
-   "n": 49,
+   "n": 50,
    "pierde_s": 0.8
   }
  },
@@ -1229,7 +1175,7 @@
   {
    "id": "2026-12-06-1200",
    "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
-   "indice": 1.57
+   "indice": 1.56
   },
   {
    "id": "2026-12-01-2145",
@@ -1380,6 +1326,13 @@
    "id": "2026-11-25-1230",
    "titulo": "Te enseñaron que las zanahorias te hacen ver de noche. Es falso.",
    "indice": 0.81
+  },
+  {
+   "id": "2026-12-06-1930",
+   "titulo": "¿Quién grabó la primera voz de la historia? No fue Edison",
+   "indice": 0.8,
+   "variable": "gancho_tipo",
+   "variante": "pregunta"
   },
   {
    "id": "2026-11-23-2015",
