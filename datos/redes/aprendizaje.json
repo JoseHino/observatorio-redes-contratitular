@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T23:19:45.476Z",
+ "actualizado": "2026-12-07T00:21:03.424Z",
  "publicaciones": 220,
  "videos": 61,
  "factores": {
@@ -44,7 +44,7 @@
     "n": 32,
     "videos": 10,
     "vistas": 1.27,
-    "interaccion": 1
+    "interaccion": 0.99
    }
   },
   "franja": {
@@ -90,7 +90,7 @@
     "n": 24,
     "videos": 6,
     "vistas": 1.17,
-    "interaccion": 1.18
+    "interaccion": 1.17
    },
    "18-20 h": {
     "n": 16,
@@ -192,7 +192,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.99,
-    "interaccion": 1.01
+    "interaccion": 1
    },
    "Geografía": {
     "n": 8,
@@ -336,7 +336,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.42,
-    "interaccion": 1.03
+    "interaccion": 1.02
    }
   },
   "duración": {
@@ -376,7 +376,7 @@
     "n": 76,
     "videos": 19,
     "vistas": 1.42,
-    "interaccion": 0.99
+    "interaccion": 0.98
    }
   },
   "gancho largo": {
@@ -412,7 +412,7 @@
     "n": 112,
     "videos": 28,
     "vistas": 1.24,
-    "interaccion": 1.02
+    "interaccion": 1.01
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
@@ -490,7 +490,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.03,
-    "interaccion": 0.95
+    "interaccion": 0.94
    },
    "geografía": {
     "n": 12,
@@ -634,7 +634,7 @@
     "n": 92,
     "videos": 23,
     "vistas": 1.3,
-    "interaccion": 1.05
+    "interaccion": 1.04
    }
   },
   "primer fotograma claro": {
@@ -772,13 +772,13 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.53,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 16,
     "videos": 4,
     "vistas": 1.67,
-    "interaccion": 1.21
+    "interaccion": 1.2
    }
   },
   "exp: gancho_tipo": {
@@ -920,7 +920,7 @@
     "mejor": {
      "v": "pregunta",
      "vistas": 1.42,
-     "interaccion": 0.99,
+     "interaccion": 0.98,
      "n": 76
     },
     "resto": [
@@ -936,7 +936,7 @@
      }
     ]
    },
-   "texto": "gancho: «pregunta» consigue 1.42× el alcance medio (19 vídeos) e interacción 0.99×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
+   "texto": "gancho: «pregunta» consigue 1.42× el alcance medio (19 vídeos) e interacción 0.98×; frente a afirmación 1.08× (22 vídeos), con cifra 0.86× (8 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1220,16 +1220,16 @@
    "variante": "pregunta"
   },
   {
+   "id": "2026-12-06-1200",
+   "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
+   "indice": 1.7
+  },
+  {
    "id": "2026-11-19-1215",
    "titulo": "Te enseñaron que la lengua tiene zonas de sabores. Es falso",
    "indice": 1.69,
    "variable": "gancho_tipo",
    "variante": "contradicción"
-  },
-  {
-   "id": "2026-12-06-1200",
-   "titulo": "Te enseñaron que Groenlandia es tan grande como África. Es falso",
-   "indice": 1.69
   },
   {
    "id": "2026-12-01-2145",
