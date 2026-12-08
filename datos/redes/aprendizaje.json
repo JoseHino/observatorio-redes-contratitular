@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T12:20:01.797Z",
+ "actualizado": "2026-12-08T13:19:19.089Z",
  "publicaciones": 228,
  "videos": 63,
  "factores": {
@@ -727,7 +727,7 @@
    "pop": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.21,
+    "vistas": 1.2,
     "interaccion": 1.22
    },
    "marimba": {
@@ -1035,17 +1035,17 @@
      },
      {
       "v": "pop",
-      "vistas": 1.21,
+      "vistas": 1.2,
       "n": 32
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.98×; frente a gota 1.23× (4 vídeos), pop 1.21× (8 vídeos)."
+   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.98×; frente a gota 1.23× (4 vídeos), pop 1.20× (8 vídeos)."
   }
  ],
  "pesos": {
   "familia": {
-   "pop": 0.127,
+   "pop": 0.126,
    "gota": 0.09,
    "madera": 0.109,
    "marimba": 0.11,
@@ -1393,7 +1393,7 @@
   {
    "id": "2026-12-07-2030",
    "titulo": "¿Por qué la cebolla te hace llorar? Es un arma que fabrica al cortarla",
-   "indice": 0.48,
+   "indice": 0.47,
    "variable": "duracion",
    "variante": "medio"
   },
