@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T13:19:19.089Z",
+ "actualizado": "2026-12-08T14:18:42.372Z",
  "publicaciones": 228,
  "videos": 63,
  "factores": {
@@ -13,7 +13,7 @@
    "lunes": {
     "n": 32,
     "videos": 8,
-    "vistas": 0.83,
+    "vistas": 0.82,
     "interaccion": 0.88
    },
    "martes": {
@@ -159,7 +159,7 @@
    "cine": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.61,
+    "vistas": 0.6,
     "interaccion": 0.84
    }
   },
@@ -347,7 +347,7 @@
    "¿Por qué? #1": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.61,
+    "vistas": 0.6,
     "interaccion": 0.84
    }
   },
@@ -361,7 +361,7 @@
    ">43 s": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.61,
+    "vistas": 0.6,
     "interaccion": 0.84
    },
    "<33 s": {
@@ -795,7 +795,7 @@
    "t9LRTh3y1ioN00e9wsNh": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.61,
+    "vistas": 0.6,
     "interaccion": 0.84
    }
   },
@@ -823,7 +823,7 @@
    "medio": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.61,
+    "vistas": 0.6,
     "interaccion": 0.84
    }
   }
@@ -876,12 +876,12 @@
      },
      {
       "v": ">43 s",
-      "vistas": 0.61,
+      "vistas": 0.6,
       "n": 16
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.20× el alcance medio (44 vídeos) e interacción 1.00×; frente a <33 s 0.99× (3 vídeos), >43 s 0.61× (4 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.20× el alcance medio (44 vídeos) e interacción 1.00×; frente a <33 s 0.99× (3 vídeos), >43 s 0.60× (4 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1393,7 +1393,7 @@
   {
    "id": "2026-12-07-2030",
    "titulo": "¿Por qué la cebolla te hace llorar? Es un arma que fabrica al cortarla",
-   "indice": 0.47,
+   "indice": 0.46,
    "variable": "duracion",
    "variante": "medio"
   },
