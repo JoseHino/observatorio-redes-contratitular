@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T18:23:07.930Z",
+ "actualizado": "2026-12-08T04:33:15.051Z",
  "publicaciones": 224,
  "videos": 62,
  "factores": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 96,
     "videos": 26,
-    "vistas": 1.07,
+    "vistas": 1.08,
     "interaccion": 0.91
    },
    "mediodía": {
@@ -72,7 +72,7 @@
     "n": 72,
     "videos": 20,
     "vistas": 1.04,
-    "interaccion": 0.84
+    "interaccion": 0.83
    },
    "12-14 h": {
     "n": 76,
@@ -130,7 +130,7 @@
     "n": 44,
     "videos": 11,
     "vistas": 1.12,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "pizarra": {
     "n": 40,
@@ -148,7 +148,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.55,
-    "interaccion": 1.18
+    "interaccion": 1.19
    },
    "neon": {
     "n": 44,
@@ -192,7 +192,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.99,
-    "interaccion": 1
+    "interaccion": 1.01
    },
    "Geografía": {
     "n": 8,
@@ -318,7 +318,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.01,
-    "interaccion": 1.2
+    "interaccion": 1.19
    },
    "Mito #21": {
     "n": 4,
@@ -490,7 +490,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.03,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "geografía": {
     "n": 12,
@@ -517,7 +517,7 @@
    "cifra chocante": {
     "n": 24,
     "videos": 6,
-    "vistas": 0.97,
+    "vistas": 0.98,
     "interaccion": 1.02
    },
    "otro": {
@@ -542,7 +542,7 @@
     "n": 72,
     "videos": 18,
     "vistas": 1.29,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "segunda persona": {
     "n": 40,
@@ -766,13 +766,13 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.2,
-    "interaccion": 0.96
+    "interaccion": 0.95
    },
    "43h7ymOnaaYdWr3dRbsS": {
     "n": 16,
     "videos": 4,
     "vistas": 1.53,
-    "interaccion": 1.03
+    "interaccion": 1.04
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 16,
@@ -812,7 +812,7 @@
     "mejor": {
      "v": "papel",
      "vistas": 1.55,
-     "interaccion": 1.18,
+     "interaccion": 1.19,
      "n": 36
     },
     "resto": [
@@ -828,7 +828,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.55× el alcance medio (9 vídeos) e interacción 1.18×; frente a pop 1.12× (11 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.55× el alcance medio (9 vídeos) e interacción 1.19×; frente a pop 1.12× (11 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1057,7 +1057,7 @@
    "tum": 0.131
   },
   "estilo": {
-   "papel": 0.242,
+   "papel": 0.243,
    "neon": 0.18,
    "pop": 0.201,
    "pizarra": 0.184,
