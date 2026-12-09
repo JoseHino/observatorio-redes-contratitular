@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T15:18:11.965Z",
+ "actualizado": "2026-12-09T16:24:21.447Z",
  "publicaciones": 232,
  "videos": 66,
  "factores": {
@@ -58,7 +58,7 @@
     "n": 108,
     "videos": 30,
     "vistas": 1.08,
-    "interaccion": 1.02
+    "interaccion": 1.01
    },
    "tarde": {
     "n": 20,
@@ -342,7 +342,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.21,
-    "interaccion": 1.02
+    "interaccion": 1.01
    },
    "¿Por qué? #1": {
     "n": 4,
@@ -508,7 +508,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.39,
-    "interaccion": 1.41
+    "interaccion": 1.4
    }
   },
   "emocion": {
@@ -516,7 +516,7 @@
     "n": 184,
     "videos": 46,
     "vistas": 1.19,
-    "interaccion": 1
+    "interaccion": 0.99
    },
    "intriga": {
     "n": 20,
@@ -535,7 +535,7 @@
    "otro": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.78,
+    "vistas": 0.77,
     "interaccion": 0.57
    },
    "contradicción": {
@@ -574,7 +574,7 @@
     "n": 148,
     "videos": 37,
     "vistas": 1.18,
-    "interaccion": 1.01
+    "interaccion": 1
    },
    "Europa": {
     "n": 4,
@@ -613,7 +613,7 @@
    "no": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.78,
+    "vistas": 0.77,
     "interaccion": 0.57
    }
   },
@@ -790,7 +790,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.59,
-    "interaccion": 1.22
+    "interaccion": 1.21
    },
    "t9LRTh3y1ioN00e9wsNh": {
     "n": 4,
@@ -985,7 +985,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.19,
-     "interaccion": 1,
+     "interaccion": 0.99,
      "n": 184
     },
     "resto": [
@@ -996,7 +996,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.19× el alcance medio (46 vídeos) e interacción 1.00×; frente a intriga 0.73× (5 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.19× el alcance medio (46 vídeos) e interacción 0.99×; frente a intriga 0.73× (5 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1346,7 +1346,7 @@
   {
    "id": "2026-11-09-1330",
    "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.87
+   "indice": 0.86
   },
   {
    "id": "2026-11-25-1230",
