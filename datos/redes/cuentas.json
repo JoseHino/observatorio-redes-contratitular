@@ -20528,5 +20528,961 @@
     "missing_reason": "not_fetched"
    }
   }
+ },
+ {
+  "t": "2026-12-10T09:17:49.064Z",
+  "datos": {
+   "instagram": {
+    "followers": 8,
+    "reach": 15188,
+    "views": 18039,
+    "impressions": 18039,
+    "profileViews": 301,
+    "likes": 253,
+    "comments": 51,
+    "shares": 6,
+    "saves": 17,
+    "reach_timeseries": [
+     {
+      "date": "2026-11-12",
+      "value": 7
+     },
+     {
+      "date": "2026-11-13",
+      "value": 290
+     },
+     {
+      "date": "2026-11-14",
+      "value": 251
+     },
+     {
+      "date": "2026-11-15",
+      "value": 1779
+     },
+     {
+      "date": "2026-11-16",
+      "value": 1360
+     },
+     {
+      "date": "2026-11-17",
+      "value": 158
+     },
+     {
+      "date": "2026-11-18",
+      "value": 177
+     },
+     {
+      "date": "2026-11-19",
+      "value": 1187
+     },
+     {
+      "date": "2026-11-20",
+      "value": 219
+     },
+     {
+      "date": "2026-11-21",
+      "value": 253
+     },
+     {
+      "date": "2026-11-22",
+      "value": 408
+     },
+     {
+      "date": "2026-11-23",
+      "value": 36
+     },
+     {
+      "date": "2026-11-24",
+      "value": 153
+     },
+     {
+      "date": "2026-11-25",
+      "value": 316
+     },
+     {
+      "date": "2026-11-26",
+      "value": 253
+     },
+     {
+      "date": "2026-11-27",
+      "value": 1478
+     },
+     {
+      "date": "2026-11-28",
+      "value": 846
+     },
+     {
+      "date": "2026-11-29",
+      "value": 516
+     },
+     {
+      "date": "2026-11-30",
+      "value": 360
+     },
+     {
+      "date": "2026-12-01",
+      "value": 270
+     },
+     {
+      "date": "2026-12-02",
+      "value": 72
+     },
+     {
+      "date": "2026-12-03",
+      "value": 322
+     },
+     {
+      "date": "2026-12-04",
+      "value": 336
+     },
+     {
+      "date": "2026-12-05",
+      "value": 1426
+     },
+     {
+      "date": "2026-12-06",
+      "value": 2424
+     },
+     {
+      "date": "2026-12-07",
+      "value": 144
+     },
+     {
+      "date": "2026-12-08",
+      "value": 144
+     },
+     {
+      "date": "2026-12-09",
+      "value": 3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0
+     }
+    ],
+    "follower_demographics": {},
+    "engaged_audience_demographics": {},
+    "metric_type": "reach",
+    "accounts_engaged": 301,
+    "total_interactions": 336,
+    "replies": 0,
+    "reposts": 3,
+    "follows_and_unfollows": 0,
+    "profile_links_taps": 0,
+    "breakdowns": {
+     "follows_and_unfollows": {},
+     "profile_links_taps": {}
+    },
+    "breakdowns_detail": {
+     "comments": {
+      "media_product_type": {
+       "REEL": 51
+      }
+     },
+     "likes": {
+      "media_product_type": {
+       "REEL": 253
+      }
+     },
+     "reach": {
+      "media_product_type": {
+       "REEL": 14280
+      },
+      "follow_type": {
+       "FOLLOWER": 3,
+       "NON_FOLLOWER": 14267
+      }
+     },
+     "saves": {
+      "media_product_type": {
+       "REEL": 17
+      }
+     },
+     "shares": {
+      "media_product_type": {
+       "REEL": 6
+      }
+     },
+     "total_interactions": {
+      "media_product_type": {
+       "REEL": 336
+      }
+     },
+     "views": {
+      "media_product_type": {
+       "REEL": 18039
+      }
+     }
+    },
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach",
+    "as_of": "2026-12-10T09:17:53.743208Z",
+    "next_refresh_at": "2026-12-10T09:27:53.743208Z",
+    "views_field": "views"
+   },
+   "tiktok": {
+    "followers": 3,
+    "reach": 9075,
+    "impressions": 9666,
+    "profileViews": 52,
+    "reach_timeseries": [
+     {
+      "date": "2026-11-11",
+      "value": 910
+     },
+     {
+      "date": "2026-11-12",
+      "value": 551
+     },
+     {
+      "date": "2026-11-13",
+      "value": 558
+     },
+     {
+      "date": "2026-11-14",
+      "value": 567
+     },
+     {
+      "date": "2026-11-15",
+      "value": 547
+     },
+     {
+      "date": "2026-11-16",
+      "value": 511
+     },
+     {
+      "date": "2026-11-17",
+      "value": 504
+     },
+     {
+      "date": "2026-11-18",
+      "value": 511
+     },
+     {
+      "date": "2026-11-19",
+      "value": 531
+     },
+     {
+      "date": "2026-11-20",
+      "value": 512
+     },
+     {
+      "date": "2026-11-21",
+      "value": 506
+     },
+     {
+      "date": "2026-11-22",
+      "value": 503
+     },
+     {
+      "date": "2026-11-23",
+      "value": 252
+     },
+     {
+      "date": "2026-11-24",
+      "value": 427
+     },
+     {
+      "date": "2026-11-25",
+      "value": 605
+     },
+     {
+      "date": "2026-11-26",
+      "value": 468
+     },
+     {
+      "date": "2026-11-27",
+      "value": 469
+     },
+     {
+      "date": "2026-11-28",
+      "value": 385
+     },
+     {
+      "date": "2026-11-29",
+      "value": 482
+     },
+     {
+      "date": "2026-11-30",
+      "value": 445
+     },
+     {
+      "date": "2026-12-01",
+      "value": 433
+     },
+     {
+      "date": "2026-12-02",
+      "value": 1404
+     },
+     {
+      "date": "2026-12-03",
+      "value": 1183
+     },
+     {
+      "date": "2026-12-04",
+      "value": 1588
+     },
+     {
+      "date": "2026-12-05",
+      "value": 1465
+     },
+     {
+      "date": "2026-12-06",
+      "value": 1583
+     },
+     {
+      "date": "2026-12-07",
+      "value": 631
+     },
+     {
+      "date": "2026-12-08",
+      "value": 737
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0
+     }
+    ],
+    "likes": 442,
+    "comments": 21,
+    "shares": 4,
+    "video_count": 58,
+    "following": 1,
+    "metric_type": "views",
+    "period_totals": {
+     "window_days": 30,
+     "posts": 53,
+     "views": 17967,
+     "likes": 395,
+     "comments": 52,
+     "shares": 10
+    },
+    "coverage": {
+     "window_days": 30,
+     "posts_counted": 53,
+     "posts_total": 53,
+     "truncated": false,
+     "pages_read": 3,
+     "pages_from_cache": false,
+     "impressions_posts": 20,
+     "counts": "period_totals"
+    },
+    "available_metrics": [
+     "followers",
+     "impressions",
+     "likes",
+     "comments",
+     "shares",
+     "video_count",
+     "following",
+     "profileViews"
+    ],
+    "metric_labels": {
+     "impressions": "Video Views",
+     "profileViews": "Profile Views (30d)"
+    },
+    "primary_impressions_field": "impressions",
+    "as_of": "2026-12-10T09:17:53.743271Z",
+    "next_refresh_at": "2026-12-10T09:27:53.743271Z",
+    "views_field": "impressions"
+   },
+   "youtube": {
+    "followers": 59,
+    "reach": 0,
+    "impressions": 60310,
+    "likes": 867,
+    "comments": 57,
+    "shares": 14,
+    "saves": 0,
+    "profileViews": 0,
+    "reach_timeseries": [
+     {
+      "date": "2026-11-11",
+      "value": 2558
+     },
+     {
+      "date": "2026-11-12",
+      "value": 2519
+     },
+     {
+      "date": "2026-11-13",
+      "value": 3363
+     },
+     {
+      "date": "2026-11-14",
+      "value": 2287
+     },
+     {
+      "date": "2026-11-15",
+      "value": 2957
+     },
+     {
+      "date": "2026-11-16",
+      "value": 2172
+     },
+     {
+      "date": "2026-11-17",
+      "value": 1195
+     },
+     {
+      "date": "2026-11-18",
+      "value": 1144
+     },
+     {
+      "date": "2026-11-19",
+      "value": 2417
+     },
+     {
+      "date": "2026-11-20",
+      "value": 1668
+     },
+     {
+      "date": "2026-11-21",
+      "value": 2376
+     },
+     {
+      "date": "2026-11-22",
+      "value": 2441
+     },
+     {
+      "date": "2026-11-23",
+      "value": 439
+     },
+     {
+      "date": "2026-11-24",
+      "value": 2011
+     },
+     {
+      "date": "2026-11-25",
+      "value": 1129
+     },
+     {
+      "date": "2026-11-26",
+      "value": 1471
+     },
+     {
+      "date": "2026-11-27",
+      "value": 3108
+     },
+     {
+      "date": "2026-11-28",
+      "value": 2350
+     },
+     {
+      "date": "2026-11-29",
+      "value": 2070
+     },
+     {
+      "date": "2026-11-30",
+      "value": 2143
+     },
+     {
+      "date": "2026-12-01",
+      "value": 1291
+     },
+     {
+      "date": "2026-12-02",
+      "value": 2683
+     },
+     {
+      "date": "2026-12-03",
+      "value": 1916
+     },
+     {
+      "date": "2026-12-04",
+      "value": 2413
+     },
+     {
+      "date": "2026-12-05",
+      "value": 2943
+     },
+     {
+      "date": "2026-12-06",
+      "value": 5011
+     },
+     {
+      "date": "2026-12-07",
+      "value": 2235
+     },
+     {
+      "date": "2026-12-08",
+      "value": 0
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0
+     }
+    ],
+    "watch_time_minutes": 13547,
+    "average_view_duration_seconds": 13,
+    "metric_type": "views",
+    "data_source": "youtube_analytics_api",
+    "subscribers_gained": 68,
+    "subscribers_lost": 16,
+    "subscribers_net": 52,
+    "engaged_views": 30283,
+    "subscribers_timeseries": [
+     {
+      "date": "2026-11-11",
+      "subscribers_gained": 3,
+      "subscribers_lost": 1,
+      "engaged_views": 1254
+     },
+     {
+      "date": "2026-11-12",
+      "subscribers_gained": 2,
+      "subscribers_lost": 1,
+      "engaged_views": 1174
+     },
+     {
+      "date": "2026-11-13",
+      "subscribers_gained": 4,
+      "subscribers_lost": 0,
+      "engaged_views": 1950
+     },
+     {
+      "date": "2026-11-14",
+      "subscribers_gained": 1,
+      "subscribers_lost": 0,
+      "engaged_views": 1237
+     },
+     {
+      "date": "2026-11-15",
+      "subscribers_gained": 3,
+      "subscribers_lost": 0,
+      "engaged_views": 1493
+     },
+     {
+      "date": "2026-11-16",
+      "subscribers_gained": 1,
+      "subscribers_lost": 1,
+      "engaged_views": 1041
+     },
+     {
+      "date": "2026-11-17",
+      "subscribers_gained": 1,
+      "subscribers_lost": 0,
+      "engaged_views": 475
+     },
+     {
+      "date": "2026-11-18",
+      "subscribers_gained": 2,
+      "subscribers_lost": 2,
+      "engaged_views": 453
+     },
+     {
+      "date": "2026-11-19",
+      "subscribers_gained": 3,
+      "subscribers_lost": 0,
+      "engaged_views": 1185
+     },
+     {
+      "date": "2026-11-20",
+      "subscribers_gained": 2,
+      "subscribers_lost": 1,
+      "engaged_views": 840
+     },
+     {
+      "date": "2026-11-21",
+      "subscribers_gained": 2,
+      "subscribers_lost": 1,
+      "engaged_views": 1116
+     },
+     {
+      "date": "2026-11-22",
+      "subscribers_gained": 2,
+      "subscribers_lost": 1,
+      "engaged_views": 1274
+     },
+     {
+      "date": "2026-11-23",
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engaged_views": 211
+     },
+     {
+      "date": "2026-11-24",
+      "subscribers_gained": 2,
+      "subscribers_lost": 0,
+      "engaged_views": 977
+     },
+     {
+      "date": "2026-11-25",
+      "subscribers_gained": 2,
+      "subscribers_lost": 0,
+      "engaged_views": 625
+     },
+     {
+      "date": "2026-11-26",
+      "subscribers_gained": 2,
+      "subscribers_lost": 0,
+      "engaged_views": 752
+     },
+     {
+      "date": "2026-11-27",
+      "subscribers_gained": 5,
+      "subscribers_lost": 2,
+      "engaged_views": 1715
+     },
+     {
+      "date": "2026-11-28",
+      "subscribers_gained": 3,
+      "subscribers_lost": 1,
+      "engaged_views": 1075
+     },
+     {
+      "date": "2026-11-29",
+      "subscribers_gained": 1,
+      "subscribers_lost": 0,
+      "engaged_views": 964
+     },
+     {
+      "date": "2026-11-30",
+      "subscribers_gained": 1,
+      "subscribers_lost": 0,
+      "engaged_views": 1046
+     },
+     {
+      "date": "2026-12-01",
+      "subscribers_gained": 4,
+      "subscribers_lost": 1,
+      "engaged_views": 599
+     },
+     {
+      "date": "2026-12-02",
+      "subscribers_gained": 5,
+      "subscribers_lost": 2,
+      "engaged_views": 1428
+     },
+     {
+      "date": "2026-12-03",
+      "subscribers_gained": 2,
+      "subscribers_lost": 0,
+      "engaged_views": 937
+     },
+     {
+      "date": "2026-12-04",
+      "subscribers_gained": 7,
+      "subscribers_lost": 0,
+      "engaged_views": 1194
+     },
+     {
+      "date": "2026-12-05",
+      "subscribers_gained": 4,
+      "subscribers_lost": 1,
+      "engaged_views": 1485
+     },
+     {
+      "date": "2026-12-06",
+      "subscribers_gained": 4,
+      "subscribers_lost": 1,
+      "engaged_views": 2631
+     },
+     {
+      "date": "2026-12-07",
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engaged_views": 1152
+     }
+    ],
+    "demographics": [
+     {
+      "ageGroup": "age13-17",
+      "gender": "female",
+      "viewerPercentage": 2.3
+     },
+     {
+      "ageGroup": "age13-17",
+      "gender": "male",
+      "viewerPercentage": 5
+     },
+     {
+      "ageGroup": "age18-24",
+      "gender": "female",
+      "viewerPercentage": 3.8
+     },
+     {
+      "ageGroup": "age18-24",
+      "gender": "male",
+      "viewerPercentage": 9.4
+     },
+     {
+      "ageGroup": "age25-34",
+      "gender": "female",
+      "viewerPercentage": 13.4
+     },
+     {
+      "ageGroup": "age25-34",
+      "gender": "male",
+      "viewerPercentage": 20.7
+     },
+     {
+      "ageGroup": "age35-44",
+      "gender": "female",
+      "viewerPercentage": 13.2
+     },
+     {
+      "ageGroup": "age35-44",
+      "gender": "male",
+      "viewerPercentage": 12.3
+     },
+     {
+      "ageGroup": "age45-54",
+      "gender": "female",
+      "viewerPercentage": 6.6
+     },
+     {
+      "ageGroup": "age45-54",
+      "gender": "male",
+      "viewerPercentage": 7.2
+     },
+     {
+      "ageGroup": "age55-64",
+      "gender": "female",
+      "viewerPercentage": 1.7
+     },
+     {
+      "ageGroup": "age55-64",
+      "gender": "male",
+      "viewerPercentage": 1.9
+     },
+     {
+      "ageGroup": "age65-",
+      "gender": "female",
+      "viewerPercentage": 1.2
+     },
+     {
+      "ageGroup": "age65-",
+      "gender": "male",
+      "viewerPercentage": 1.2
+     }
+    ],
+    "countries": [
+     {
+      "country": "MX",
+      "views": 10381
+     },
+     {
+      "country": "AR",
+      "views": 9610
+     },
+     {
+      "country": "ES",
+      "views": 8235
+     },
+     {
+      "country": "CO",
+      "views": 5493
+     },
+     {
+      "country": "PE",
+      "views": 5455
+     },
+     {
+      "country": "CL",
+      "views": 4193
+     },
+     {
+      "country": "EC",
+      "views": 2409
+     },
+     {
+      "country": "VE",
+      "views": 2373
+     },
+     {
+      "country": "BO",
+      "views": 1621
+     },
+     {
+      "country": "PY",
+      "views": 1195
+     },
+     {
+      "country": "GT",
+      "views": 906
+     },
+     {
+      "country": "DO",
+      "views": 752
+     },
+     {
+      "country": "HN",
+      "views": 736
+     },
+     {
+      "country": "UY",
+      "views": 711
+     },
+     {
+      "country": "US",
+      "views": 704
+     },
+     {
+      "country": "CR",
+      "views": 578
+     },
+     {
+      "country": "NI",
+      "views": 517
+     },
+     {
+      "country": "SV",
+      "views": 445
+     },
+     {
+      "country": "PA",
+      "views": 380
+     },
+     {
+      "country": "CU",
+      "views": 367
+     },
+     {
+      "country": "DE",
+      "views": 198
+     },
+     {
+      "country": "PR",
+      "views": 39
+     },
+     {
+      "country": "BR",
+      "views": 37
+     },
+     {
+      "country": "IT",
+      "views": 27
+     }
+    ],
+    "traffic_sources": [
+     {
+      "insightTrafficSourceType": "SHORTS",
+      "views": 57884
+     },
+     {
+      "insightTrafficSourceType": "YT_SEARCH",
+      "views": 2061
+     },
+     {
+      "insightTrafficSourceType": "YT_OTHER_PAGE",
+      "views": 192
+     },
+     {
+      "insightTrafficSourceType": "YT_CHANNEL",
+      "views": 117
+     },
+     {
+      "insightTrafficSourceType": "SUBSCRIBER",
+      "views": 19
+     },
+     {
+      "insightTrafficSourceType": "EXT_URL",
+      "views": 13
+     },
+     {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 9
+     },
+     {
+      "insightTrafficSourceType": "PLAYLIST",
+      "views": 4
+     },
+     {
+      "insightTrafficSourceType": "NOTIFICATION",
+      "views": 2
+     },
+     {
+      "insightTrafficSourceType": "SOUND_PAGE",
+      "views": 1
+     }
+    ],
+    "devices": [
+     {
+      "deviceType": "MOBILE",
+      "views": 40977
+     },
+     {
+      "deviceType": "TV",
+      "views": 12825
+     },
+     {
+      "deviceType": "TABLET",
+      "views": 5313
+     },
+     {
+      "deviceType": "DESKTOP",
+      "views": 1095
+     }
+    ],
+    "content_types": [
+     {
+      "creatorContentType": "shorts",
+      "views": 60309,
+      "engagedViews": 30283,
+      "estimatedMinutesWatched": 13561
+     },
+     {
+      "creatorContentType": "creatorContentTypeUnspecified",
+      "views": 1,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0
+     }
+    ],
+    "available_metrics": [
+     "followers",
+     "impressions",
+     "likes",
+     "comments",
+     "shares",
+     "watch_time_minutes",
+     "average_view_duration_seconds"
+    ],
+    "metric_labels": {
+     "impressions": "Video Views",
+     "followers": "Subscribers",
+     "watch_time_minutes": "Watch Time (min)",
+     "average_view_duration_seconds": "Avg. View Duration (s)"
+    },
+    "primary_impressions_field": "impressions",
+    "as_of": "2026-12-10T09:17:53.743298Z",
+    "next_refresh_at": "2026-12-10T09:47:53.743298Z",
+    "missing": {
+     "reach": "not_supported",
+     "saves": "not_supported",
+     "profileViews": "not_supported"
+    },
+    "views_field": "impressions"
+   },
+   "facebook": {
+    "success": false,
+    "message": "Query parameter \"page_id\" is required for Facebook analytics.",
+    "missing_reason": "not_fetched"
+   }
+  }
  }
 ]
