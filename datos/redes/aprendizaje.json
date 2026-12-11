@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T00:17:51.708Z",
+ "actualizado": "2026-12-11T01:17:49.843Z",
  "publicaciones": 232,
  "videos": 66,
  "factores": {
@@ -7,13 +7,13 @@
    "domingo": {
     "n": 36,
     "videos": 11,
-    "vistas": 1.17,
+    "vistas": 1.18,
     "interaccion": 0.81
    },
    "lunes": {
     "n": 32,
     "videos": 8,
-    "vistas": 0.82,
+    "vistas": 0.83,
     "interaccion": 0.88
    },
    "martes": {
@@ -51,7 +51,7 @@
    "noche": {
     "n": 104,
     "videos": 30,
-    "vistas": 1.04,
+    "vistas": 1.05,
     "interaccion": 0.9
    },
    "mediodía": {
@@ -159,7 +159,7 @@
    "cine": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.6,
+    "vistas": 0.61,
     "interaccion": 0.83
    }
   },
@@ -347,7 +347,7 @@
    "¿Por qué? #1": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.6,
+    "vistas": 0.61,
     "interaccion": 0.83
    }
   },
@@ -361,7 +361,7 @@
    ">43 s": {
     "n": 16,
     "videos": 4,
-    "vistas": 0.6,
+    "vistas": 0.61,
     "interaccion": 0.84
    },
    "<33 s": {
@@ -683,7 +683,7 @@
    "no": {
     "n": 60,
     "videos": 15,
-    "vistas": 0.84,
+    "vistas": 0.85,
     "interaccion": 0.83
    },
    "sí": {
@@ -727,7 +727,7 @@
    "pop": {
     "n": 32,
     "videos": 8,
-    "vistas": 1.23,
+    "vistas": 1.24,
     "interaccion": 1.22
    },
    "marimba": {
@@ -795,7 +795,7 @@
    "t9LRTh3y1ioN00e9wsNh": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.6,
+    "vistas": 0.61,
     "interaccion": 0.83
    }
   },
@@ -823,7 +823,7 @@
    "medio": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.6,
+    "vistas": 0.61,
     "interaccion": 0.83
    }
   }
@@ -876,12 +876,12 @@
      },
      {
       "v": ">43 s",
-      "vistas": 0.6,
+      "vistas": 0.61,
       "n": 16
      }
     ]
    },
-   "texto": "duración: «33-43 s» consigue 1.21× el alcance medio (44 vídeos) e interacción 1.00×; frente a <33 s 0.99× (3 vídeos), >43 s 0.60× (4 vídeos)."
+   "texto": "duración: «33-43 s» consigue 1.21× el alcance medio (44 vídeos) e interacción 1.00×; frente a <33 s 0.99× (3 vídeos), >43 s 0.61× (4 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1035,12 +1035,12 @@
     "resto": [
      {
       "v": "no",
-      "vistas": 0.84,
+      "vistas": 0.85,
       "n": 60
      }
     ]
    },
-   "texto": "personaje: «sí» consigue 1.27× el alcance medio (36 vídeos) e interacción 1.05×; frente a no 0.84× (15 vídeos)."
+   "texto": "personaje: «sí» consigue 1.27× el alcance medio (36 vídeos) e interacción 1.05×; frente a no 0.85× (15 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1056,18 +1056,18 @@
     },
     "resto": [
      {
+      "v": "pop",
+      "vistas": 1.24,
+      "n": 32
+     },
+     {
       "v": "gota",
       "vistas": 1.23,
       "n": 16
-     },
-     {
-      "v": "pop",
-      "vistas": 1.23,
-      "n": 32
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.98×; frente a gota 1.23× (4 vídeos), pop 1.23× (8 vídeos)."
+   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.98×; frente a pop 1.24× (8 vídeos), gota 1.23× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1420,7 +1420,7 @@
   {
    "id": "2026-12-07-2030",
    "titulo": "¿Por qué la cebolla te hace llorar? Es un arma que fabrica al cortarla",
-   "indice": 0.46,
+   "indice": 0.48,
    "variable": "duracion",
    "variante": "medio"
   },
