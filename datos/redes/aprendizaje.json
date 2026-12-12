@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T00:17:40.492Z",
+ "actualizado": "2026-12-12T01:17:59.930Z",
  "publicaciones": 232,
  "videos": 66,
  "factores": {
@@ -19,7 +19,7 @@
    "martes": {
     "n": 36,
     "videos": 11,
-    "vistas": 0.87,
+    "vistas": 0.88,
     "interaccion": 0.82
    },
    "miércoles": {
@@ -135,7 +135,7 @@
    "pizarra": {
     "n": 40,
     "videos": 10,
-    "vistas": 0.98,
+    "vistas": 0.99,
     "interaccion": 0.96
    },
    "limpio": {
@@ -167,13 +167,13 @@
    "Tal día como hoy": {
     "n": 4,
     "videos": 1,
-    "vistas": 0.91,
+    "vistas": 0.92,
     "interaccion": 0.87
    },
    "Ciencia": {
     "n": 16,
     "videos": 4,
-    "vistas": 1.15,
+    "vistas": 1.16,
     "interaccion": 0.87
    },
    "Cuerpo humano": {
@@ -395,7 +395,7 @@
    "largo (>12)": {
     "n": 40,
     "videos": 10,
-    "vistas": 0.91,
+    "vistas": 0.92,
     "interaccion": 0.68
    },
    "corto (≤12)": {
@@ -529,7 +529,7 @@
    "cifra chocante": {
     "n": 24,
     "videos": 6,
-    "vistas": 0.97,
+    "vistas": 0.98,
     "interaccion": 1.03
    },
    "otro": {
@@ -593,7 +593,7 @@
    "no": {
     "n": 96,
     "videos": 24,
-    "vistas": 0.96,
+    "vistas": 0.97,
     "interaccion": 0.93
    },
    "sí": {
@@ -753,7 +753,7 @@
    "Tristan HD": {
     "n": 96,
     "videos": 24,
-    "vistas": 1.07,
+    "vistas": 1.08,
     "interaccion": 0.93
    },
    "RgXx32WYOGrd7gFNifSf": {
@@ -925,12 +925,12 @@
     "resto": [
      {
       "v": "largo (>12)",
-      "vistas": 0.91,
+      "vistas": 0.92,
       "n": 40
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.19× el alcance medio (41 vídeos) e interacción 1.07×; frente a largo (>12) 0.91× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.19× el alcance medio (41 vídeos) e interacción 1.07×; frente a largo (>12) 0.92× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1013,12 +1013,12 @@
     "resto": [
      {
       "v": "no",
-      "vistas": 0.96,
+      "vistas": 0.97,
       "n": 96
      }
     ]
    },
-   "texto": "promesa: «sí» consigue 1.29× el alcance medio (27 vídeos) e interacción 1.02×; frente a no 0.96× (24 vídeos)."
+   "texto": "promesa: «sí» consigue 1.29× el alcance medio (27 vídeos) e interacción 1.02×; frente a no 0.97× (24 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1086,7 +1086,7 @@
    "papel": 0.244,
    "neon": 0.179,
    "pop": 0.2,
-   "pizarra": 0.184,
+   "pizarra": 0.185,
    "limpio": 0.192
   }
  },
@@ -1346,7 +1346,7 @@
   {
    "id": "2026-11-09-1330",
    "titulo": "El ajuste mal hecho que apagó a 25 millones de personas en 1965",
-   "indice": 0.87
+   "indice": 0.88
   },
   {
    "id": "2026-11-25-1230",
@@ -1389,7 +1389,7 @@
   {
    "id": "2026-11-09-2100-v2",
    "titulo": "Por qué huele tan bien la lluvia: el olor que fabrican las bacterias",
-   "indice": 0.68
+   "indice": 0.69
   },
   {
    "id": "2026-11-10-2200",
