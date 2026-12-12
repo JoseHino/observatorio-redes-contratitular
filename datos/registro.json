@@ -5325,5 +5325,131 @@
     "por_que": "La duda cotidiana y el «arma química» enganchan pronto, pero la explicación de enzimas y gas en las frases 3-5 puede sentirse a clase y provocar abandono."
    }
   }
+ },
+ {
+  "carpeta": "2026-12-08-2030",
+  "id": "2026-12-08-2030",
+  "titulo": "¿Por qué la clara del huevo se pone blanca?",
+  "fecha": "2026-12-08",
+  "duracion": 55.4,
+  "estilo": "animación",
+  "serie": "¿Por qué? #2",
+  "gancho": "¿Por qué la clara del huevo se pone blanca?",
+  "palabras": 157,
+  "escenas": [
+   {
+    "n": 1,
+    "inicio": 0,
+    "fin": 2.4,
+    "frase": "¿Por qué la clara del huevo se pone blanca?",
+    "tipo": "animación"
+   },
+   {
+    "n": 2,
+    "inicio": 2.4,
+    "fin": 7.14,
+    "frase": "Nadie la pinta: al final sabrás el truco, y podrás hacerlo sin fuego.",
+    "tipo": "animación"
+   },
+   {
+    "n": 3,
+    "inicio": 7.14,
+    "fin": 12.99,
+    "frase": "Cruda, la clara es casi toda agua, con proteínas enrolladas como ovillos diminutos.",
+    "tipo": "animación"
+   },
+   {
+    "n": 4,
+    "inicio": 12.99,
+    "fin": 17.77,
+    "frase": "Están tan separadas que la luz pasa entre ellas sin tropezar: es transparente.",
+    "tipo": "animación"
+   },
+   {
+    "n": 5,
+    "inicio": 17.77,
+    "fin": 22.72,
+    "frase": "Pero en la sartén, el calor las sacude hasta que los ovillos se deshacen en hilos.",
+    "tipo": "animación"
+   },
+   {
+    "n": 6,
+    "inicio": 22.72,
+    "fin": 30.53,
+    "frase": "Y aquí viene lo bueno: esos hilos se enganchan entre sí y forman una red que atrapa el agua. La clara se vuelve sólida.",
+    "tipo": "animación"
+   },
+   {
+    "n": 7,
+    "inicio": 30.53,
+    "fin": 38.31,
+    "frase": "La red está llena de bordes, y la luz rebota en ellos hacia todas partes. Como en la nieve, tu ojo lo ve blanco.",
+    "tipo": "animación"
+   },
+   {
+    "n": 8,
+    "inicio": 38.31,
+    "fin": 44.19,
+    "frase": "Lo sorprendente: el fuego no hace falta. Basta con algo que deshaga los ovillos.",
+    "tipo": "animación"
+   },
+   {
+    "n": 9,
+    "inicio": 44.19,
+    "fin": 50.34,
+    "frase": "Echa una clara en alcohol de farmacia: poco a poco se pondrá blanca, sin calor. El ceviche lo hace con limón.",
+    "tipo": "animación"
+   },
+   {
+    "n": 10,
+    "inicio": 50.34,
+    "fin": 55.4,
+    "frase": "Pruébalo, y mándaselo a quien cree que cocinar es calentar.",
+    "tipo": "animación"
+   }
+  ],
+  "datos": [],
+  "metricas": [],
+  "texto": "¿Por qué la clara del huevo se pone blanca? ¿Por qué? #2 · ¿Por qué la clara del huevo se pone blanca?\nCruda, la clara es casi toda agua con proteínas enrolladas como ovillos: la luz pasa entre ellas y por eso es transparente.\nCon el calor, los ovillos se deshacen en hilos que se enganchan en una red que atrapa el agua: la clara se vuelve sólida.\nEsa red está llena de bordes donde la luz rebota hacia todas partes, igual que en la nieve: tu ojo lo ve blanco.\nY no hace falta fuego: el alcohol o el limón del ceviche también deshacen los ovillos.\nMándaselo a quien cree que cocinar es solo calentar 🍳 ¿Por qué la clara del huevo se pone blanca? Nadie la pinta: al final sabrás el truco, y podrás hacerlo sin fuego. Cruda, la clara es casi toda agua, con proteínas enrolladas como ovillos diminutos. Están tan separadas que la luz pasa entre ellas sin tropezar: es transparente. Pero en la sartén, el calor las sacude hasta que los ovillos se deshacen en hilos. Y aquí viene lo bueno: esos hilos se enganchan entre sí y forman una red que atrapa el agua. La clara se vuelve sólida. La red está llena de bordes, y la luz rebota en ellos hacia todas partes. Como en la nieve, tu ojo lo ve blanco. Lo sorprendente: el fuego no hace falta. Basta con algo que deshaga los ovillos. Echa una clara en alcohol de farmacia: poco a poco se pondrá blanca, sin calor. El ceviche lo hace con limón. Pruébalo, y mándaselo a quien cree que cocinar es calentar.",
+  "voz": "Aaron Abad (ElevenLabs)",
+  "experimento": {
+   "variable": "duracion",
+   "variante": "largo"
+  },
+  "tema": {
+   "area": "química",
+   "escenario": "casa/cocina",
+   "sorpresa": "mecanismo oculto",
+   "prueba_en_casa": "sí",
+   "pregunta_de_nino": "sí",
+   "objeto_en_casa": "sí"
+  },
+  "tema_id": "clara-huevo",
+  "huella": {
+   "version": 1,
+   "fecha": "2026-12-12",
+   "medido": {
+    "palabras_s": 2.83,
+    "escenas_min": 10.8,
+    "cifra_al_inicio": false,
+    "gancho_palabras": 9,
+    "portada_texto": false,
+    "giro_en_guion": false
+   },
+   "visto": {
+    "tema": "ciencia",
+    "emocion": "asombro",
+    "gancho_tipo": "pregunta",
+    "cercania": "universal",
+    "promesa": "sí",
+    "giro": "sí",
+    "cierre": "llamada a la acción",
+    "primer_fotograma_claro": "sí",
+    "movimiento_1s": "sí",
+    "texto_0s": "sí",
+    "personaje": "sí",
+    "por_que": "Pregunta cotidiana con título grande y personaje, más la promesa de un truco sin fuego al final; el ritmo de 55 s y las explicaciones de proteínas pueden hacer que se abandone a mitad."
+   }
+  }
  }
 ]

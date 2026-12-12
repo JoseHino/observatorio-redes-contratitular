@@ -3252,6 +3252,7 @@ function rasgos(f) {
     r["cifra en 5 primeras palabras"] = h.medido.cifra_al_inicio ? "s\xED" : "no";
     for (const [k, v] of Object.entries(h.visto ?? {})) if (k !== "por_que" && v) r[k === "gancho_tipo" ? "tipo de gancho" : k.replace(/_/g, " ")] = v;
   }
+  for (const [k, v] of Object.entries(e.tema ?? {})) r[`tema: ${k.replace(/_/g, " ")}`] = v;
   if (e.experimento) r[`exp: ${e.experimento.variable}`] = e.experimento.variante;
   return r;
 }
