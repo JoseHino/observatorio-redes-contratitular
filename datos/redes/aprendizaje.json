@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T03:17:41.206Z",
+ "actualizado": "2026-12-21T04:17:37.621Z",
  "publicaciones": 232,
  "videos": 64,
  "factores": {
@@ -32,7 +32,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.43,
-    "interaccion": 1.23
+    "interaccion": 1.22
    },
    "viernes": {
     "n": 32,
@@ -116,7 +116,7 @@
     "n": 58,
     "videos": 58,
     "vistas": 0.87,
-    "interaccion": 1.07
+    "interaccion": 1.06
    },
    "facebook": {
     "n": 58,
@@ -414,7 +414,7 @@
     "n": 168,
     "videos": 42,
     "vistas": 1.18,
-    "interaccion": 1.05
+    "interaccion": 1.04
    }
   },
   "escenas de datos": {
@@ -728,7 +728,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.01,
-    "interaccion": 0.89
+    "interaccion": 0.88
    },
    "campanita": {
     "n": 36,
@@ -964,7 +964,7 @@
     "mejor": {
      "v": "corto (≤12)",
      "vistas": 1.18,
-     "interaccion": 1.05,
+     "interaccion": 1.04,
      "n": 168
     },
     "resto": [
@@ -975,7 +975,7 @@
      }
     ]
    },
-   "texto": "gancho largo: «corto (≤12)» consigue 1.18× el alcance medio (42 vídeos) e interacción 1.05×; frente a largo (>12) 0.92× (10 vídeos)."
+   "texto": "gancho largo: «corto (≤12)» consigue 1.18× el alcance medio (42 vídeos) e interacción 1.04×; frente a largo (>12) 0.92× (10 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1119,7 +1119,7 @@
   "familia": {
    "pop": 0.129,
    "gota": 0.091,
-   "madera": 0.105,
+   "madera": 0.104,
    "marimba": 0.111,
    "kalimba": 0.103,
    "campanita": 0.117,
