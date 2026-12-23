@@ -535862,6 +535862,52 @@
      "watch_time_seconds": 16080,
      "avg_watch_seconds": 23
     }
+   },
+   {
+    "t": "2026-12-23T04:17:17.297Z",
+    "horas": 967.3,
+    "m": {
+     "views": 1397,
+     "likes": 14,
+     "comments": 1,
+     "favorites": 0,
+     "watch_time_minutes": 268,
+     "average_view_duration_seconds": 23,
+     "average_view_percentage": 59.49,
+     "engaged_views": 658,
+     "subscribers_gained": 2,
+     "shares": 0,
+     "traffic_sources": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1347,
+       "estimatedMinutesWatched": 261
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 42,
+       "estimatedMinutesWatched": 4
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 4,
+       "estimatedMinutesWatched": 1
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 3,
+       "estimatedMinutesWatched": 0
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0,
+       "estimatedMinutesWatched": 0
+      }
+     ],
+     "youtube_analytics_as_of": "2026-11-25",
+     "watch_time_seconds": 16080,
+     "avg_watch_seconds": 23
+    }
    }
   ]
  },
@@ -751793,6 +751839,19 @@
    {
     "t": "2026-12-22T04:17:23.131Z",
     "horas": 896,
+    "m": {
+     "views": 693,
+     "likes": 6,
+     "comments": 2,
+     "favorites": 0,
+     "warnings": [
+      "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+     ]
+    }
+   },
+   {
+    "t": "2026-12-23T04:17:20.578Z",
+    "horas": 920,
     "m": {
      "views": 693,
      "likes": 6,
@@ -1073428,6 +1073487,52 @@
      "watch_time_seconds": 11820,
      "avg_watch_seconds": 23
     }
+   },
+   {
+    "t": "2026-12-23T04:17:23.839Z",
+    "horas": 847.5,
+    "m": {
+     "views": 1069,
+     "likes": 12,
+     "comments": 2,
+     "favorites": 0,
+     "watch_time_minutes": 197,
+     "average_view_duration_seconds": 23,
+     "average_view_percentage": 61.01,
+     "engaged_views": 450,
+     "subscribers_gained": 1,
+     "shares": 1,
+     "traffic_sources": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1009,
+       "estimatedMinutesWatched": 189
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 42,
+       "estimatedMinutesWatched": 6
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 4,
+       "estimatedMinutesWatched": 0
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 2,
+       "estimatedMinutesWatched": 0
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0,
+       "estimatedMinutesWatched": 0
+      }
+     ],
+     "youtube_analytics_as_of": "2026-11-30",
+     "watch_time_seconds": 11820,
+     "avg_watch_seconds": 23
+    }
    }
   ]
  },
@@ -1202467,6 +1202572,19 @@
    {
     "t": "2026-12-22T04:17:29.676Z",
     "horas": 800.8,
+    "m": {
+     "views": 1028,
+     "likes": 21,
+     "comments": 1,
+     "favorites": 0,
+     "warnings": [
+      "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+     ]
+    }
+   },
+   {
+    "t": "2026-12-23T04:17:27.134Z",
+    "horas": 824.8,
     "m": {
      "views": 1028,
      "likes": 21,
@@ -1434201,6 +1434319,52 @@
     "horas": 751.5,
     "m": {
      "views": 1407,
+     "likes": 16,
+     "comments": 1,
+     "favorites": 0,
+     "watch_time_minutes": 327,
+     "average_view_duration_seconds": 23,
+     "average_view_percentage": 60.02,
+     "engaged_views": 748,
+     "subscribers_gained": 1,
+     "shares": 0,
+     "traffic_sources": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1341,
+       "estimatedMinutesWatched": 317
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 49,
+       "estimatedMinutesWatched": 8
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 2,
+       "estimatedMinutesWatched": 0
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 1,
+       "estimatedMinutesWatched": 0
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0,
+       "estimatedMinutesWatched": 0
+      }
+     ],
+     "youtube_analytics_as_of": "2026-11-30",
+     "watch_time_seconds": 19620,
+     "avg_watch_seconds": 23
+    }
+   },
+   {
+    "t": "2026-12-23T04:17:30.405Z",
+    "horas": 775.5,
+    "m": {
+     "views": 1408,
      "likes": 16,
      "comments": 1,
      "favorites": 0,
