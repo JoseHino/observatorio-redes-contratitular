@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T18:17:48.906Z",
+ "actualizado": "2026-12-23T19:17:28.057Z",
  "publicaciones": 232,
  "videos": 64,
  "factores": {
@@ -20,7 +20,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 0.88,
-    "interaccion": 0.76
+    "interaccion": 0.77
    },
    "miércoles": {
     "n": 32,
@@ -32,7 +32,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 1.43,
-    "interaccion": 1.22
+    "interaccion": 1.23
    },
    "viernes": {
     "n": 32,
@@ -228,7 +228,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.49,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "Historia": {
     "n": 8,
@@ -270,7 +270,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.84,
-    "interaccion": 1.02
+    "interaccion": 1.03
    },
    "Mito #13": {
     "n": 4,
@@ -496,7 +496,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.16,
-    "interaccion": 0.91
+    "interaccion": 0.92
    },
    "naturaleza": {
     "n": 16,
@@ -520,7 +520,7 @@
     "n": 12,
     "videos": 3,
     "vistas": 1.39,
-    "interaccion": 1.4
+    "interaccion": 1.41
    }
   },
   "emocion": {
@@ -722,7 +722,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 1.67,
-    "interaccion": 0.87
+    "interaccion": 0.88
    },
    "madera": {
     "n": 20,
@@ -766,7 +766,7 @@
     "n": 96,
     "videos": 24,
     "vistas": 1.08,
-    "interaccion": 0.88
+    "interaccion": 0.89
    },
    "RgXx32WYOGrd7gFNifSf": {
     "n": 20,
@@ -1096,7 +1096,7 @@
     "mejor": {
      "v": "tum",
      "vistas": 1.67,
-     "interaccion": 0.87,
+     "interaccion": 0.88,
      "n": 20
     },
     "resto": [
@@ -1112,7 +1112,7 @@
      }
     ]
    },
-   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.87×; frente a pop 1.24× (8 vídeos), gota 1.23× (4 vídeos)."
+   "texto": "sonido: «tum» consigue 1.67× el alcance medio (5 vídeos) e interacción 0.88×; frente a pop 1.24× (8 vídeos), gota 1.23× (4 vídeos)."
   }
  ],
  "pesos": {
@@ -1125,7 +1125,7 @@
    "campanita": 0.117,
    "cuerda": 0.104,
    "burbuja": 0.113,
-   "tum": 0.127
+   "tum": 0.128
   },
   "estilo": {
    "papel": 0.247,
