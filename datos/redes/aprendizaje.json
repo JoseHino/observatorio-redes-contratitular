@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:17:19.812Z",
+ "actualizado": "2026-12-25T18:17:56.992Z",
  "publicaciones": 232,
  "videos": 64,
  "factores": {
@@ -14,7 +14,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 0.83,
-    "interaccion": 0.88
+    "interaccion": 0.89
    },
    "martes": {
     "n": 36,
@@ -110,7 +110,7 @@
     "n": 58,
     "videos": 58,
     "vistas": 1.04,
-    "interaccion": 0.95
+    "interaccion": 0.96
    },
    "youtube": {
     "n": 58,
@@ -136,7 +136,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 0.99,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "limpio": {
     "n": 36,
@@ -288,7 +288,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.97,
-    "interaccion": 1.06
+    "interaccion": 1.07
    },
    "Mito #15": {
     "n": 4,
@@ -442,7 +442,7 @@
     "n": 80,
     "videos": 20,
     "vistas": 1.07,
-    "interaccion": 0.89
+    "interaccion": 0.9
    },
    "pausado (<2,4 pal/s)": {
     "n": 4,
@@ -514,7 +514,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.08,
-    "interaccion": 0.7
+    "interaccion": 0.71
    },
    "geografía": {
     "n": 12,
@@ -528,7 +528,7 @@
     "n": 188,
     "videos": 47,
     "vistas": 1.18,
-    "interaccion": 0.97
+    "interaccion": 0.98
    },
    "intriga": {
     "n": 20,
@@ -620,7 +620,7 @@
     "n": 204,
     "videos": 51,
     "vistas": 1.13,
-    "interaccion": 0.96
+    "interaccion": 0.97
    },
    "no": {
     "n": 4,
@@ -666,7 +666,7 @@
     "n": 204,
     "videos": 51,
     "vistas": 1.11,
-    "interaccion": 0.94
+    "interaccion": 0.95
    },
    "no": {
     "n": 4,
@@ -734,7 +734,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.19,
-    "interaccion": 0.99
+    "interaccion": 1
    },
    "pop": {
     "n": 32,
@@ -752,7 +752,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.88,
-    "interaccion": 0.99
+    "interaccion": 1
    },
    "kalimba": {
     "n": 12,
@@ -802,7 +802,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.59,
-    "interaccion": 1.21
+    "interaccion": 1.22
    },
    "t9LRTh3y1ioN00e9wsNh": {
     "n": 4,
@@ -1030,7 +1030,7 @@
     "mejor": {
      "v": "asombro",
      "vistas": 1.18,
-     "interaccion": 0.97,
+     "interaccion": 0.98,
      "n": 188
     },
     "resto": [
@@ -1041,7 +1041,7 @@
      }
     ]
    },
-   "texto": "emocion: «asombro» consigue 1.18× el alcance medio (47 vídeos) e interacción 0.97×; frente a intriga 0.73× (5 vídeos)."
+   "texto": "emocion: «asombro» consigue 1.18× el alcance medio (47 vídeos) e interacción 0.98×; frente a intriga 0.73× (5 vídeos)."
   },
   {
    "tipo": "regla",
@@ -1120,7 +1120,7 @@
    "pop": 0.129,
    "gota": 0.091,
    "madera": 0.105,
-   "marimba": 0.111,
+   "marimba": 0.11,
    "kalimba": 0.103,
    "campanita": 0.117,
    "cuerda": 0.104,
@@ -1130,7 +1130,7 @@
   "estilo": {
    "papel": 0.247,
    "neon": 0.181,
-   "pop": 0.198,
+   "pop": 0.197,
    "pizarra": 0.187,
    "limpio": 0.188
   }
