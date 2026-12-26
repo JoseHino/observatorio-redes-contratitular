@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:17:16.630Z",
+ "actualizado": "2026-12-26T18:17:56.309Z",
  "publicaciones": 232,
  "videos": 64,
  "factores": {
@@ -52,7 +52,7 @@
     "n": 104,
     "videos": 28,
     "vistas": 1.05,
-    "interaccion": 0.86
+    "interaccion": 0.87
    },
    "mediodía": {
     "n": 108,
@@ -148,7 +148,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.59,
-    "interaccion": 1.19
+    "interaccion": 1.2
    },
    "neon": {
     "n": 44,
@@ -210,7 +210,7 @@
     "n": 8,
     "videos": 2,
     "vistas": 1.41,
-    "interaccion": 1.6
+    "interaccion": 1.61
    },
    "Inventos": {
     "n": 16,
@@ -300,7 +300,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 0.93,
-    "interaccion": 0.84
+    "interaccion": 0.85
    },
    "Mito #17": {
     "n": 4,
@@ -330,7 +330,7 @@
     "n": 4,
     "videos": 1,
     "vistas": 1.01,
-    "interaccion": 1.17
+    "interaccion": 1.18
    },
    "Mito #21": {
     "n": 4,
@@ -388,7 +388,7 @@
     "n": 32,
     "videos": 8,
     "vistas": 0.86,
-    "interaccion": 0.89
+    "interaccion": 0.9
    },
    "afirmación": {
     "n": 88,
@@ -436,7 +436,7 @@
     "n": 124,
     "videos": 31,
     "vistas": 1.17,
-    "interaccion": 0.98
+    "interaccion": 0.99
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
@@ -484,7 +484,7 @@
     "n": 56,
     "videos": 14,
     "vistas": 1.14,
-    "interaccion": 1.2
+    "interaccion": 1.21
    },
    "ciencia": {
     "n": 52,
@@ -542,7 +542,7 @@
     "n": 24,
     "videos": 6,
     "vistas": 0.98,
-    "interaccion": 1.03
+    "interaccion": 1.04
    },
    "otro": {
     "n": 4,
@@ -554,7 +554,7 @@
     "n": 52,
     "videos": 13,
     "vistas": 1.13,
-    "interaccion": 0.82
+    "interaccion": 0.83
    },
    "misterio": {
     "n": 8,
@@ -658,7 +658,7 @@
     "n": 104,
     "videos": 26,
     "vistas": 1.21,
-    "interaccion": 1.02
+    "interaccion": 1.03
    }
   },
   "primer fotograma claro": {
@@ -680,7 +680,7 @@
     "n": 208,
     "videos": 52,
     "vistas": 1.12,
-    "interaccion": 0.95
+    "interaccion": 0.96
    }
   },
   "texto 0s": {
@@ -688,7 +688,7 @@
     "n": 208,
     "videos": 52,
     "vistas": 1.12,
-    "interaccion": 0.95
+    "interaccion": 0.96
    }
   },
   "personaje": {
@@ -796,7 +796,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.6,
-    "interaccion": 1.03
+    "interaccion": 1.04
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 16,
@@ -910,7 +910,7 @@
     "mejor": {
      "v": "papel",
      "vistas": 1.59,
-     "interaccion": 1.19,
+     "interaccion": 1.2,
      "n": 36
     },
     "resto": [
@@ -926,7 +926,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.59× el alcance medio (9 vídeos) e interacción 1.19×; frente a pop 1.12× (11 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.59× el alcance medio (9 vídeos) e interacción 1.20×; frente a pop 1.12× (11 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1128,7 +1128,7 @@
    "tum": 0.128
   },
   "estilo": {
-   "papel": 0.246,
+   "papel": 0.247,
    "neon": 0.181,
    "pop": 0.198,
    "pizarra": 0.187,
