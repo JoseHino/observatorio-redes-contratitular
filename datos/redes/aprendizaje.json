@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:18:09.718Z",
+ "actualizado": "2026-12-31T18:44:35.519Z",
  "publicaciones": 232,
  "videos": 64,
  "factores": {
@@ -148,7 +148,7 @@
     "n": 36,
     "videos": 9,
     "vistas": 1.59,
-    "interaccion": 1.2
+    "interaccion": 1.19
    },
    "neon": {
     "n": 44,
@@ -394,7 +394,7 @@
     "n": 88,
     "videos": 22,
     "vistas": 1.08,
-    "interaccion": 1
+    "interaccion": 0.99
    },
    "pregunta": {
     "n": 88,
@@ -436,7 +436,7 @@
     "n": 124,
     "videos": 31,
     "vistas": 1.17,
-    "interaccion": 0.99
+    "interaccion": 0.98
    },
    "rápido (>2,9 pal/s)": {
     "n": 80,
@@ -456,7 +456,7 @@
     "n": 108,
     "videos": 27,
     "vistas": 0.93,
-    "interaccion": 0.89
+    "interaccion": 0.88
    },
    "medios": {
     "n": 100,
@@ -572,7 +572,7 @@
     "n": 40,
     "videos": 10,
     "vistas": 1.15,
-    "interaccion": 1.18
+    "interaccion": 1.17
    }
   },
   "cercania": {
@@ -752,7 +752,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 0.88,
-    "interaccion": 1
+    "interaccion": 0.99
    },
    "kalimba": {
     "n": 12,
@@ -772,7 +772,7 @@
     "n": 20,
     "videos": 5,
     "vistas": 0.94,
-    "interaccion": 0.88
+    "interaccion": 0.87
    },
    "W5JElH3dK1UYYAiHH7uh": {
     "n": 16,
@@ -796,7 +796,7 @@
     "n": 16,
     "videos": 4,
     "vistas": 1.6,
-    "interaccion": 1.04
+    "interaccion": 1.03
    },
    "Nh2zY9kknu6z4pZy6FhD": {
     "n": 16,
@@ -910,7 +910,7 @@
     "mejor": {
      "v": "papel",
      "vistas": 1.59,
-     "interaccion": 1.2,
+     "interaccion": 1.19,
      "n": 36
     },
     "resto": [
@@ -926,7 +926,7 @@
      }
     ]
    },
-   "texto": "estilo: «papel» consigue 1.59× el alcance medio (9 vídeos) e interacción 1.20×; frente a pop 1.12× (11 vídeos), limpio 1.12× (9 vídeos)."
+   "texto": "estilo: «papel» consigue 1.59× el alcance medio (9 vídeos) e interacción 1.19×; frente a pop 1.12× (11 vídeos), limpio 1.12× (9 vídeos)."
   },
   {
    "tipo": "hipotesis",
@@ -1123,12 +1123,12 @@
    "marimba": 0.111,
    "kalimba": 0.103,
    "campanita": 0.117,
-   "cuerda": 0.104,
+   "cuerda": 0.103,
    "burbuja": 0.113,
    "tum": 0.128
   },
   "estilo": {
-   "papel": 0.247,
+   "papel": 0.246,
    "neon": 0.181,
    "pop": 0.198,
    "pizarra": 0.187,
